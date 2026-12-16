@@ -1,0 +1,2205 @@
+{
+ "AN": {
+  "name": "Andaman and Nicobar Islands",
+  "capital": "Sri Vijaya Puram",
+  "languages": [
+   "Bengali",
+   "Tamil",
+   "Telugu"
+  ],
+  "about": "The Andaman and Nicobar Islands is a union territory of India comprising 836 islands, of which only 31 are inhabited. The islands are grouped into two main clusters: the northern Andaman Islands and the southern Nicobar Islands, separated by a 150 km (93 mi) wide channel. The capital and largest city of the territory, Port Blair (officially Sri Vijaya Puram), is located approximately 1,190 km (740 mi) from Chennai and 1,255 km (780 mi) from Kolkata in mainland India. The islands are situated between the Bay of Bengal to the west and the Andaman Sea to the east. The northernmost point is 901 km (560 mi) from the mouth of the Hooghly River. Indira Point, located at 6°45'10″N and 93°49'36″E on the southern tip of Great Nicobar, is the southernmost point of India.",
+  "places": [
+   {
+    "n": "Dhani Nala Beach",
+    "img": "images/AN/place-dhani-nala-beach.webp",
+    "d": "Dhani Nallah is a nature walkway and beach on the outskirts of Rangat, Middle Andaman Island, in the Andaman Islands. It is located 20 km from Rangat adjacent to Andaman trunk road (ATR). Dhani Nallah is named after a mangrove associate locally called as Dhanipatti.",
+    "y": null
+   },
+   {
+    "n": "Limestone Cave",
+    "img": "images/AN/place-limestone.webp",
+    "d": "The Limestone cave formations at Nayadera and the vast mangrove-covered creeks are the main attractions for tourists in Baratang. The island is known for limestones, which deposit themselves either above the soil or under the ground forming interesting formations and layers.",
+    "y": null
+   },
+   {
+    "n": "Mud Volcano",
+    "img": "images/AN/place-mud.webp",
+    "d": "A mud volcano or mud dome is a landform created by the eruption of mud or slurries, water and gases. Several geological processes may cause the formation of mud volcanoes. Mud volcanoes are not true igneous volcanoes as they do not produce lava and are not necessarily driven by magmatic activity.",
+    "y": null
+   },
+   {
+    "n": "Port Blair",
+    "img": "images/AN/place-port.webp",
+    "d": "Port Blair officially named as Sri Vijaya Puram, is the capital city of the Andaman and Nicobar Islands, a union territory of India in the Bay of Bengal.",
+    "y": 1789
+   }
+  ],
+  "food": [
+   {
+    "n": "Barbeque Food",
+    "img": "images/AN/food-barbeque-food.webp",
+    "d": "Delicious barbeque with a smoky flavor."
+   },
+   {
+    "n": "Chicken Tikka Masala",
+    "img": "images/AN/food-chicken-tikka-masala.webp",
+    "d": "Spicy chicken cooked in a rich tomato sauce."
+   },
+   {
+    "n": "Coconut Prawn Curry",
+    "img": "images/AN/food-coconut-prawn-curry.webp",
+    "d": "A flavorful curry made with prawns and coconut milk."
+   },
+   {
+    "n": "Fish Curry",
+    "img": "images/AN/food-fish-curry.webp",
+    "d": "Traditional fish curry with spices and herbs."
+   },
+   {
+    "n": "Grilled Lobster",
+    "img": "images/AN/food-grilled-lobsters.webp",
+    "d": "Succulent grilled lobster served with butter."
+   },
+   {
+    "n": "Khadi Crabs",
+    "img": "images/AN/food-khadi-crabs.webp",
+    "d": "Crabs cooked in a spicy and tangy gravy."
+   },
+   {
+    "n": "Macher Jhol",
+    "img": "images/AN/food-macher-jhol.webp",
+    "d": "Bengali fish curry with vegetables and spices."
+   },
+   {
+    "n": "Squid Fry",
+    "img": "images/AN/food-squid-fry.webp",
+    "d": "Crispy fried squid seasoned with spices."
+   },
+   {
+    "n": "Tandoori Fish",
+    "img": "images/AN/food-tandoori-fish.webp",
+    "d": "Fish marinated in spices and grilled to perfection."
+   }
+  ],
+  "tradition": {
+   "img": null,
+   "d": "The Andaman Islands are home to a rich tradition of arts and crafts, including wood carvings, shell crafts, and cane furniture. Guests can explore local markets and shops to discover these unique art forms and support local artisans."
+  }
+ },
+ "AP": {
+  "name": "Andhra Pradesh",
+  "capital": "Amaravati",
+  "languages": [
+   "Telugu",
+   "Urdu",
+   "Tamil"
+  ],
+  "about": "Andhra Pradesh is a state on the east coast of southern India. It is the seventh-largest state and the tenth-most populous in the country. Telugu, one of India's classical languages, is the primary official language and the most widely spoken language in state and as well as in South India. Amaravati is the state capital, while the largest city is Visakhapatnam. The state shares borders with Odisha to the northeast, Chhattisgarh to the north, Telangana to the northwest, Karnataka to the southwest, Tamil Nadu to the south and the Bay of Bengal to the east. It has the second-longest coastline in India at about 974 km.",
+  "places": [
+   {
+    "n": "Visakhapatnam",
+    "img": "images/AP/place-visakhapatnam.webp",
+    "d": "Visakhapatnam is the largest and most populous metropolitan city in the Indian state of Andhra Pradesh. It is between the Eastern Ghats and the coast of the Bay of Bengal. It is the second largest city on the east coast of India after Chennai, and the fourth largest in South India.",
+    "y": null
+   },
+   {
+    "n": "Nagalapuram Falls",
+    "img": "images/AP/place-nagalapuramfalls.webp",
+    "d": "Nagalapuram is a Mandal Headquarter in Tirupati district of the Indian state of Andhra Pradesh. It is the mandal headquarters of Nagalapuram mandal in Srikalahasti revenue division.",
+    "y": null
+   },
+   {
+    "n": "Tada Falls",
+    "img": "images/AP/place-tada-falls.webp",
+    "d": "Tada falls or Ubbalamdugu Falls is in Varadaiah Palem mandal of Chittoor district in India. It is situated on the border of Tamil Nadu and Andhra Pradesh. It is situated around 95 km from Chennai.",
+    "y": null
+   },
+   {
+    "n": "Tirupati",
+    "img": "images/AP/place-tirupati.webp",
+    "d": "Tirupati is a city in the Indian state of Andhra Pradesh and serves as the administrative headquarters of Tirupati district.",
+    "y": 900
+   }
+  ],
+  "food": [
+   {
+    "n": "Andhra dosa",
+    "img": "images/AP/food-andhra-spicy-dosa.webp",
+    "d": "A crepe made with rice and urad dal, eaten with chutney and sambar"
+   },
+   {
+    "n": "Chepa Pulusu",
+    "img": "images/AP/food-thumb-700-0-0-0-auto.webp",
+    "d": "A thick, spicy gravy made with fish, cumin, poppy seeds, fenugreek, peppercorn, and mustard"
+   },
+   {
+    "n": "Punugulu",
+    "img": "images/AP/food-punugulu.webp",
+    "d": "A tea-time snack made with urad dal, onion, and spices, deep-fried until golden brown, and served with coconut and tomato chutney"
+   },
+   {
+    "n": "Medu Vada",
+    "img": "images/AP/food-medu-vada-5.webp",
+    "d": "A doughnut-shaped dish made with urad dal, curry leaves, and spices, and is crunchy on the outside and sweet on the inside"
+   },
+   {
+    "n": "Uppindi or Arisi Upma",
+    "img": "images/AP/food-andhra-style-uppu-pindi-recipe-rice-rava.webp",
+    "d": "A popular Rava Upma dish which is easy as well as fast to prepare"
+   },
+   {
+    "n": "Hyderabadi Biryani",
+    "img": "images/AP/food-hyderabadi-biryani-recipe-chicken-500x37.webp",
+    "d": "A rice preparation"
+   },
+   {
+    "n": "Fish curry",
+    "img": "images/AP/food-download.webp",
+    "d": "A popular dish cooked with exotic spices"
+   },
+   {
+    "n": "Idli",
+    "img": "images/AP/food-idli-1-scaled-e1722868852202-720x720.webp",
+    "d": "A healthy dish that is available at almost every street in Andhra Pradesh"
+   }
+  ],
+  "tradition": {
+   "img": "images/AP/tradition-image-10.webp",
+   "d": "Women wear Venkatagiri, Pedana, Bandarulanka, Uppada, Mangalagiri, Dharmavaram sarees. The exclusive metal ware, brass, stone and wood carving from Budithi in Srikakulam District and Veenas from Bobbili and colourful toys from Etikoppaka and Kondapalli highlight the immense talent of the Andhra Pradeshi's."
+  }
+ },
+ "AR": {
+  "name": "Arunachal Pradesh",
+  "capital": "Itanagar",
+  "languages": [
+   "Nisi",
+   "Adi",
+   "Nepali"
+  ],
+  "about": "Arunachal Pradesh is a state in northeast India. It was formed from the North-East Frontier Agency (NEFA) region, and India declared it as a state on 20 February 1987. Itanagar is its capital and largest town. It borders the Indian states of Assam and Nagaland to the south. It shares international borders with Bhutan in the west, Myanmar in the east, and a disputed 1,129 km border with China's Tibet Autonomous Region in the north at the McMahon Line. Arunachal Pradesh is claimed in its entirety by China as South Tibet as part of the Tibet Autonomous Region; China occupied some regions of Arunachal Pradesh in 1962 but later withdrew its forces.",
+  "places": [
+   {
+    "n": "Sela Pass",
+    "img": "images/AR/place-sela.webp",
+    "d": "The Sela Pass is a high-altitude mountain pass located on the border between the Tawang and West Kameng districts in the Indian state of Arunachal Pradesh. It has an elevation of 4170 m and connects the Indian Buddhist town of Tawang to Dirang and Guwahati.",
+    "y": null
+   },
+   {
+    "n": "Tawang Buddhist Monastery",
+    "img": "images/AR/place-monastry.webp",
+    "d": "Tawang Monastery is a Buddhist monastery located in Tawang, Arunachal Pradesh, India. It is the largest monastery in the country. It is situated in the valley of the Tawang Chu, in close proximity to the Chinese and Bhutanese border. The monastery is three stories high.",
+    "y": 1681
+   },
+   {
+    "n": "Gorichen Peak",
+    "img": "images/AR/place-gorichen.webp",
+    "d": "Gori Chen is a glacier-fed mountain group in the Eastern Himalayas. Peaks include the third highest peak in northeast India. It is among the mountains of India that is popular for expeditions and trekkers. Gori Chen provided for training to the 19 Kumaon before its deployment in Siachen in the 1980s.",
+    "y": null
+   },
+   {
+    "n": "Mayodiya Pass",
+    "img": "images/AR/place-mayodiya-pass.webp",
+    "d": "Mayodia Pass (2,655 metres elevation), 56 km from Roing in Dibang Valley district of Arunachal Pradesh state in India, is a popular local tourist attraction due to the November to March winter snow fall which is heaviest in January and February.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Momos",
+    "img": "images/AR/food-momos.webp",
+    "d": "A wheat flour dumpling that is a staple of the Monpa and Sherdukpen tribal cuisine."
+   },
+   {
+    "n": "Chura Sabji",
+    "img": "images/AR/food-chura.webp",
+    "d": "A traditional curry made with fermented cheese, usually yak or cow's milk, and king chili flakes."
+   },
+   {
+    "n": "Mala Roti",
+    "img": "images/AR/food-mala.webp",
+    "d": "A sweet, ring-shaped bread flavored with jaggery, cloves, and cardamom. Great for picnics and treks."
+   },
+   {
+    "n": "Pika pila",
+    "img": "images/AR/food-pika.webp",
+    "d": "A pickle made with bamboo shoots, king chili, and pork fat. A regular accompaniment to meals for the Apatani tribe."
+   },
+   {
+    "n": "Khura",
+    "img": "images/AR/food-khura.webp",
+    "d": "A buckwheat pancake that is a traditional breakfast food."
+   },
+   {
+    "n": "Apong",
+    "img": "images/AR/food-apong.webp",
+    "d": "A rice beer."
+   },
+   {
+    "n": "Bamboo shoots fry",
+    "img": "images/AR/food-bamboo.webp",
+    "d": "A popular dish."
+   },
+   {
+    "n": "Smoked meat",
+    "img": "images/AR/food-smoked.webp",
+    "d": "A popular dish."
+   },
+   {
+    "n": "Fish and wild game meat",
+    "img": "images/AR/food-wild.webp",
+    "d": "A popular dish."
+   },
+   {
+    "n": "Traditional stews",
+    "img": "images/AR/food-stews.webp",
+    "d": "A popular dish."
+   }
+  ],
+  "tradition": {
+   "img": "images/AR/tradition-download.webp",
+   "d": "The traditions of Arunachal Pradesh are deeply rooted in its diverse tribal cultures, including unique weaving techniques, vibrant festivals like Losar, Solung, and Mopin, distinctive attire with intricate designs, traditional dances like Aji Lhamu and Roppi, and a strong emphasis on community life, often marked by the consumption of rice or millet beer during celebrations, each tribe within the state maintains its own unique cultural practices."
+  }
+ },
+ "AS": {
+  "name": "Assam",
+  "capital": "Dispur",
+  "languages": [
+   "Assamese",
+   "Bengali",
+   "Bodo"
+  ],
+  "about": "Assam is a state in northeastern India, south of the eastern Himalayas along the Brahmaputra and Barak River valleys. Assam covers an area of 78,438 km. It is the second largest state in northeastern India by area and the largest in terms of population, with more than 31 million inhabitants. The state is bordered by Bhutan and Arunachal Pradesh to the north; Nagaland and Manipur to the east; Meghalaya, Tripura, Mizoram and Bangladesh to the south; and West Bengal to the west via the Siliguri Corridor, a 22-kilometre-wide strip of land that connects the state to the rest of India. Assamese and Bodo are two of the official languages for the entire state and Meitei (Manipuri) is recognised as an additional official language in three districts of Barak Valley and Hojai district.",
+  "places": [
+   {
+    "n": "Accoland",
+    "img": "images/AS/place-accoland.webp",
+    "d": "Amusement & water park providing a variety of rides, slides & other attractions for all ages."
+   },
+   {
+    "n": "Kamakhya Temple",
+    "img": "images/AS/place-kamakhaya-temple.webp",
+    "d": "The Kamakhya Temple at Nilachal hills in Guwahati, Assam is one of the oldest and most revered centres of Tantric practices, dedicated to the goddess Kamakhya.",
+    "y": 1565,
+    "now": "temple"
+   },
+   {
+    "n": "Kaziranga National Park",
+    "img": "images/AS/place-kaziranga.webp",
+    "d": "Kaziranga National Park is a national park in the Golaghat, Sonitpur, Biswanath and Nagaon districts of the state of Assam, India. KNP has 5 ranges. The park, which hosts two-thirds of the world's Indian rhinoceroses, is a UNESCO World Heritage Site.",
+    "y": 1905
+   },
+   {
+    "n": "Kokochang Waterfalls",
+    "img": "images/AS/place-kokochang.webp",
+    "d": "Kakochang waterfall is also a well-known tourist attraction/picnic spot near Kaziranga. The remains of the historical Numaligarh can also be viewed from this place. The waterfall is located about 13 km from the Bokakhat, a place in the Jorhat Region of Assam.",
+    "y": null
+   },
+   {
+    "n": "Pobitora Wildlife Sanctuary",
+    "img": "images/AS/place-pobitora.webp",
+    "d": "Pobitora Wildlife Sanctuary is a wildlife sanctuary on the southern bank of the Brahmaputra in Morigaon district in Assam, India. It was declared in 1987 and covers 38.85 km², providing grassland and wetland habitat for the Indian rhinoceros.",
+    "y": 1987
+   },
+   {
+    "n": "Purva Tirupati Shri Balaji temple",
+    "img": "images/AS/place-purva.webp",
+    "d": "Purva Tirupati Sri Balaji Mandir was constructed in a plot of land measuring approx. 17 acres of land. The temple was constructed with the blessings of Their Holinesses Shankaracharya Swamijis of Shri Kanchi Kamakoti Peetam, Kancheepuram, Tamil Nadu.",
+    "y": 1998
+   },
+   {
+    "n": "Saraighat Bridge",
+    "img": "images/AS/place-saraighat.webp",
+    "d": "The Saraighat Bridge is a rail-cum-road bridge over Brahmaputra River in Assam, India and is the first of its kind bridge over the river in the state. The length of the bridge is 1492 meters (4895 feet) and the road on the bridge is 7.3 meters (24 feet) wide.",
+    "y": 1962
+   }
+  ],
+  "food": [
+   {
+    "n": "Aloo Pitika",
+    "img": "images/AS/food-aloo-pitika.webp",
+    "d": "Aloo Pitika is a quintessential Assamese comfort food made with mashed potatoes mixed with mustard oil, green chillies, onions, and sometimes boiled eggs"
+   },
+   {
+    "n": "Khar",
+    "img": "images/AS/food-khar.webp",
+    "d": "As you are looking for the most famous dish in Guwahati, Khaar is a famous non-veg dish that has its iteration in every household."
+   },
+   {
+    "n": "Masor Tenga",
+    "img": "images/AS/food-masor.webp",
+    "d": "It is a tangy fish curry made zesty with tomatoes, outenga, fenugreek, sugar and lemon. Therefore, the soup-like dish attains a tastefully tangy flavour."
+   },
+   {
+    "n": "Ou Tenga",
+    "img": "images/AS/food-ou.webp",
+    "d": "Ou Tenga is an elephant apple chutney that is loved across the state of Assam."
+   },
+   {
+    "n": "Paror mangxo",
+    "img": "images/AS/food-paror.webp",
+    "d": "Paror Mangkho is a pigeon-meat curry. Though pigeon meat is banned all over India, it is a delicacy in Assam."
+   }
+  ],
+  "tradition": {
+   "img": "images/AS/tradition-tradition.webp",
+   "d": "Assam has maintained a rich tradition of various traditional crafts for more than two thousand years. Presently, Cane and bamboo craft, bell metal and brass craft, silk and cotton weaving, toy and mask making, pottery and terracotta work, wood craft, jewellery making, musical instruments making, etc."
+  }
+ },
+ "BR": {
+  "name": "Bihar",
+  "capital": "Patna",
+  "languages": [
+   "Bhojpuri",
+   "Hindi",
+   "Maithili"
+  ],
+  "about": "The History of Bihar is one of the most varied in India. Bihar consists of three distinct regions, each has its own distinct history and culture. They are Magadha, Mithila and Bhojpur Chirand, on the northern bank of the Ganga River, in Saran district, has an archaeological record dating from the Neolithic age. Regions of Bihar—such as Magadha, Mithila and Anga—are mentioned in religious texts and epics of ancient India. Mithila is believed to be the centre of Indian power in the Later Vedic period. Mithila first gained prominence after the establishment of the ancient Videha Kingdom. The kings of the Videha were called Janakas. A daughter of one of the Janaks of Mithila, Sita, is mentioned as consort of Lord Rama in the Hindu epic Ramayana. The kingdom later became incorporated into the Vajjika League which had its capital in the city of Vaishali, which is also in Mithila.",
+  "places": [
+   {
+    "n": "Eco Park",
+    "img": "images/BR/place-eco-park.webp",
+    "d": "Rajdhani Vatika, better known as Ecological Park or Eco Park, is a park located at Strand Road in Patna, Bihar. This park was inaugurated in October 2011 by Nitish Kumar, the Chief Minister of Bihar, following an initiative of the Department of Environment and Forest, Bihar.",
+    "y": 2011
+   },
+   {
+    "n": "Gaya Pind Daan",
+    "img": "images/BR/place-gaya-pind-daan.webp",
+    "d": "By performing Pind Daan in Gaya, a person becomes free from his ancestors. That is also called Falgutirtha. By offering Pind Daan here the ancestors attain supreme bliss. With this the person gets freedom from ancestral debt. Lord Vishnu resides in the form of ancestral deity in Gaya area.",
+    "y": null
+   },
+   {
+    "n": "Great Buddha Statue",
+    "img": "images/BR/place-great-buddha-statue.webp",
+    "d": "The Great Buddha statue is one of the popular stops on the Buddhist pilgrimage and tourist routes in Bodh Gaya, Bihar (India). The statue is 18.5 m (61 ft) high representing the Buddha seated in a meditation pose, or dhyana mudra, on a lotus in the open air.",
+    "y": 1989
+   },
+   {
+    "n": "Mahavir Temple",
+    "img": "images/BR/place-hanuman-mandir.webp",
+    "d": "Mahavir Temple is a Hindu temple dedicated to Lord Hanuman, located in Patna, Bihar, India. Every year lakhs of pilgrims come to visit the temple. Acharya Kishore Kunal Mahavir Mandir is the Secretary of the Temple Trust, Patna.",
+    "y": 1985
+   },
+   {
+    "n": "Mahabodhi Temple",
+    "img": "images/BR/place-mahabodhi-temple.webp",
+    "d": "The Mahabodhi Temple , a UNESCO World Heritage Site, is an ancient, but restored Buddhist temple in Bodh Gaya, Bihar, India, marking the location where the Buddha is said to have attained enlightenment. Bodh Gaya is 15 km from Gaya and is about 96 km (60 mi) from Patna.",
+    "y": -250
+   },
+   {
+    "n": "Nalanda",
+    "img": "images/BR/place-nalanda.webp",
+    "d": "Nalanda was an acclaimed Mahavihara, a large Buddhist monastery in the ancient kingdom of Magadha (modern-day Bihar) in India. The site is located about 95 kilometres southeast of Patna near the town of Bihar Sharif, and was a centre of learning from the 5 CE to 1200 CE.",
+    "y": 427
+   },
+   {
+    "n": "Pawapuri",
+    "img": "images/BR/place-pawapuri.webp",
+    "d": "Pawapuri, or Pavapuri (also called Apapapuri, meaning \"the sinless town\"), is a holy site for Jains located in the Nalanda district of Bihar state in eastern India. It is located about 19 kilometres from Rajgir and 101 kilometres from Patna, the capital of Bihar.",
+    "y": -527
+   }
+  ],
+  "food": [
+   {
+    "n": "Litti Chokha",
+    "img": "images/BR/food-litti.webp",
+    "d": "Litti is a wholewheat flour dough ball stuffed with a spiced mixture of satui."
+   },
+   {
+    "n": "Chana Ghugni",
+    "img": "images/BR/food-chana-ghugni.webp",
+    "d": "Chana Ghugni is a popular street food from Bihar that is usually enjoyed as a snack."
+   },
+   {
+    "n": "Thekua",
+    "img": "images/BR/food-thekua.webp",
+    "d": "Thekua, a quintessential Bihari sweet, is an integral part of festivals and celebrations."
+   },
+   {
+    "n": "Khaja",
+    "img": "images/BR/food-khaja.webp",
+    "d": "Among the many Bihar famous sweets, Khaja stands out for its crispy texture and sugary flavour."
+   },
+   {
+    "n": "Sattu Paratha",
+    "img": "images/BR/food-sattu.webp",
+    "d": "Sattu Paratha is another popular dish from Bihar that is usually eaten for breakfast or lunch."
+   },
+   {
+    "n": "Kadhi Bari",
+    "img": "images/BR/food-kadhi-bari.webp",
+    "d": "The Bihari version of kadhi is a yoghurt-based curry made with gram flour and seasoned with mustard seeds, curry leaves, and chillies."
+   },
+   {
+    "n": "Dal Pitha",
+    "img": "images/BR/food-dal-pitha.webp",
+    "d": "This savory dumpling dish is a gem from Bihar's culinary repertoire."
+   },
+   {
+    "n": "Balushahi",
+    "img": "images/BR/food-balushahi.webp",
+    "d": "Makhan Bada is a traditional dessert originating from the Indian subcontinent."
+   },
+   {
+    "n": "Tilkut",
+    "img": "images/BR/food-tilkut.webp",
+    "d": "Tilkut is especially made and eaten during Sakraat or \"Makar sankranti\" festival. It is made of pounded 'til' or sesame seeds and jaggery or sugar."
+   }
+  ],
+  "tradition": {
+   "img": "images/BR/tradition-tradition.webp",
+   "d": "Wherever people from Bihar have migrated, they have taken with them the tradition of Chhath. During chhath worshiper do ritual bathing that follows a period of abstinence and segregation from their main household for four days. On the eve of Chhath, houses and their surroundings are scrupulously cleaned."
+  }
+ },
+ "CH": {
+  "name": "Chandigarh",
+  "capital": "Chandigarh",
+  "languages": [
+   "Hindi",
+   "Punjabi",
+   "Bhojpuri"
+  ],
+  "about": "Chandigarh is a city and union territory in northern India, serving as the shared capital of the states of Punjab and Haryana. Situated near the foothills of the Shivalik range of Himalayas, it borders Haryana to the east and Punjab in the remaining directions. Chandigarh constitutes the bulk of the Chandigarh Capital Region or Greater Chandigarh, which also includes the adjacent satellite cities of Panchkula in Haryana and Mohali in Punjab. It is located 260 km northwest of New Delhi and 229 km southeast of Amritsar and 104 km xsouthwest of Shimla.",
+  "places": [
+   {
+    "n": "Japanese Park",
+    "img": "images/CH/place-japanese-park.webp",
+    "d": "The Japanese Garden is a park located in Sector 31 in the Union Territory of Chandigarh. Built in 2014 on 13 acres of land by the Indian Government, it was inaugurated by Shivraj Patil on 7 November 2014.",
+    "y": 2014
+   },
+   {
+    "n": "Rock Garden",
+    "img": "images/CH/place-rock-garden.webp",
+    "d": "The Rock Garden of Chandigarh is a sculpture garden in Chandigarh, India. It is also known as Nek Chand Saini's Rock Garden of Nathupur after its founder Nek Chand Saini, a government official who started building the garden secretly in his spare time in 1957.",
+    "y": 1976
+   },
+   {
+    "n": "Sukhna Lake",
+    "img": "images/CH/place-sukhna-lake.webp",
+    "d": "Sukhna Lake in Chandigarh, is a reservoir at the foothills (Shivalik hills) of the Himalayas. This 3 km rain fed lake was created in 1958 by damming the Sukhna Choe, a seasonal stream coming down from the Shivalik Hills.",
+    "y": 1958
+   },
+   {
+    "n": "Timber Trail",
+    "img": "images/CH/place-timber-trail.webp",
+    "d": "Timber Trail, located on National Highway 22 in Chandigarh, India, offers a scenic escape with breathtaking views of the Shivalik Hills. It's renowned for its serene environment, luxury accommodations, and adventure activities, making it a popular destination for relaxation and recreation.",
+    "y": 1988
+   }
+  ],
+  "food": [
+   {
+    "n": "Chole Bhature",
+    "img": "images/CH/food-chole-bhature.webp",
+    "d": "A flavorful breakfast dish of spiced chickpeas and deep-fried bread."
+   },
+   {
+    "n": "Lassi",
+    "img": "images/CH/food-lassi.webp",
+    "d": "A traditional yogurt-based drink that comes in sweet and salted varieties"
+   },
+   {
+    "n": "Aloo Paratha",
+    "img": "images/CH/food-aloo-paratha.webp",
+    "d": "A comforting flatbread stuffed with spiced mashed potatoes"
+   },
+   {
+    "n": "Jalebi",
+    "img": "images/CH/food-jalebi.webp",
+    "d": "A crispy, sticky, and sweet dessert of deep-fried flour batter soaked in sugar syrup"
+   }
+  ],
+  "tradition": {
+   "img": "images/CH/tradition-tradition.webp",
+   "d": "Chandigarh has a rich tradition of folk dances, borrowed from the parent states of Punjab and Haryana. The people of the city are very lively and celebrate all the occasions to the fullest, with the folk dances accompanying each of them almost always."
+  }
+ },
+ "CT": {
+  "name": "Chhattisgarh",
+  "capital": "Raipur",
+  "languages": [
+   "Chhattisgarhi",
+   "Hindi",
+   "Surgujia"
+  ],
+  "about": "Chhattisgarh is a landlocked state in Central India. It is the ninth largest state by area, and with a population of roughly 30 million, the seventeenth most populous. It borders seven states (Uttar Pradesh, Madhya Pradesh, Maharashtra, Jharkhand, Odisha, Andhra Pradesh and Telangana. Formerly a part of Madhya Pradesh, it was granted statehood on 1 November 2000 with Raipur as the designated state capital.Chhattisgarh is one of the fastest-developing states in India. Its Gross State Domestic Product is ₹5.09 lakh crore (2023–24 est.), with a per capita GSDP of ₹152,348 (2023–24 est.). A resource-rich state, it has the third largest coal reserves in the country and provides electricity, coal, and steel to the rest of the nation. It also has the third largest forest cover in the country after Madhya Pradesh and Arunachal Pradesh with over 40% of the state covered by forests.",
+  "places": [
+   {
+    "n": "Chitrakote Falls",
+    "img": "images/CT/place-chitrakote.webp",
+    "d": "The Chitrakote Falls is a natural waterfall on the Indravati River, located approximately 38 kilometres to the west of Jagdalpur, in Bastar district in the Indian state of Chhattisgarh. The height of the falls is about 29 metres.",
+    "y": null
+   },
+   {
+    "n": "Ghatarani Waterfalls",
+    "img": "images/CT/place-ghatarani.webp",
+    "d": "Riverside spot for bathing around a forest waterfall, with a Hindu temple, shops & food stalls.",
+    "y": null
+   },
+   {
+    "n": "Achanakmar Wildlife Sanctuary",
+    "img": "images/CT/place-achanakmar.webp",
+    "d": "Achanakmar Wildlife Sanctuary is a sanctuary in Mungeli district of Chhattisgarh and in the Anuppur and Dindori districts of Madhya Pradesh in India.",
+    "y": 1975
+   }
+  ],
+  "food": [
+   {
+    "n": "Muthia",
+    "img": "images/CT/food-muthia.webp",
+    "d": "Steamed dumplings made from rice batter, seasoned with spices, and garnished with sesame seeds and coriander leaves."
+   },
+   {
+    "n": "Bafauri",
+    "img": "images/CT/food-bafauri.webp",
+    "d": "A protein-rich, steamed snack made from soaked and ground chana dal, mixed with spices, and served with chutney or yogurt."
+   },
+   {
+    "n": "Khurma",
+    "img": "images/CT/food-khurma.webp",
+    "d": "A sweet dish made from wheat and rice flour."
+   },
+   {
+    "n": "Chilla",
+    "img": "images/CT/food-chilla.webp",
+    "d": "A popular breakfast dish in Chhattisgarh."
+   }
+  ],
+  "tradition": {
+   "img": "images/CT/tradition-tradition.webp",
+   "d": "Chhattisgarh is renowned for its rich artistic traditions and handicrafts. The state is known for its unique metal craft, bell metal work, terracotta art, and wood carvings. Bastar Dhokra, a traditional form of metal casting, is highly regarded for its intricate designs."
+  }
+ },
+ "DD": {
+  "name": "Daman and Diu",
+  "capital": "Daman",
+  "languages": [
+   "Gujarati",
+   "Hindi",
+   "Marathi"
+  ],
+  "about": "Daman and Diu was a union territory in northwestern India. With an area of 112 km, it was the smallest administrative subdivision of India on the mainland. The territory comprised two districts, Daman and Diu Island, geographically separated by the Gulf of Khambat. The state of Gujarat and the Arabian Sea bordered the territory. A Portuguese colony since the 1500s, these territories were taken over by India with the Annexation of Goa in 1961. Daman and Diu were administered as part of the union territory of Goa, Daman and Diu between 1961 and 1987. After the Goa Opinion Poll, they became separate union territories. In 2019, a legislation was passed to merge the union territories of Daman and Diu with its neighbouring union territory, Dadra and Nagar Haveli, to form the new union territory of Dadra and Nagar Haveli and Daman and Diu with effect from 26 January 2020.",
+  "places": [
+   {
+    "n": "Nagoa Beach",
+    "img": "images/DD/place-nagoa.webp",
+    "d": "Nagoa is the most beautiful and more popular. It is located in Nagoa hamlet of Village Bucharwada and is 8 kms from Diu.",
+    "y": null
+   },
+   {
+    "n": "Diu Fort",
+    "img": "images/DD/place-diu-fort.webp",
+    "d": "The Diu Fortress is a Portuguese-built fortification located on the west coast of India in Diu. The fortress was built as part of Portuguese India's defensive fortifications at the eastern tip of the island of Diu during the 16th century.",
+    "y": 1535
+   },
+   {
+    "n": "INS Khukri Memorial",
+    "img": "images/DD/place-ins.webp",
+    "d": "Indian Naval Ship Khukri was a frigate of the Indian Navy. During the Indo Pak War in 1971, she fell prey to three torpedoes fired by a Pakistan submarine on 9/12/1971 and sank 40 nautical miles off the coast of Diu taking down with her a crew of 18 Officers and 176 Sailors.",
+    "y": 1999
+   },
+   {
+    "n": "Naida Caves",
+    "img": "images/DD/place-cave.webp",
+    "d": "Naida caves, Diu are located outside the city wall of the Diu Fort, Caves feature a big network of tunnels with square hewn steps, which is yet to be fully explored, which was constructed by the Portuguese. You can reach Naida caves in Diu through Delwada which is the nearest railway station.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Dal Dhokli",
+    "img": "images/DD/food-dal-dhokli.webp",
+    "d": "A one-pot dish of wheat dumplings in a spiced lentil broth."
+   },
+   {
+    "n": "Fish curry",
+    "img": "images/DD/food-fish.webp",
+    "d": "A traditional dish made with fresh fish cooked in a spicy, tangy coconut-based gravy"
+   },
+   {
+    "n": "Patra ni Macchi",
+    "img": "images/DD/food-patra.webp",
+    "d": "A Parsi dish of fish marinated in a green chutney and wrapped in banana leaves for steaming"
+   }
+  ],
+  "tradition": {
+   "img": "images/DD/tradition-tradition.webp",
+   "d": "The people of Daman and Diu, popularly referred to as Damania, have their roots in the state of Gujarat. They follow customs and traditions similar to those of Gujarat. The common language spoken here is Gujarati. The Damania community includes Hindus, Muslims, and Christians. Their socio-cultural life reflects a blend of European, tribal, and Indian heritage."
+  }
+ },
+ "DL": {
+  "name": "Delhi",
+  "capital": "New Delhi",
+  "languages": [
+   "Hindi",
+   "Punjabi",
+   "Urdu"
+  ],
+  "about": "Delhi, officially the National Capital Territory (NCT) of Delhi, is a city and a union territory of India containing New Delhi, the capital of India. Straddling the Yamuna river, but spread chiefly to the west, or beyond its right bank, Delhi shares borders with the state of Uttar Pradesh in the east and with the state of Haryana in the remaining directions. Delhi became a union territory on 1 November 1956 and the NCT in 1995. The NCT covers an area of 1,484 square kilometres. According to the 2011 census, Delhi's city proper population was over 11 million, while the NCT's population was about 16.8 million.",
+  "places": [
+   {
+    "n": "Qutub Minar",
+    "img": "images/DL/place-qutub.webp",
+    "d": "The Qutb Minar, also spelled Qutub Minar and Qutab Minar, is a minaret and victory tower comprising the Qutb complex, which lies at the site of Delhi's oldest fortified city, Lal Kot, founded by the Tomar Rajputs.It is a UNESCO World Heritage Site in the Mehrauli area of South Delhi, India.",
+    "y": 1199
+   },
+   {
+    "n": "Swaminarayan Akshardham",
+    "img": "images/DL/place-swaminarayan.webp",
+    "d": "'Akshardham' means the divine abode of God. It is hailed as an eternal place of devotion, purity and peace. Swaminarayan Akshardham at New Delhi is a Mandir – an abode of God, a Hindu house of worship, and a spiritual and cultural campus dedicated to devotion, learning and harmony.",
+    "y": 2005
+   },
+   {
+    "n": "Humayun's Tomb",
+    "img": "images/DL/place-humayun.webp",
+    "d": "Humayun's tomb is the tomb of Emperor Mirza Nasir al-Din Muhammad commonly known as Humayun situated in Delhi, India.",
+    "y": 1572
+   },
+   {
+    "n": "India Gate",
+    "img": "images/DL/place-india-gate.webp",
+    "d": "The India Gate is a war memorial located near the Rajpath on the eastern edge of the \"ceremonial axis\" of New Delhi.",
+    "y": 1931
+   },
+   {
+    "n": "Lotus Temple",
+    "img": "images/DL/place-lotus.webp",
+    "d": "The Lotus Temple is a House of Worship in New Delhi, India. It was completed in December 1986. Notable for its lotus-like shape, it has become a prominent attraction in the city. Like all Houses of Worship, the Lotus Temple is open to all, regardless of religion or any other qualification.",
+    "y": 1986
+   }
+  ],
+  "food": [
+   {
+    "n": "Chole Bhature",
+    "img": "images/DL/food-chole.webp",
+    "d": "A popular dish made with chickpeas and fried bread"
+   },
+   {
+    "n": "Gol gappa",
+    "img": "images/DL/food-gol-gappa.webp",
+    "d": "A classic street food that's popular in many cities"
+   },
+   {
+    "n": "Kathi rolls",
+    "img": "images/DL/food-kathi.webp",
+    "d": "A non-messy street wrap that originated in West Bengal"
+   },
+   {
+    "n": "Bhel puri",
+    "img": "images/DL/food-bhel.webp",
+    "d": "A crunchy snack that's full of flavor"
+   }
+  ],
+  "tradition": {
+   "img": "images/DL/tradition-tradition.webp",
+   "d": "The people of Delhi celebrate the traditional festival of 'Phoolwalo-Ki-Sair' with great joy. Other festivals celebrated by the Delhites are Diwali, Dusshera, Holi, Id-Ul-Fitr, Lohri, Mahavir Jayanti, Durga Puja, Holi, Lohri, Chhath, Krishna Janmastami, Maha Shivaratri, Eid ul-Fitr, Moharram and Buddha Jayanti."
+  }
+ },
+ "DN": {
+  "name": "Dadra and Nagar Haveli",
+  "capital": "Silvassa",
+  "languages": [
+   "Bhili",
+   "Gujarati",
+   "Marathi"
+  ],
+  "about": "Dadra and Nagar Haveli is a district of the union territory of Dadra and Nagar Haveli and Daman and Diu in western India. It is composed of two separate geographical entities: Nagar Haveli, wedged in between Maharashtra and Gujarat states 1 km to the north-west, and the smaller enclave of Dadra, which is surrounded by Gujarat. Silvassa is the administrative headquarters of Dadra and Nagar Haveli.",
+  "places": [
+   {
+    "n": "Dudhni Lake",
+    "img": "images/DN/place-dhudni.webp",
+    "d": "Dudhni Lake is a large reservoir in Silvassa, India, that's known for its natural beauty and water sports. It's a popular tourist destination in the union territory of Dadra and Nagar Haveli."
+   },
+   {
+    "n": "Deer Park",
+    "img": "images/DN/place-deer.webp",
+    "d": "Although the name suggests that the park is exclusively for deer, the Deer Park is also home to a wide variety of birds and rabbits. This is one of the high-altitude animal parks in India and is easily accessible by road. The Sambar and Chital species of deer can be found in the park."
+   },
+   {
+    "n": "Silvassa Vasona Lion Safari",
+    "img": "images/DN/place-lion.webp",
+    "d": "The park is a part of Dadra and Nagar Haveli Wildlife Sanctuary and also shares the neighbourhood with the Satmalia Deer Park. Built with an aim to preserve Asiatic lions, the Lion Safari Park remains open from 9 am to 5 pm and lies at a distance of 10 km from Silvassa."
+   }
+  ],
+  "food": [
+   {
+    "n": "Undhiyu",
+    "img": "images/DN/food-undhiyu.webp",
+    "d": "A winter dish made with vegetables, beans, yams, and herbs, cooked in an inverted clay pot"
+   },
+   {
+    "n": "Khatta Meetha Bhaat",
+    "img": "images/DN/food-meetha.webp",
+    "d": "A sweet and sour rice dish"
+   }
+  ],
+  "tradition": {
+   "img": "images/DN/tradition-tradition.webp",
+   "d": "The different types of folk and tribal dances of Dadra and Nagar Haveli include the Tarpa Dance, Bhawada Dance, Dhol Dance and Tur and Thali Dance. Situated right opposite Tribal Museum, the Church of Our Lady of Piety is one of the oldest churches in the region."
+  }
+ },
+ "GA": {
+  "name": "Goa",
+  "capital": "Panaji",
+  "languages": [
+   "Konkani",
+   "Marathi",
+   "Hindi"
+  ],
+  "about": "Goa is a state on the southwestern coast of India within the Konkan region, geographically separated from the Deccan highlands by the Western Ghats. It is bound by the Indian states of Maharashtra to the north, and Karnataka to the east and south, with the Arabian Sea in the west. It is India's smallest state by area and fourth-smallest by population. Goa has the 2nd highest GDP per capita among all Indian states, two and a half times as high as the GDP per capita of the country as a whole. The Eleventh Finance Commission of India named Goa the best-placed state because of its infrastructure, and India's National Commission on Population rated it as having the best quality of life in India. It is the second-highest ranking among Indian states in the human development index.",
+  "places": [
+   {
+    "n": "Palolem Beach",
+    "img": "images/GA/place-pabo.webp",
+    "d": "Pollem Beach is a sandy beach in Goa, India, that's known for its clear water, palm trees, and scenic beauty. It's located near the Karnataka border and is one of Goa's most beautiful beaches.",
+    "y": null
+   },
+   {
+    "n": "Baga Beach",
+    "img": "images/GA/place-baga.webp",
+    "d": "Baga Beach is a famous beach in North Goa, India. It's known for its lively atmosphere, golden sands, and water sports.",
+    "y": null
+   },
+   {
+    "n": "Big Daddy Casino",
+    "img": "images/GA/place-big.webp",
+    "d": "Big Daddy Casino India is the largest floating casino in Asia, renowned for its grandeur and celebrity-filled events. With a wide range of popular casino games, including Indian Teen Patti and American Roulette, players of all levels can enjoy the thrill of gambling.",
+    "y": 2013
+   }
+  ],
+  "food": [
+   {
+    "n": "Goan fish curry",
+    "img": "images/GA/food-goan.webp",
+    "d": "A staple of Goan cuisine, this dish is made with fish, coconut, and spices. It's also known as Xitti Kodi."
+   },
+   {
+    "n": "Prawn balchao",
+    "img": "images/GA/food-prawn.webp",
+    "d": "A pungent dish that originated during Goa's Portuguese colonization."
+   },
+   {
+    "n": "Pork vindaloo",
+    "img": "images/GA/food-pork.webp",
+    "d": "A spicy curry that originated from a Portuguese sailor's dish. Goan cooks added palm vinegar, chili peppers, and spices."
+   },
+   {
+    "n": "Chicken cafreal",
+    "img": "images/GA/food-chicken.webp",
+    "d": "A spicy dish made with whole chicken legs, spices, and herbs. It originated from the Portuguese colonies in Africa."
+   }
+  ],
+  "tradition": {
+   "img": "images/GA/tradition-tradition.webp",
+   "d": "Apart from the Pre-Portuguese political history of Goa, Goa has a rich cultural heritage. Goa since ancient times celebrated a number of festivals such as the shigmo, the Zagor, Ganesh Chaturthi, Diwali etc. Many villages in Goa are noted for their peculiar rituals, folk festivals, folk dances, folk music etc."
+  }
+ },
+ "GJ": {
+  "name": "Gujarat",
+  "capital": "Gandhinagar",
+  "languages": [
+   "Gujarati",
+   "Hindi",
+   "Marathi"
+  ],
+  "about": "Gujarat is a state along the western coast of India. Its coastline of about 1,600 km is the longest in the country, most of which lies on the Kathiawar peninsula. Gujarat is the fifth-largest Indian state by area, covering some 196,024 km; and the ninth-most populous state, with a population of 60.4 million in 2011. It is bordered by Rajasthan to the northeast, Dadra and Nagar Haveli and Daman and Diu to the south, Maharashtra to the southeast, Madhya Pradesh to the east, and the Arabian Sea and the Pakistani province of Sindh to the west. Gujarat's capital city is Gandhinagar, while its largest city is Ahmedabad. The Gujarati's are indigenous to the state and their language, Gujarati, is the state's official language.",
+  "places": [
+   {
+    "n": "Sabarmati Riverfront",
+    "img": "images/GJ/place-sabarmati.webp",
+    "d": "Sabarmati Riverfront is a waterfront being developed along the banks of Sabarmati river in Ahmedabad, India. Proposed in the 1960s, the construction began in 2005.",
+    "y": 2012
+   },
+   {
+    "n": "Statue of Unity",
+    "img": "images/GJ/place-statue.webp",
+    "d": "The Statue of Unity is the world's tallest statue with a height of 182 metres.",
+    "y": 2018
+   },
+   {
+    "n": "Somnath Mahadev Mandir",
+    "img": "images/GJ/place-somnath.webp",
+    "d": "Somnath temple or Deo Patan, is a Hindu temple, located in Prabhas Patan, Veraval in Gujarat, India. It is one of the most sacred pilgrimage sites the Tirtha Kshetra for Hindus and is the first among the twelve jyotirlinga shrines of Shiva.",
+    "y": 1951,
+    "now": "temple"
+   },
+   {
+    "n": "White Desert of Kutch",
+    "img": "images/GJ/place-white.webp",
+    "d": "The Rann of Kachchh is a salt marshy land in the Thar Desert in the Kachchh district of western Gujarat. It lies between Gujarat in India and the Sindh province in Pakistan.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Dhokla",
+    "img": "images/GJ/food-dhokla.webp",
+    "d": "A soft, tangy snack that's a comfort food and symbol of Gujarati culture"
+   },
+   {
+    "n": "Handvo",
+    "img": "images/GJ/food-handvo.webp",
+    "d": "A savory cake made from fermented rice and lentils, and often includes vegetables and peanuts"
+   },
+   {
+    "n": "Fafda jalebi",
+    "img": "images/GJ/food-fafda.webp",
+    "d": "A classic combination of the savory snack fafda and the sweet dessert jalebi"
+   },
+   {
+    "n": "Gujarati kadhi",
+    "img": "images/GJ/food-kadhi.webp",
+    "d": "A traditional white-colored dish made from sour curd, spiced gram flour, and sweetened with jaggery or sugar"
+   },
+   {
+    "n": "Khakhra",
+    "img": "images/GJ/food-khakra.webp",
+    "d": "A thin cracker made from mat bean, wheat flour, and oil"
+   },
+   {
+    "n": "Basundi",
+    "img": "images/GJ/food-basundi.webp",
+    "d": "A smooth, sweet, and aromatic dessert made from thickened milk, sugar, elaichi, and Kesar"
+   },
+   {
+    "n": "Thepla",
+    "img": "images/GJ/food-thepla.webp",
+    "d": "Thepla is a soft Indian flatbread"
+   },
+   {
+    "n": "Undhiyu",
+    "img": "images/GJ/food-undhiyu.webp",
+    "d": "A winter dish of mixed vegetables and fenugreek dumplings, slow-cooked upside down in an earthen pot."
+   }
+  ],
+  "tradition": {
+   "img": "images/GJ/tradition-tradition.webp",
+   "d": "Gujarat's most famous festival is Navratri, celebrated energetically over nine nights to honor Goddess Durga. People wear colorful traditional clothes and enjoy dances like Garba and Dandiya Raas all night long. Uttarayan: On January 14th each year, Gujarat hosts a big kite festival."
+  }
+ },
+ "HP": {
+  "name": "Himachal Pradesh",
+  "capital": "Shimla",
+  "languages": [
+   "Hindi",
+   "Pahari",
+   "Kangri"
+  ],
+  "about": "Himachal Pradesh is a state in the northern part of India. Situated in the Western Himalayas, it is one of the thirteen mountain states and is characterised by an extreme landscape featuring several peaks and extensive river systems. Himachal Pradesh is the northernmost state of India and shares borders with the union territories of Jammu and Kashmir and Ladakh to the north, and the states of Punjab to the west, Haryana to the southwest, Uttarakhand to the southeast and a very narrow border with Uttar Pradesh to the south. The state also shares an international border to the east with the Tibet Autonomous Region in China. Himachal Pradesh is also known as Dev Bhoomi, meaning 'Land of Gods' and Veer Bhoomi which means 'Land of the Brave'.",
+  "places": [
+   {
+    "n": "Solang Valley",
+    "img": "images/HP/place-solang.webp",
+    "d": "Solang Valley derives its name from a combination of the words Solang (Nearby village) and Nallah (water stream).",
+    "y": null
+   },
+   {
+    "n": "Triund Hill",
+    "img": "images/HP/place-trihund.webp",
+    "d": "Triund Hill is a popular trekking destination in the Dhauladhar Mountains of Himachal Pradesh, India. It's known for its panoramic views of the Kangra Valley and the Dhauladhar mountain ranges.",
+    "y": null
+   },
+   {
+    "n": "Spiti Valley",
+    "img": "images/HP/place-lake.webp",
+    "d": "Spiti is a high-altitude region of the Himalayas, located in the north-eastern part of the northern Indian state of Himachal Pradesh.",
+    "y": null
+   },
+   {
+    "n": "Rohtang Pass",
+    "img": "images/HP/place-rohtang.webp",
+    "d": "Rohtang Pass is a high mountain pass (elevation 3,980 m) on the eastern end of the Pir Panjal Range of the Himalayas around 51 km from Manali in the Indian state of Himachal Pradesh. It connects the Kullu Valley with the Lahaul and Spiti Valleys of Himachal Pradesh, India.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Siddu",
+    "img": "images/HP/food-siddu.webp",
+    "d": "Siddu is a mostly loved dish in Himachal Pradesh, made from wheat flour and often served alongside vegetables or mutton with Pure Desi Ghee."
+   },
+   {
+    "n": "Tudkiya Bhaat",
+    "img": "images/HP/food-tudkiya.webp",
+    "d": "A traditional Himachali pulao with an added dose of lentils, potatoes, yogurt, vegetables like tomatoes, garlic, ginger, onions, and basic spices."
+   },
+   {
+    "n": "Himachali Dhaam",
+    "img": "images/HP/food-himachali.webp",
+    "d": "Dhaam is a traditional Himachali meal that is delicious as well as nutritious.This thali includes rice, Madra, curry, dal, rajma, khatta, and whatnot."
+   },
+   {
+    "n": "Madra",
+    "img": "images/HP/food-madar.webp",
+    "d": "Prepared with soaked chickpeas, fresh vegetables, and a whole lot of love."
+   },
+   {
+    "n": "Bhey",
+    "img": "images/HP/food-bhey.webp",
+    "d": "Bhey is a traditional Himachal Pradesh dish. It is made using thinly sliced lotus stems. The stems are cooked with besan, onion, ginger, and garlic."
+   },
+   {
+    "n": "Chha gosht",
+    "img": "images/HP/food-chha.webp",
+    "d": "The marinated lamb is cooked in besan and yogurt gravy."
+   }
+  ],
+  "tradition": {
+   "img": "images/HP/tradition-tradition.webp",
+   "d": "The North Indian state of Himachal Pradesh is a state that has remained largely uninfluenced by Western culture. Himachal Pradesh is a multi-religion practising, multicultural and multilingual state. Some of the most commonly spoken languages are Hindi and the various Pahari languages. The Hindu communities residing in Himachal include the Brahmins, Rajputs, Kannets, Rathis and Kolis. There is also a tribal population in the state which mainly comprises Gaddis, Kinnarms, Gujjars, Pangawals and Lahaulis."
+  }
+ },
+ "HR": {
+  "name": "Haryana",
+  "capital": "Chandigarh",
+  "languages": [
+   "Hindi",
+   "Haryanvi",
+   "Punjabi"
+  ],
+  "about": "Haryana is a state located in the northern part of India. It was carved out after the linguistic reorganisation of Punjab on 1 November 1966. It is ranked 21st in terms of area, with less than 1.4% (44,212 km2 or 17,070 sq mi) of India's land area. The state capital is Chandigarh, which it shares with the neighbouring state of Punjab; the most populous city is Faridabad, a part of the National Capital Region. The city of Gurgaon is among India's largest financial and technology hubs. Haryana has 6 administrative divisions, 22 districts, 72 sub-divisions, 93 revenue tehsils, 50 sub-tehsils, 140 community development blocks, 154 cities and towns, 7,356 villages, and 6,222 villages panchayats.",
+  "places": [
+   {
+    "n": "Sultanpur National Park",
+    "img": "images/HR/place-park.webp",
+    "d": "Sultanpur National Park (Ramsar site )(formerly Sultanpur Bird Sanctuary) is located at Sultanpur village on Gurugram-Jhajjar highway, 15 km from Gurugram, Haryana and 50 km from Delhi in India. This covers approximately 142.52 hectares",
+    "y": 1972
+   },
+   {
+    "n": "Heritage Transport Museum",
+    "img": "images/HR/place-heritage.webp",
+    "d": "The Heritage Transport Museum is India's major museum dealing with the history of human transportation. It is located at Tauru (Taoru) in the Nuh district of the state of Haryana.The collection focuses on the development of transport in India.",
+    "y": 2013
+   }
+  ],
+  "food": [
+   {
+    "n": "Singri Ki Sabzi",
+    "img": "images/HR/food-singri.webp",
+    "d": "It is prepared by soaking singri in turmeric water and different spices are added."
+   },
+   {
+    "n": "Bajra Aloo Roti",
+    "img": "images/HR/food-aloo.webp",
+    "d": "It is prepared with bajra flour, mashed potatoes, garlic, and a little garam masala."
+   },
+   {
+    "n": "Mixed Dhal",
+    "img": "images/HR/food-mix.webp",
+    "d": "The Mixed Dhal dish is a blended dish of all major pulses like chana dal, toor dal, masoor dal, and moong dal available in the state, and cooked with tomatoes, curd, garam masala."
+   },
+   {
+    "n": "Bajara Khichri",
+    "img": "images/HR/food-khich.webp",
+    "d": "The bajara is soaked overnight, and is cooked along with moong dal in a pressure cooker. It is a healthy dish which helps in weight loss."
+   },
+   {
+    "n": "Rajma Chawal",
+    "img": "images/HR/food-rajma.webp",
+    "d": "Beans are boiled and soaked overnight and are used to mix with gravy."
+   }
+  ],
+  "tradition": {
+   "img": "images/HR/tradition-tradition.webp",
+   "d": "Haryana has a rich tradition of dances for various occasions (weddings, festivals, etc.) and seasons (harvest, sowing of seeds, monsoon, etc.). Some of the forms of Folk dances of Haryana are Khoria Dance, Saang Dance, Chhath Dance, Khoria Dance, Ghoomar Dance, Ras Leela, Jhumar Dance, and Loor dance."
+  }
+ },
+ "JH": {
+  "name": "Jharkhand",
+  "capital": "Ranchi",
+  "languages": [
+   "Hindi",
+   "Kortha",
+   "Bengali"
+  ],
+  "about": "Jharkhand is a state in eastern India. The state shares its border with the states of West Bengal to the east, Chhattisgarh to the west, Uttar Pradesh to the northwest, Bihar to the north and Odisha to the south. It is the 15th largest state by area, and the 14th largest by population. Hindi is the official language of the state. The city of Ranchi is its capital and Dumka its sub-capital. The state is known for its waterfalls, hills and holy places; Baidyanath Dham, Parasnath, Dewri and Rajrappa are major religious sites. Jharkhand is primarily rural, with about 24% of its population living in cities as of 2011.",
+  "places": [
+   {
+    "n": "Jubilee Park",
+    "img": "images/JH/place-jubliee.webp",
+    "d": "Jubilee Park is an urban park located in Jamshedpur, Jharkhand, India.",
+    "y": 1958
+   },
+   {
+    "n": "Dassam Falls",
+    "img": "images/JH/place-dassam.webp",
+    "d": "The Dassam Falls (also known as Dassam Ghagh) is a waterfall located near Taimara village in the Bundu subdivision of Ranchi district in the Indian state of Jharkhand. The Falls are 144 feet in height, formed by the waterflow of the Kanchi River.",
+    "y": null
+   },
+   {
+    "n": "Jagannath Mandir",
+    "img": "images/JH/place-jag.webp",
+    "d": "The Jagannath Temple is a Hindu temple dedicated to the god Jagannath, a form of Vishnu in Hinduism and two of his siblings, Balaram and Subhadra, alongside Sudarshan",
+    "y": 1691
+   }
+  ],
+  "food": [
+   {
+    "n": "Dhuska",
+    "img": "images/JH/food-dhuska.webp",
+    "d": "The main ingredients in this savoury fried bread dish are powdered rice, powdered chana dal."
+   },
+   {
+    "n": "Malpua",
+    "img": "images/JH/food-malpua.webp",
+    "d": "Malpua, or sometimes shortened to pua, is a sweetened breakfast served with morning tea"
+   },
+   {
+    "n": "Handia",
+    "img": "images/JH/food-handia.webp",
+    "d": "Handia is a rice beer originating from the Indian subcontinent."
+   }
+  ],
+  "tradition": {
+   "img": "images/JH/tradition-tradition.webp",
+   "d": "Jharkhand is a state in eastern India known for its rich cultural heritage and diverse traditions. The traditions of Jharkhand include festivals, folk dances, and traditional clothing."
+  }
+ },
+ "JK": {
+  "name": "Jammu and Kashmir",
+  "capital": "Srinagar (summer), Jammu (winter)",
+  "languages": [
+   "Kashmiri",
+   "Dogri",
+   "Ladakhi"
+  ],
+  "about": "Jammu and Kashmir is a region administered by India as a union territory and consists of the southern portion of the larger Kashmir region, which has been the subject of a dispute between India and Pakistan since 1947 and between India and China since 1959. The Line of Control separates Jammu and Kashmir from the Pakistani-administered territories of Azad Kashmir and Gilgit-Baltistan in the west and north. It lies to the north of the Indian states of Himachal Pradesh and Punjab and to the west of Ladakh which is administered by India as a union territory.",
+  "places": [
+   {
+    "n": "Vaishno Devi Mandir",
+    "img": "images/JK/place-vaishno.webp",
+    "d": "The Vaishno Devi Mandir is a sacred Hindu temple in the Trikuta Mountains of Jammu and Kashmir, India. It is dedicated to the goddess Vaishno Devi, who is believed to be a manifestation of the Hindu goddess Durga."
+   },
+   {
+    "n": "Leh–Manali Highway",
+    "img": "images/JK/place-leh.webp",
+    "d": "The Leh–Manali Highway is a 428 km (266 mi) long highway in northernmost India connecting Leh, the capital of the Union Territory of Ladakh, to Manali in the state of Himachal Pradesh. It crosses four passes: Rohtang La, Baralacha La, Lungalacha Ka, Tanglang La.",
+    "y": 1989
+   },
+   {
+    "n": "Surinsar Lake",
+    "img": "images/JK/place-lake.webp",
+    "d": "Surinsar Lake is situated 42 km (26 mi) from Jammu city by road, surrounded by hills and dense forests, and has some mythological importance. Surinsar and Mansar Lakes are considered as twin lakes, as Mansar is located 9 km (5.6 mi) away from it.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Rogan Josh",
+    "img": "images/JK/food-rogan.webp",
+    "d": "A fragrant lamb curry"
+   },
+   {
+    "n": "Yakhni",
+    "img": "images/JK/food-yakhni.webp",
+    "d": "A yogurt-based stew made with mutton, cardamom, clove, bay leaves, cinnamon, and saffron"
+   },
+   {
+    "n": "Dum aloo",
+    "img": "images/JK/food-dum-aloo.webp",
+    "d": "A vegetarian dish of deep-fried baby potatoes in a spicy tomato gravy"
+   }
+  ],
+  "tradition": {
+   "img": "images/JK/tradition-tradition.webp",
+   "d": "Jammu and Kashmir has a rich and diverse culture that includes festivals, music, dance, literature, food, and arts and crafts. The region's culture is influenced by Buddhism, Sufism, and Hinduism."
+  }
+ },
+ "KA": {
+  "name": "Karnataka",
+  "capital": "Bengaluru",
+  "languages": [
+   "Kannada",
+   "Urdu",
+   "Telugu"
+  ],
+  "about": "Karnataka is a state in the southwestern region of India. It was formed as Mysore State on 1 November 1956, with the passage of the States Reorganisation Act, and renamed Karnataka in 1973. The state is bordered by the Lakshadweep Sea to the west, Goa to the northwest, Maharashtra to the north, Telangana to the northeast, Andhra Pradesh to the east, Tamil Nadu to the southeast, and Kerala to the southwest. With 61,130,704 inhabitants at the 2011 census, Karnataka is the eighth-largest state by population, comprising 31 districts. With 15,257,000 residents, the state capital Bengaluru is the largest city of Karnataka.",
+  "places": [
+   {
+    "n": "ISKCON Temple Bangalore",
+    "img": "images/KA/place-isckon.webp",
+    "d": "Sri Radha Krishna-Chandra Temple is one of the largest Krishna-Hindu temples in the world. It is situated in Bangalore in the Indian state of Karnataka. The temple is dedicated to Hindu deities Radha Krishna and propagates monotheism as mentioned in Chandogya Upanishad.",
+    "y": 1997
+   },
+   {
+    "n": "Wonderla Bengaluru",
+    "img": "images/KA/place-wonder.webp",
+    "d": "Wonderla is the largest chain of amusement parks in India. It is owned and operated by Wonderla Holidays Limited which is headquartered near Bidadi, 28 kilometres (17 mi) from Bengaluru, Karnataka. It operates 4 amusement parks in Kochi, Bangalore, Hyderabad and Bhubaneswar.",
+    "y": 2005
+   },
+   {
+    "n": "Mysuru Palace",
+    "img": "images/KA/place-mysuru.webp",
+    "d": "Mysore Palace, also known as Amba Vilas Palace, is a historical palace and a royal residence. It is located in Mysore, Karnataka, India. It used to be the official residence of the Wadiyar dynasty and the seat of the Kingdom of Mysore.",
+    "y": 1912
+   },
+   {
+    "n": "Jog Falls",
+    "img": "images/KA/place-jog.webp",
+    "d": "Jog Falls is a waterfall on the Sharavati river located in Sagara taluk of Shivamogga District and its view point in Kargal town of Shimoga district, Karnataka, India.",
+    "y": null
+   },
+   {
+    "n": "Ibrahim Rauza",
+    "img": "images/CT/place-ibrahim.webp",
+    "d": "The Ibrahim Rauza is a funerary complex featuring a mausoleum and a mosque, which are very similar in style, with a fountain between them. Following the example of many Indo-Islamic monuments, the complex is raised on a plinth within an enclosed gated space.",
+    "y": 1627
+   }
+  ],
+  "food": [
+   {
+    "n": "Mysore Pak",
+    "img": "images/KA/food-mysuru.webp",
+    "d": "A dense, rich, and buttery sweet made with gram flour, sugar, and ghee. It's often garnished with chopped nuts."
+   },
+   {
+    "n": "Haalbai",
+    "img": "images/KA/food-haalbai.webp",
+    "d": "A sweet made with rice, coconut, jaggery, and coconut milk. It's often served during festive seasons."
+   },
+   {
+    "n": "Dharwad Peda",
+    "img": "images/KA/food-dharwad.webp",
+    "d": "Dharwad Peda An iconic sweet from Dharwad."
+   },
+   {
+    "n": "Akki Rotti",
+    "img": "images/KA/food-roti.webp",
+    "d": "A rice roti that's often served with Coorg Pandi Curry."
+   },
+   {
+    "n": "Bisi Bele Bath",
+    "img": "images/KA/food-bisi.webp",
+    "d": "A wholesome dish of rice, lentils, vegetables, and spices. It's similar to masala khichdi in North India."
+   }
+  ],
+  "tradition": {
+   "img": "images/KA/tradition-tradition.webp",
+   "d": "People in Karnataka are accustomed to eating food served on banana leaves. Talking about dressing, during festivals and weddings, men and women in Karanataka typically wear Dhoti, Kurta, Sari, Mysore Peta, Kanchipuram sarees, Iikal sari, and other traditional garments."
+  }
+ },
+ "KL": {
+  "name": "Kerala",
+  "capital": "Thiruvananthapuram",
+  "languages": [
+   "Malayalam",
+   "Tamil",
+   "Tulu"
+  ],
+  "about": "Kerala, is a state on the Malabar Coast of India. It was formed on 1 November 1956, following the passage of the States Reorganisation Act, by combining Malayalam-speaking regions of the erstwhile regions of Cochin, Malabar, South Canara, and Travancore.Spread over 38,863 km2 (15,005 sq mi), Kerala is the 14th smallest Indian state by area. It is bordered by Karnataka to the north and northeast, Tamil Nadu to the east and south, and the Lakshadweep Sea to the west. With 33 million inhabitants as per the 2011 census, Kerala is the 13th-largest Indian state by population. It is divided into 14 districts with the capital being Thiruvananthapuram. Malayalam is the most widely spoken language and is also the official language of the state.",
+  "places": [
+   {
+    "n": "Varkala Beach",
+    "img": "images/KL/place-var.webp",
+    "d": "Varkala Beach is a peaceful beach in the town of Varkala, Kerala, India. It's known for its golden sands, dramatic cliffs, and clear blue waters.",
+    "y": null
+   },
+   {
+    "n": "Tea Gardens",
+    "img": "images/KL/place-tea.webp",
+    "d": "A tea garden is an outdoor space where tea and light refreshments are served, or any garden with which the drinking of tea is associated. Especially in India, it is also a common term for a tea plantation.",
+    "y": 1880
+   },
+   {
+    "n": "Rajamalai (Eravikulam) National Park",
+    "img": "images/KL/place-raja.webp",
+    "d": "Eravikulam National Park is a 97 km2 national park located along the Western Ghats in the Idukki and Ernakulam districts of Kerala in India. The park is situated between 10º05'N and 10º20' north, and 77º0' and 77º10' east and is the first national park in Kerala. It was established in 1978.",
+    "y": 1978
+   }
+  ],
+  "food": [
+   {
+    "n": "Puttu and kadala curry",
+    "img": "images/KL/food-puttu.webp",
+    "d": "Puttu is a cylindrical steamed rice cake cooked in a mould with grated coconut."
+   },
+   {
+    "n": "Appam with stew",
+    "img": "images/KL/food-appam.webp",
+    "d": "Appam is a Keralan staple made from fermented rice flour and coconut milk."
+   },
+   {
+    "n": "Palada payasam",
+    "img": "images/KL/food-payasam.webp",
+    "d": "A sweet rice kheer prepared with palada is a delicacy made in almost all Kerala households during the festival of Onam and many other special occasions."
+   }
+  ],
+  "tradition": {
+   "img": "images/KL/tradition-tradition.webp",
+   "d": "The culture of Kerala has developed over the past millennia, with influences from other parts of India and abroad.It is defined by its antiquity and the organic continuity sustained by the Malayali people. Modern Kerala society took shape owing to migrations from different parts of India and abroad throughout Classical Antiquity."
+  }
+ },
+ "LD": {
+  "name": "Lakshadweep",
+  "capital": "Kavaratti",
+  "languages": [
+   "Malayalam",
+   "Tamil",
+   "Bengali"
+  ],
+  "about": "Lakshadweep is a union territory of India. It is an archipelago of 36 islands divided into three island subgroups: the Amindivi Islands in the north, the Laccadive Islands (separated from Amindivi roughly by the 11th parallel north), and the atoll of Minicoy to the south of the Nine Degree Channel. The islands are located between the Arabian Sea to the west and the Laccadive Sea to the east, about 220–440 km (140–270 mi) off the Malabar Coast of mainland India.The islands occupy a total land area of approximately 32.62 km2 (12.59 sq mi) with a population of 64,473 as per the 2011 census across the ten inhabited islands. There is a 132 km (82 mi) long coastline with a lagoon area of 4,200 km2 (1,600 sq mi), territorial waters of 20,000 km2 (7,700 sq mi) and an exclusive economic zone of 400,000 km2 (150,000 sq mi).",
+  "places": [
+   {
+    "n": "Agatti Island",
+    "img": "images/LD/place-agatti.webp",
+    "d": "Agatti Island is a 7.6 km long island, situated on a coral atoll called Agatti atoll in the Union Territory of Lakshadweep, India. It is 459 km (285 mi) west of the city of Kochi.",
+    "y": null
+   },
+   {
+    "n": "Pitti Bird Sanctuary",
+    "img": "images/LD/place-bird.webp",
+    "d": "The Pitti Bird Sanctuary is an uninhabited island in the Lakshadweep archipelago, primarily known as a crucial nesting site for various seabirds like the Sooty Tern, Greater Crested Tern, and Brown Noddy, making it a significant birdwatching destination; it's also a turtle nesting area and offers opportunities for snorkeling and diving around its coral reefs due to its rich marine life.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Tuna Thoran",
+    "img": "images/LD/food-tuna.webp",
+    "d": "Tuna Thoran reflects the islanders' reliance on the bounty of the Arabian Sea."
+   },
+   {
+    "n": "Island Chicken Curry",
+    "img": "images/LD/food-chicken.webp",
+    "d": "This dish showcases the harmonious marriage of succulent chicken pieces with the creamy richness of coconut milk."
+   },
+   {
+    "n": "Coconut Rotti",
+    "img": "images/LD/food-coco.webp",
+    "d": "Coconut Rotti is a bread variety that stands out in Lakshadweep's culinary landscape."
+   },
+   {
+    "n": "Porotta",
+    "img": "images/LD/food-porotta.webp",
+    "d": "Porotta, a flaky, layered flatbread, is a staple in Lakshadweep and often serves as the perfect vessel for scooping up rich curries."
+   }
+  ],
+  "tradition": {
+   "img": "images/LD/tradition-tradition.webp",
+   "d": "Lakshadweep has many traditions, including folk art, weaving, jewelry making, and food."
+  }
+ },
+ "MH": {
+  "name": "Maharashtra",
+  "capital": "Mumbai",
+  "languages": [
+   "Marathi",
+   "Hindi",
+   "Urdu"
+  ],
+  "about": "Maharashtra is a state in the western peninsular region of India occupying a substantial portion of the Deccan Plateau. It is bordered by the Arabian Sea to the west, the Indian states of Karnataka and Goa to the south, Telangana to the southeast and Chhattisgarh to the east, Gujarat and Madhya Pradesh to the north, and the Indian union territory of Dadra and Nagar Haveli and Daman and Diu to the northwest. Maharashtra is the second-most populous state in India and the fourth-most populous country subdivision in the world. The state is divided into 6 divisions and 36 districts, Mumbai, is the capital of Maharashtra due to its historical significance as a major trading port and its status as India's financial hub, housing key institutions and a diverse economy.",
+  "places": [
+   {
+    "n": "Gateway of India",
+    "img": "images/MH/place-gate.webp",
+    "d": "The Gateway of India is a monument in Mumbai, India that commemorates the visit of King George V and Queen Mary in 1911. It's a popular tourist attraction and is considered an architectural masterpiece",
+    "y": 1924
+   },
+   {
+    "n": "Bandra-Worli Sea Link",
+    "img": "images/MH/place-bandra.webp",
+    "d": "The Bandra–Worli Sea Link is a 5.6 km long, 8-lane wide cable-stayed bridge that links Bandra in the Western Suburbs of Mumbai with Worli in South Mumbai.",
+    "y": 2009
+   },
+   {
+    "n": "Elephanta Caves",
+    "img": "images/MH/place-cave.webp",
+    "d": "The Elephanta Caves are a collection of Hindu cave temples on Elephanta Island in Mumbai Harbour, India. The caves are a UNESCO World Heritage Site and are known for their sculptures of the Hindu god Shiva.",
+    "y": 550
+   }
+  ],
+  "food": [
+   {
+    "n": "Modak",
+    "img": "images/MH/food-modak.webp",
+    "d": "A soft, sweet dumpling made from rice flour and filled with coconut and jaggery. It's often eaten during Ganesh Chaturthi."
+   },
+   {
+    "n": "Puran Poli",
+    "img": "images/MH/food-puran-poli.webp",
+    "d": "A traditional sweet flatbread made with gram flour and jaggery."
+   },
+   {
+    "n": "Shrikhand",
+    "img": "images/MH/food-shrikhand.webp",
+    "d": "A sweet yogurt dish made with cardamom powder and saffron."
+   },
+   {
+    "n": "Sabudana Khichdi",
+    "img": "images/MH/food-sabudana-khichdi.webp",
+    "d": "A popular breakfast dish made with sago, or tapioca starch."
+   }
+  ],
+  "tradition": {
+   "img": "images/MH/tradition-tradition.webp",
+   "d": "Maharashtra is the third largest state of India in terms of land area and second largest in terms of population in India. It has a long history of Marathi saints of Varakari religious movement, such as Dnyaneshwar, Namdev, Chokhamela, Eknath and Tukaram which forms the one of bases of the culture of Maharashtra or Marathi culture. Maharashtrian culture had large influence over neighbouring regions under the Maratha Empire."
+  }
+ },
+ "ML": {
+  "name": "Meghalaya",
+  "capital": "Shillong",
+  "languages": [
+   "Khasi",
+   "Garo",
+   "Pnar"
+  ],
+  "about": "Meghalaya is a state in northeast India. Meghalaya was formed on 21 January 1972 by carving out two districts from the state of Assam: the United Khasi Hills and Jaintia Hills and the Garo Hills. The estimated population of Meghalaya in 2014 was 3,211,474. Meghalaya covers an area of approximately 22,429 square kilometres, with a length-to-breadth ratio of about 3:1.The state is bound to the south by the Bangladeshi divisions of Mymensingh and Sylhet, to the west by the Bangladeshi division of Rangpur, and to the north and east by India's State of Assam. The capital of Meghalaya is Shillong. During the British rule of India, the British authorities nicknamed it the \"Scotland of the East\".English is the official language of Meghalaya.",
+  "places": [
+   {
+    "n": "Double Decker Living Root Bridge",
+    "img": "images/ML/place-double-decker-living-root-bridge.webp",
+    "d": "Umshiang Double-Decker Root Bridge is a living root bridge in Meghalaya, India. It can be reached via trekking 45 kilometres (28 mi), or 6500 steps, from Cherrapunji. There is also a waterfall nearby.",
+    "y": 1840
+   },
+   {
+    "n": "Dawki River",
+    "img": "images/ML/place-dawki-river.webp",
+    "d": "The Dawki River, also known as the Umngot River, is a river in the state of Meghalaya, India. It's a popular tourist attraction known for its clear waters and boat rides.",
+    "y": null
+   },
+   {
+    "n": "Krang Suri Falls",
+    "img": "images/ML/place-krang-suri-falls.webp",
+    "d": "Krang Suri Falls can be found in Jaintia Hills. It is one of Meghalaya's most beautiful and picturesque waterfalls. Lush greenery surrounds this magnificent streaming of water and glistening blue liquid.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Nakham Bitchi",
+    "img": "images/ML/food-nakham-bitchi.webp",
+    "d": "Nakham Bitchi is made of dry fish with vegetables and is a famous non-veg food of Meghalaya."
+   },
+   {
+    "n": "Jadoh",
+    "img": "images/ML/food-jadoh.webp",
+    "d": "The dish is often steamed or baked, allowing the flavours to meld together beautifully and enhance the overall taste."
+   },
+   {
+    "n": "Dohkhlieh",
+    "img": "images/ML/food-dohkhlieh.webp",
+    "d": "Sharply sliced pieces of pork, onion, mint, ginger, soy sauce, and some spices to taste, Dohkhlieh is one dish that’s super rich in protein and is filled with all the nutrition one can get."
+   },
+   {
+    "n": "Pukhlein",
+    "img": "images/ML/food-pukhlein.webp",
+    "d": "The dish is prepared by frying the jaggery and rice mixture in a pan forming a deep and thick paste."
+   }
+  ],
+  "tradition": {
+   "img": "images/ML/tradition-tradition.webp",
+   "d": "Meghalaya, a state in northeastern India, has many traditions, including festivals, dress, and cuisine."
+  }
+ },
+ "MN": {
+  "name": "Manipur",
+  "capital": "Imphal",
+  "languages": [
+   "Manipuri",
+   "Thado",
+   "Thangkhul"
+  ],
+  "about": "Manipur is a landlocked state in northeast India with Imphal as its capital. It borders Assam to the west, Mizoram to the south, and Nagaland to the north. It shares international borders with Myanmar, specifically the Sagaing Region to the east and Chin State to the southeast. Covering an area of 8,621 square miles (22,330 km²), the state consists mostly of hilly terrain with the 700-square-mile Imphal Valley inhabited by the Meitei (Manipuri) community, historically a kingdom. Surrounding hills are home to Naga and Kuki-Zo communities, who speak Tibeto-Burman languages.The official language and lingua franca, Meitei (Manipuri), also belongs to the Tibeto-Burman family.",
+  "places": [
+   {
+    "n": "Dzukou Valley",
+    "img": "images/MN/place-dzukou-valley.webp",
+    "d": "The Dzuko Valley, also known as Dzükou Valley or Dziiko Valley, is a valley located in between Senapati district of Manipur and Kohima district of Nagaland in Northeast India.This valley is well known for its natural environment, seasonal flowers and flora & fauna.",
+    "y": null
+   },
+   {
+    "n": "Loktak Lake",
+    "img": "images/MN/place-loktak-lake.webp",
+    "d": "Loktak Lake is a freshwater lake in Northeast India. It is a pulsating lake, with a surface area varying from 250 km2 to 500 km2 during the rainy season with a typical area of 287 km2. The lake is located at Moirang in Manipur state, India.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Chamthong",
+    "img": "images/MN/food-chamthong.webp",
+    "d": "It is a vegetable stew. It consists of seasonal vegetables that are boiled and flavoured with sliced onions, cloves, salt, garlic, maroi and a bit of ginger."
+   },
+   {
+    "n": "Eromba",
+    "img": "images/MN/food-eromba.webp",
+    "d": "Eromba is prepared by boiling a tonne of vegetables along with some fermented fish. It is mixed until the texture becomes like a paste."
+   },
+   {
+    "n": "Morok Metpa",
+    "img": "images/MN/food-morok-metpa.webp",
+    "d": "It is prepared using dried green chillies. The chillies are mashed into a paste and then boiled with some Ngari fish."
+   },
+   {
+    "n": "Singju",
+    "img": "images/MN/food-singju.webp",
+    "d": "it includes cabbage, coriander leaves, onions, ginger, lotus stems, the singju leaf and other similar vegetables."
+   }
+  ],
+  "tradition": {
+   "img": "images/MN/tradition-tradition.webp",
+   "d": "Manipur, India is known for its rich culture and traditions, including classical and folk dances, festivals, and the Ima Keithel market."
+  }
+ },
+ "MP": {
+  "name": "Madhya Pradesh",
+  "capital": "Bhopal",
+  "languages": [
+   "Hindi",
+   "Malvi",
+   "Bundeli"
+  ],
+  "about": "Madhya Pradesh is a state in central India. Its capital is Bhopal and its largest city is Indore. Other major cities of the state is Jabalpur, Gwalior, Ujjain and Sagar. Madhya Pradesh is the second largest Indian state by area and the fifth largest state by population with over 72 million residents. It borders the states of Uttar Pradesh to the northeast, Chhattisgarh to the east, Maharashtra to the south, Gujarat to the west, and Rajasthan to the northwest.",
+  "places": [
+   {
+    "n": "Shree Mahakaleshwar Temple",
+    "img": "images/MP/place-shree-mahakaleshwar-temple.webp",
+    "d": "Mahakaleshwar Jyotirlinga is a Hindu temple dedicated to Shiva and is one of the twelve Jyotirlingas, shrines which are said to be the most sacred abodes of Shiva. It is located in the ancient city of Ujjain in the state of Madhya Pradesh, India.",
+    "y": 1736,
+    "now": "temple"
+   },
+   {
+    "n": "Khajuraho Temples",
+    "img": "images/MP/place-khajuraho-temples.webp",
+    "d": "The Khajuraho Group of Monuments are a group of Hindu and Jain temples in Chhatarpur district, Madhya Pradesh, India. They are about 175 kilometres southeast of Jhansi, 10 kilometres from Khajwa, 9 kilometres from Rajnagar, and 49 kilometres from district headquarter Chhatarpur.",
+    "y": 1025
+   },
+   {
+    "n": "Shri Omkareshwar Jyotirlinga",
+    "img": "images/MP/place-shri-omkareshwar-jyotirlinga.webp",
+    "d": "Omkareshwar Temple is a Hindu temple dedicated to Shiva, located in Mandhata, nearby Khandwa city in Khandwa district of the Indian state of Madhya Pradesh."
+   }
+  ],
+  "food": [
+   {
+    "n": "Poha",
+    "img": "images/MP/food-poha.webp",
+    "d": "The most popular food of Madhya Pradesh is definitely Poha. Flattened rice is extremely healthy and this tangy crispy preparation is exceedingly mouth-watering."
+   },
+   {
+    "n": "Dal Bafla",
+    "img": "images/MP/food-dal-bafla.webp",
+    "d": "The baked wheat doughs are savoured with spicy dal."
+   },
+   {
+    "n": "Chakki ki Shaak",
+    "img": "images/MP/food-chakki-ki-shaak.webp",
+    "d": "The wheat dough is steamed with a selected variety of spices to prepare the food item."
+   }
+  ],
+  "tradition": {
+   "img": "images/MP/tradition-tradition.webp",
+   "d": "Madhya Pradesh's traditions are deeply rooted in its rich tribal heritage, showcasing vibrant art forms like Dhokra metal casting, intricate Batik printing, and exquisite handloom weaving, particularly famous for its Chanderi and Maheshwari sarees; the state also boasts a rich history of Hindu, Jain, and Buddhist culture, evident in the magnificent temples and cave paintings, most notably the Khajuraho group of monuments, while its diverse tribal communities contribute with their unique customs, music, and dance styles, making Madhya Pradesh a tapestry of cultural experiences."
+  }
+ },
+ "MZ": {
+  "name": "Mizoram",
+  "capital": "Aizawl",
+  "languages": [
+   "Mizo",
+   "Chakma",
+   "Mara"
+  ],
+  "about": "Mizoram is a landlocked state in northeastern India, with Aizawl as its capital and largest city. It shares 722-kilometres of international borders with Bangladesh to the west, and Myanmar to the east and south, with domestic borders with the Indian states of Assam, Manipur, and Tripura.It covers an area of 21,087 square kilometres (8,139 sq mi). 91% of the area is covered by forests, making it the most heavily forested state in India. With an estimated population of 1.25 million in 2023, it is the second least populated state in India. With an urbanisation rate of 51.5% it is the most urbanised state in northeast India, ranking fifth in urbanisation nationwide. One of the two official languages and most widely spoken tongue is Mizo, which serves as a lingua franca among various ethnic communities who speak a variety of other Tibeto-Burman or Indo-Aryan languages.",
+  "places": [
+   {
+    "n": "Reiek Heritage Village",
+    "img": "images/MZ/place-reiek-heritage-village.webp",
+    "d": "Reiek is a mountain and tourist spot 29 km from Aizawl, Mizoram, India. It rests at an elevation of 1,465 metres overlooking Aizawl and offers a view of the surrounding valleys and hills. On a clear day, the plains of Bangladesh can be seen from the top of the hill."
+   },
+   {
+    "n": "Tuirihiau Falls",
+    "img": "images/MZ/place-tuirihiau-falls.webp",
+    "d": "The Tuirihiau Falls is located 5 kilometres (3.1 mi) south of Thenzawl in Serchhip district in the Indian state of Mizoram.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Bai",
+    "img": "images/MZ/food-bai.webp",
+    "d": "The key factor of this dish is that it is prepared using lots of locally available herbs and spices."
+   },
+   {
+    "n": "Koat Pitha",
+    "img": "images/MZ/food-koat-pitha.webp",
+    "d": "It is made using rice flour and bananas. They also add fish to it, as it is considered to be one of their staples."
+   },
+   {
+    "n": "Bamboo Shoot Fry",
+    "img": "images/MZ/food-bamboo-shoot-fry.webp",
+    "d": "Bamboo is first fried and tossed up with herbs. In some cases, shitake mushrooms and other vegetables are added to the mixture."
+   }
+  ],
+  "tradition": {
+   "img": "images/MZ/tradition-tradition.webp",
+   "d": "Portraying the liveliness of the culture, people dress up wearing traditional clothes and hats made from parrot's feathers and beads. A traditional bamboo dance is performed where the women dance gracefully while the men sit on the ground and beat each other with bamboo sticks while singing the traditional songs."
+  }
+ },
+ "NL": {
+  "name": "Nagaland",
+  "capital": "Kohima",
+  "languages": [
+   "Konyak",
+   "Lotha",
+   "Ao"
+  ],
+  "about": "Nagaland is a state in the north-eastern region of India. It is bordered by the Indian states of Arunachal Pradesh to the north, Assam to the west, Manipur to the south, and the Naga Self-Administered Zone of the Sagaing Region of Myanmar (Burma) to the east. Its capital city is Kohima and its largest city is the twin Chümoukedima–Dimapur. The state has an area of 16,579 square kilometres (6,401 sq mi) with a population of 1,980,602 as per the 2011 Census of India, making it one of the least populated states in India.",
+  "places": [
+   {
+    "n": "Naga Heritage Village",
+    "img": "images/NL/place-nagaheritagevillage.webp",
+    "d": "Kisama Heritage Village (also Naga Heritage Village) is a Heritage Village located on the slopes of a hill between Kigwema and Phesama Villages in the Kohima District of the Indian state of Nagaland. The Heritage Village is the venue of the annual Hornbill Festival.",
+    "y": 2003
+   },
+   {
+    "n": "Doyang River",
+    "img": "images/NL/place-doyang-river.webp",
+    "d": "The Doyang is the longest and largest river in the Indian state of Nagaland. With its origin from small streams near the Nagaland–Assam border",
+    "y": null
+   },
+   {
+    "n": "Mount Saramati",
+    "img": "images/NL/place-mount.webp",
+    "d": "Saramati is a peak rising above the surrounding peaks at the mountainous border of the Indian state of Nagaland and the Naga Self-Administered Zone of the Sagaing Region of Myanmar. It is located near the village of Thanamir in the Kiphire District of Nagaland.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Bamboo shoot",
+    "img": "images/NL/food-bamboo-shoot.webp",
+    "d": "Bamboo shoot is an important ingredient in almost the whole of the North Eastern part of India."
+   },
+   {
+    "n": "Axone",
+    "img": "images/NL/food-axone.webp",
+    "d": "Axone, also known as akhuni, is a popular food of Nagaland made of fermented soybean. Made in almost every household in Nagaland."
+   },
+   {
+    "n": "Fermented dry fish",
+    "img": "images/NL/food-fermented-dry-fish.webp",
+    "d": "Fermented dry fish is mainly used for making chutney or is cooked with Colocasia or potatoes and vegetables."
+   }
+  ],
+  "tradition": {
+   "img": "images/NL/tradition-tradition.webp",
+   "d": "The Moatsu is a festival celeberated by Ao People of Nagaland. This is a festival of community bonding celebrated in May for 3 days. As a celebration, the villagers express their friendship for each other by exchanging gifts, making new friends, feasting, bon fire etc."
+  }
+ },
+ "OR": {
+  "name": "Odisha",
+  "capital": "Bhubaneswar",
+  "languages": [
+   "Odia",
+   "Sambalpuri",
+   "Kui"
+  ],
+  "about": "Odisha, formerly Orissa (the official name until 2011), is a state located in Eastern India. It is the eighth-largest state by area, and the eleventh-largest by population, with over 41 million inhabitants. The state also has the third-largest population of Scheduled Tribes in India. It neighbours the states of Jharkhand and West Bengal to the north, Chhattisgarh to the west, and Andhra Pradesh to the south. Odisha has a coastline of 485 kilometres (301 mi) along the Bay of Bengal in the Indian Ocean. The region is also known as Utkaḷa and is mentioned by this name in India's national anthem, Jana Gana Mana. The language of Odisha is Odia, which is one of the Classical languages of India.",
+  "places": [
+   {
+    "n": "Puri Beach",
+    "img": "images/OR/place-puri-beach.webp",
+    "d": "Puri Beach or the Golden beach is a beach in the city of Puri in the state of Odisha, India. It is on the shore of the Bay of Bengal. It is known for being a tourist attraction and a Hindu sacred place.",
+    "y": null
+   },
+   {
+    "n": "Chilika Lake",
+    "img": "images/OR/place-chilika.webp",
+    "d": "Chilika Lake is the largest brackish water lagoon in Asia and second largest coastal lagoon in the world, covering an area of over 1,100 square kilometres (420 sq mi).",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Khichede",
+    "img": "images/OR/food-khicede.webp",
+    "d": "The perfect combination of rice and lentils cooked together in ghee gives a unique and relishing flavour to it"
+   },
+   {
+    "n": "Chungdi Malai",
+    "img": "images/OR/food-chungdi-malai.webp",
+    "d": "this dish is all about the delicious creamy prawn curry, where the creamy part comes from the coconut milk."
+   },
+   {
+    "n": "Macha Ghanta",
+    "img": "images/OR/food-macha-ghanta.webp",
+    "d": "this tempting curry consists of the fried head of the fish and is served with hot steamed rice and salad."
+   }
+  ],
+  "tradition": {
+   "img": "images/OR/tradition-tradition.webp",
+   "d": "Odisha has a distinct tradition of painting, architecture, sculpture handier music and dance. The Odishan School of painting has three streams, which in their totality projects. In its distinguishing aspects. These are the tribal, the folk and the classical."
+  }
+ },
+ "PB": {
+  "name": "Punjab",
+  "capital": "Chandigarh",
+  "languages": [
+   "Punjabi",
+   "Hindi",
+   "Bagri"
+  ],
+  "about": "Punjab is a state in northwestern India. Forming part of the larger Punjab region of the Indian subcontinent, the state is bordered by the Indian states of Himachal Pradesh to the north and northeast, Haryana to the south and southeast, and Rajasthan to the southwest; by the Indian union territories of Jammu and Kashmir to the north and Chandigarh to the east. To the west, it shares an international border with the identically named Pakistani province of Punjab, and as such is sometimes referred to as East Punjab or Indian Punjab for disambiguation purposes. The state covers an area of 50,362 square kilometres , which is 1.53% of India's total geographical area, making it the 19th-largest Indian state by area out of 28 Indian states (20th largest, if Union Territories are considered).",
+  "places": [
+   {
+    "n": "Golden Temple",
+    "img": "images/PB/place-golden-temple.webp",
+    "d": "The Golden Temple, or the Darbār Sāhib, is a gurdwara located in Amritsar, Punjab, India. It is the pre-eminent spiritual site of Sikhism. It is one of the holiest sites in Sikhism, alongside the Gurdwara Darbar Sahib Kartarpur in Kartarpur, and Gurdwara Janam Asthan in Nankana Sahib.",
+    "y": 1604
+   },
+   {
+    "n": "Jallianwala Bagh",
+    "img": "images/PB/place-jallianwala-bagh.webp",
+    "d": "Jallianwala Bagh is a park and memorial in Amritsar, Punjab, India. It is the site of the Jallianwala Bagh Massacre, which took place on April 13, 1919. The massacre was a major event in India's fight for independence.",
+    "y": 1961,
+    "now": "memorial"
+   }
+  ],
+  "food": [
+   {
+    "n": "Lassi",
+    "img": "images/PB/food-lassi.webp",
+    "d": "Lassi is sweet with a dollop of cream and butter to make it as rich as you can."
+   },
+   {
+    "n": "Chole",
+    "img": "images/PB/food-chole.webp",
+    "d": "A staple in Punjabi cuisine, this chickpea dish is best had with either a paratha or naan."
+   },
+   {
+    "n": "Dal Makhani",
+    "img": "images/PB/food-dal-makhani.webp",
+    "d": "This delectable buttery Punjabi dish of lentils is a rich concoction of black lentils and red kidney beans made in a thick gravy made even richer with dollops of cream."
+   },
+   {
+    "n": "Paneer Tikka",
+    "img": "images/PB/food-paneer-tikka.webp",
+    "d": "Paneer Tikka has a special place in the food of Punjab."
+   },
+   {
+    "n": "Sarson ka Saag",
+    "img": "images/PB/food-sarson-ka-saag.webp",
+    "d": "the slightly bitter taste of the mustard leaves, spinach can also be added to make it healthier, tastier and with a dollop of the famous dest-ghee for good measure and as a wintery guilty pleasure!"
+   }
+  ],
+  "tradition": {
+   "img": "images/PB/tradition-tradition.webp",
+   "d": "Culture and Tradition of Punjab – The culture of Punjab is the richest culture in the world. Punjabi songs are full of melody and energy. The dance styles of Punjab has more flavor with its bhangra, giddha, kikli and sammi. Bhangra\" is one of the most famous dance forms of Punjab."
+  }
+ },
+ "PY": {
+  "name": "Puducherry",
+  "capital": "Puducherry",
+  "languages": [
+   "Tamil",
+   "Telugu",
+   "Malayalam"
+  ],
+  "about": "Pondicherry, officially known as Puducherry, is the capital and most populous city of the Union Territory of Puducherry in India. The city is in the Puducherry district on the southeast coast of India and is surrounded by the Bay of Bengal to the east and the state of Tamil Nadu, with which it shares most of its culture, heritage, and language.",
+  "places": [
+   {
+    "n": "Paradise Beach",
+    "img": "images/PY/place-paradise-beach.webp",
+    "d": "Paradise Beach is a beach in Pondicherry, India that's known for its golden sand, clear water, and peaceful atmosphere. Some say it's a must-visit attraction.",
+    "y": null
+   },
+   {
+    "n": "Rock Beach",
+    "img": "images/PY/place-rock-beach.webp",
+    "d": "Rock Beach is the popular stretch of beachfront in the city of Puducherry, India, along the Bay of Bengal. It is a 1.2-kilometre-long stretch in Pondicherry, starts from War Memorial and end at Dupleix Park on the Goubert Avenue.",
+    "y": null
+   },
+   {
+    "n": "Serenity Beach",
+    "img": "images/PY/place-serenity-beach.webp",
+    "d": "Serenity Beach is a peaceful beach in Pondicherry, India, with white sand, blue water, and palm trees. It's a popular destination for locals and tourists looking to relax, swim, snorkel, or surf.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Prawn Risotto",
+    "img": "images/PY/food-prawn-risotto.webp",
+    "d": "the Italian rice dish with a combination of prawns which leave a delightful taste to your buds."
+   },
+   {
+    "n": "Multani Paneer Tikka",
+    "img": "images/PY/food-multani-paneer-tikka.webp",
+    "d": "A dish in Pondicherry that will ooze your taste buds with flavours and will keep you hungry for more!"
+   },
+   {
+    "n": "Khowsuey",
+    "img": "images/PY/food-khowsuey.webp",
+    "d": "Khowsuey is a famous dish of Pondicherry.It is a coconut base vegetarian curry which is served either on rice or noodles and with a garnishing of crispy noodles."
+   }
+  ],
+  "tradition": {
+   "img": "images/PY/tradition-tradition.webp",
+   "d": "Puducherry, India has a rich cultural heritage that is a blend of Tamil and French influences. The region celebrates many festivals, including harvest festivals, Christian festivals, and French festivals. Puducherry also has traditional dances and folk arts."
+  }
+ },
+ "RJ": {
+  "name": "Rajasthan",
+  "capital": "Jaipur",
+  "languages": [
+   "Rajasthani",
+   "Hindi",
+   "Marwari"
+  ],
+  "about": "Rajasthan is a state in northwestern India.It covers 342,239 square kilometres (132,139 sq mi) or 10.4 per cent of India's total geographical area. It is the largest Indian state by area and the seventh largest by population. It is on India's northwestern side, where it comprises most of the wide and inhospitable Thar Desert (also known as the Great Indian Desert) and shares a border with the Pakistani provinces of Punjab to the northwest and Sindh to the west, along the Sutlej-Indus River valley. It is bordered by five other Indian states: Punjab to the north; Haryana and Uttar Pradesh to the northeast; Madhya Pradesh to the southeast; and Gujarat to the southwest. Its geographical location is 23°.3' to 30°.12' North latitude and 69°.30' to 78°.17' East longitude, with the Tropic of Cancer passing through its southernmost tip.",
+  "places": [
+   {
+    "n": "Amber Palace",
+    "img": "images/RJ/place-amber-palace.webp",
+    "d": "Amer Fort or Amber Fort is a fort located in Amer, Rajasthan, India. Amer is a town with an area of 4 square kilometres located 11 kilometres (6.8 mi) from Jaipur, the capital of Rajasthan. Located high on a hill, it is the principal tourist attraction in Jaipur.",
+    "y": 1592
+   },
+   {
+    "n": "Sariska Tiger Reserve",
+    "img": "images/RJ/place-sariska-tiger-reserve.webp",
+    "d": "Sariska Tiger Reserve is a national park where you will find a perfect intermingling of nature. It contains mountains, grasslands, dry deciduous forests and cliffs which span over 800 square kilometres. Situated in Alwar, the Tiger Reserve is nestled in the lap of Aravali hills.",
+    "y": 1978
+   },
+   {
+    "n": "Mehrangarh Fort",
+    "img": "images/RJ/place-mehrangarh-fort.webp",
+    "d": "Mehrangarh is a historic fort located in Jodhpur, Rajasthan, India. It stands on a hilltop, rising about 122 m (400 ft) above the surrounding plains, and the complex spans 1,200 acres (486 hectares).",
+    "y": 1459
+   }
+  ],
+  "food": [
+   {
+    "n": "Dal Bati Churma",
+    "img": "images/RJ/food-dal-bati-churma.webp",
+    "d": "Dal bati churma is synonymous to Rajasthan; known for its crunchy batis, dipped in ghee along with spicy daal and sweet churma."
+   },
+   {
+    "n": "Mohan Thaal",
+    "img": "images/RJ/food-mohan-thaal.webp",
+    "d": "Mohan Thaal is unique to Rajasthan and is a sweet dish prepared from Besan and dry fruits."
+   },
+   {
+    "n": "Mawa Kachori",
+    "img": "images/RJ/food-mawa-kachori.webp",
+    "d": "Mawa kachoris from Jodhpur are a must try dish in Rajasthan."
+   },
+   {
+    "n": "Pyaaz Ki Kachori",
+    "img": "images/RJ/food-pyaaz-ki-kachori.webp",
+    "d": "A common breakfast snack from Rajasthan, pyaaz ki kachoris are yummy kachoris stuffed with onions, spices and garnished with chutneys and dahi."
+   },
+   {
+    "n": "Ghevar",
+    "img": "images/RJ/food-ghevar.webp",
+    "d": "This crunchy delight is a heaven for people with a sweet tooth."
+   },
+   {
+    "n": "Moong Ki Daal Ka Halwa",
+    "img": "images/RJ/food-moong-ki-daal-ka-halwa.webp",
+    "d": "Moong ki Daal ka Halwa is prepared from Moong dal and garnished with rich dry fruits. The savoury taste can be experienced in every bite of it."
+   },
+   {
+    "n": "Bajra ki Roti with Lehsun Chutney",
+    "img": "images/RJ/food-bajra-ki-roti-with-lehsun-chutney.webp",
+    "d": "Bajra is one of the most popular dishes in Rajasthan consumed by most states in India. The taste of crispy roti goes well with the lehsun and onion chutney."
+   }
+  ],
+  "tradition": {
+   "img": "images/RJ/tradition-tradition.webp",
+   "d": "Rajasthan has a tradition of highly cultivated music & dance forms. The music is uncomplicated, raw and songs depict daily chores. The Kalbeliya dance of Jaisalmer and Ghoomar dance from Udaipur have gained recognition internationally. Folk music is an integral part of Rajasthani culture."
+  }
+ },
+ "SK": {
+  "name": "Sikkim",
+  "capital": "Gangtok",
+  "languages": [
+   "Nepali",
+   "Bhotia",
+   "Lepcha"
+  ],
+  "about": "Sikkim is a state in northeastern India. It borders the Tibet Autonomous Region of China in the north and northeast, Bhutan in the east, Koshi Province of Nepal in the west, and West Bengal in the south. Sikkim is also close to the Siliguri Corridor, which borders Bangladesh. Sikkim is the least populous and second-smallest among the Indian states. Situated in the Eastern Himalaya, Sikkim is notable for its biodiversity, including alpine and subtropical climates, as well as being a host to Kangchenjunga, the highest peak in India and third-highest on Earth. Sikkim's capital and largest city is Gangtok. Almost 35% of the state is covered by Khangchendzonga National Park – a UNESCO World Heritage Site.",
+  "places": [
+   {
+    "n": "Nathula Pass",
+    "img": "images/SK/place-nathula-pass.webp",
+    "d": "Nathu La is a mountain pass in the Dongkya Range of the Himalayas between China's Yadong County in Tibet, and the Indian states of Sikkim. But minor touch of Bengal in South Asia.",
+    "y": null
+   },
+   {
+    "n": "Tsomgo Lake",
+    "img": "images/SK/place-tsomgo-lake.webp",
+    "d": "Tsomgo Lake, also known as Changgu Lake, is a glacial lake in Changu in the Gangtok district of the Indian state of Sikkim, some 40 kilometres (25 mi) from the capital Gangtok. Located at an elevation of 3,753 m (12,313 ft), the lake remains frozen during the winter season.",
+    "y": null
+   },
+   {
+    "n": "Yume Samdong (Zero Point)",
+    "img": "images/SK/place-enroute-yumesamdong-locally.webp",
+    "d": "Sikkim's untouched beauty; Yumesamdong, is a valley on the Lachung River about 15 km ahead of Yumthang. It is situated at 4724 m altitude in the North East of the State, popularly known as the Zero point which means the hindmost frontier of civilization.",
+    "y": null
+   },
+   {
+    "n": "Tashi View Point",
+    "img": "images/SK/place-tashi.webp",
+    "d": "Tashi View Point is a scenic viewpoint in Gangtok, Sikkim that offers panoramic views of the Himalayas. It's located on a hilltop overlooking the mountains, valleys, and forests of North Sikkim."
+   }
+  ],
+  "food": [
+   {
+    "n": "Momo (Dumplings)",
+    "img": "images/SK/food-momo-dumplings.webp",
+    "d": "Momos are steamed buns with a filling. It typically consists of two parts - the cover and the filling. The cover is made of dough of white flour and water."
+   },
+   {
+    "n": "Thukpa",
+    "img": "images/SK/food-thukpa.webp",
+    "d": "Thukpa is a kind of noodle soup of Tibetan origin that has found its way to being one of the most loved food in Sikkim."
+   },
+   {
+    "n": "Dal Bhat",
+    "img": "images/SK/food-dal-bhat.webp",
+    "d": "Dal Bhaat is a traditional and staple dish in Sikkim and other parts of India, consisting of lentils cooked into a flavorful soup (dal) and rice (bhaat)."
+   }
+  ],
+  "tradition": {
+   "img": "images/SK/tradition-tradition.webp",
+   "d": "Sakewa is a religious festival celebrated by the Kirat Khambu Rai community of Sikkim. It is also known as the Bhoomi puja or Chandi puja (worship of mother earth). The festival begins on the full moon day of the Hindu month of Baisakh, which usually falls in April/May."
+  }
+ },
+ "TG": {
+  "name": "Telangana",
+  "capital": "Hyderabad",
+  "languages": [
+   "Telugu",
+   "Urdu",
+   "Lambadi"
+  ],
+  "about": "Telangana is a state in India situated in the south-central part of the Indian subcontinent on the high Deccan Plateau. It is the eleventh largest state and the twelfth most populated state in India as per the 2011 census. On 2 June 2014, the area was separated from the northwestern part of United Andhra Pradesh as the newly formed state of Telangana, with Hyderabad as its capital. Telugu, one of the classical languages of India, is the most widely spoken and the primary official language of the state.",
+  "places": [
+   {
+    "n": "Ramoji Film City",
+    "img": "images/TG/place-ramoji-film-city.webp",
+    "d": "Ramoji Film City is an integrated film studio facility located in Hyderabad, India. Spread over 2,000 acres (810 ha), it is recognized as the world's largest film studio complex by the Guinness World Records.",
+    "y": 1996
+   },
+   {
+    "n": "Golconda Fort",
+    "img": "images/TG/place-golconda-fort.webp",
+    "d": "Golconda is a fortified citadel and ruined city located on the western outskirts of Hyderabad, Telangana, India. The fort was originally built by Kakatiya ruler Pratāparudra in the 11th century out of mud walls.",
+    "y": 1518
+   },
+   {
+    "n": "Charminar",
+    "img": "images/TG/place-charminar.webp",
+    "d": "The Charminar is a monument located in Hyderabad, Telangana, India. Constructed in 1591, the landmark is a symbol of Hyderabad and officially incorporated in the emblem of Telangana. The Charminar's long history includes the existence of a mosque on its top floor for more than 425 years.",
+    "y": 1591
+   }
+  ],
+  "food": [
+   {
+    "n": "Sarva Pindi",
+    "img": "images/TG/food-sarva-pindi.webp",
+    "d": "It is a savoury pancake made of rice flour, chana dal, peanuts and chilli."
+   },
+   {
+    "n": "Hyderabadi Biryani",
+    "img": "images/TG/food-hyderabadi-biryani.webp",
+    "d": "It is of two types; Kachchi gosht ki biryani and Pakki biryani."
+   }
+  ],
+  "tradition": {
+   "img": "images/TG/tradition-tradition.webp",
+   "d": "Hindu festivals like Ugadi, Srirama Navami, Bonalu, Vinayaka Chaturthi, Dasara, Deepavali, Sankranti, Holi, Mahashivaratri are celebrated with pomp, gaiety and devotion. Dasara is the main festival with the epithet 'pedda panduga. ' Bathukamma, a part of Dasara festivities, is unique to Telangana."
+  }
+ },
+ "TN": {
+  "name": "Tamil Nadu",
+  "capital": "Chennai",
+  "languages": [
+   "Tamil",
+   "Telugu",
+   "Urdu"
+  ],
+  "about": "Tamil Nadu is the southernmost state of India. The tenth largest Indian state by area and the sixth largest by population, Tamil Nadu is the home of the Tamil people, who speak the Tamil language—the state's official language and one of the longest surviving classical languages of the world. The capital and largest city is Chennai.Located on the south-eastern coast of the Indian peninsula, Tamil Nadu is straddled by the Western Ghats and Deccan Plateau in the west, the Eastern Ghats in the north, the Eastern Coastal Plains lining the Bay of Bengal in the east, the Gulf of Mannar and the Palk Strait to the south-east, the Laccadive Sea at the southern cape of the peninsula, with the river Kaveri bisecting the state. Politically, Tamil Nadu is bound by the Indian states of Kerala, Karnataka, and Andhra Pradesh, and encloses a part of the union territory of Puducherry.",
+  "places": [
+   {
+    "n": "Madurai Meenakshi Amman Temple",
+    "img": "images/TN/place-temple.webp",
+    "d": "Arulmigu Meenakshi Amman Thirukkovil, is a historic Hindu temple located on the southern bank of the Vaigai River in the temple city of Madurai, Tamil Nadu, India.",
+    "y": 1655,
+    "now": "temple"
+   },
+   {
+    "n": "Adiyogi Shiva",
+    "img": "images/TN/place-adiyogi-shiva.webp",
+    "d": "The Adiyogi Shiva bust is a 34-metre tall (112 ft), 45-metre long (147 ft) and 25-metre wide (82 ft) steel bust of Shiva with Thirunamam at Coimbatore, Tamil Nadu. It is recognized by the Guinness World Records as the \"Largest Bust Sculpture” in the world.",
+    "y": 2017
+   },
+   {
+    "n": "Marina Beach",
+    "img": "images/TN/place-beach.webp",
+    "d": "Marina Beach, or simply the Marina, is a natural urban beach in Chennai, Tamil Nadu, India, along the Bay of Bengal. The beach runs from near Fort St.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Uttapam",
+    "img": "images/TN/food-uttapam.webp",
+    "d": "Uttapam is a dish very similar to the dosa and is a speciality of Tamil Nadu food. It is made by grinding the Urad Dal and rice powder together"
+   },
+   {
+    "n": "Banana Bonda",
+    "img": "images/TN/food-banana-bonda.webp",
+    "d": "it is stuffed with banana which is then fried in oil."
+   },
+   {
+    "n": "Rasam",
+    "img": "images/TN/food-rasam.webp",
+    "d": "The rasam is almost a pre-meal appetizer, which is light and doesn't fill you up too much before a meal."
+   },
+   {
+    "n": "Dosa",
+    "img": "images/TN/food-dosa.webp",
+    "d": "it is made by a batter with the mixture of urad dal and rice, spread over a pan and cooked mildly."
+   },
+   {
+    "n": "Murukku",
+    "img": "images/TN/food-murukku.webp",
+    "d": "the batter for the murukku is made by a mixture of rice flour and urad dal with some salt, water, cumin seed etc."
+   },
+   {
+    "n": "Sambar",
+    "img": "images/TN/food-sambar.webp",
+    "d": "Sambar is a little sour because of the tamarind base that it is prepared in, and consists of various vegetables."
+   },
+   {
+    "n": "Idli and Vada",
+    "img": "images/TN/food-idli-and-vada.webp",
+    "d": "Idli is made with a mixture of urad dal and rice and looks like a small, spongy pancake once cooked and is one of the signature dishes of Tamil Nadu."
+   }
+  ],
+  "tradition": {
+   "img": "images/TN/tradition-tradition.webp",
+   "d": "Tamil homes have elaborate patterns called kolams, which are created with rice flour and are said to bring peace and wealth. Chittirai Puthandu is a celebration of the Tamil New Year observed in April that includes eating, gift-giving, and the use of traditional decorations like mango leaves and kolam."
+  }
+ },
+ "TR": {
+  "name": "Tripura",
+  "capital": "Agartala",
+  "languages": [
+   "Bengali",
+   "Kokborok",
+   "Chakma"
+  ],
+  "about": "Tripura is a state in northeastern India. The third-smallest state in the country, it covers 10,491 km2 (4,051 sq mi); and the seventh-least populous state with a population of 3.67 million. It is bordered by Assam and Mizoram to the east and by Bangladesh to the north, south and west. Tripura is divided into 8 districts and 23 sub-divisions, where Agartala is the capital and the largest city in the state. Tripura has 19 different tribal communities with a majority Bengali population. Bengali, English and Kokborok are the state's official languages.",
+  "places": [
+   {
+    "n": "Unakoti Rock Carvings",
+    "img": "images/TR/place-unakoti-rock-carvings.webp",
+    "d": "Unakoti famously known as Angkor Wat of the North-East, is a sculptural emblem and ancient Shaivite place that hosts rock carvings, figures and images of gods and goddesses. It is a place of worship with huge rock reliefs celebrating Shiva.",
+    "y": 700
+   },
+   {
+    "n": "Neermahal Palace",
+    "img": "images/TR/place-limestone.webp",
+    "d": "Neermahal also known as Twijilikma Nuyung is a former royal palace of Tripura Kingdom, built by Maharaja Bir Bikram Kishore Manikya bahadur in 1930. It is also the largest water palace in India.",
+    "y": 1938
+   }
+  ],
+  "food": [
+   {
+    "n": "Mui Borok",
+    "img": "images/TR/food-mui-borok.webp",
+    "d": "A traditional dish made with smoked fish and vegetables"
+   },
+   {
+    "n": "Muya Awandru",
+    "img": "images/TR/food-muya-awandru.webp",
+    "d": "Muya Awandru is a special food in Tripura that combines bamboo shoots, berma (fermented fish), parsley, and green chillies."
+   },
+   {
+    "n": "Gudok",
+    "img": "images/TR/food-gudok.webp",
+    "d": "A traditional dish made with vegetables and jackfruit seeds, prepared in bamboo pipes"
+   }
+  ],
+  "tradition": {
+   "img": "images/TR/tradition-tradition.webp",
+   "d": "Tripura is known for its rich cultural heritage, which includes festivals, dances, music, and handicrafts. The state's culture is a blend of tribal and non-tribal traditions."
+  }
+ },
+ "UP": {
+  "name": "Uttar Pradesh",
+  "capital": "Lucknow",
+  "languages": [
+   "Hindi",
+   "Bhojpuri",
+   "Urdu"
+  ],
+  "about": "Uttar Pradesh is a state in northern India. With over 241 million inhabitants, it is the most populated state in India as well as the most populous country subdivision in the world – more populous than all but four other countries outside of India (China, US, Indonesia, and Pakistan)– and accounting for 16.5 percent of the population of India or around 3 percent of the total world population. The state is bordered by Rajasthan to the west, Haryana, Himachal Pradesh and Delhi to the northwest, Uttarakhand and Nepal to the north, Bihar to the east, Madhya Pradesh, Chhattisgarh and Jharkhand to the south. It is the fourth-largest Indian state by area covering 243,286 km2 (93,933 sq mi), accounting for 7.3 percent of the total area of India. Lucknow serves as the state capital, with Prayagraj being the judicial capital. It is divided into 18 divisions and 75 districts.",
+  "places": [
+   {
+    "n": "Taj Mahal",
+    "img": "images/UP/place-taj-mahal.webp",
+    "d": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India. It was commissioned in 1631 by the fifth Mughal emperor, Shah Jahan (1628–1658) to house the tomb of his beloved wife, Mumtaz Mahal; it also houses the tomb of Shah Jahan himself.",
+    "y": 1653
+   },
+   {
+    "n": "Agra Fort",
+    "img": "images/UP/place-agra-fort.webp",
+    "d": "The Limestone cave formations at Nayadera and the vast mangrove-covered creeks are the main attractions for tourists in Baratang. The island is known for limestones, which deposit themselves either above the soil or under the ground forming interesting formations and layers.",
+    "y": 1573
+   },
+   {
+    "n": "Ganga River",
+    "img": "images/UP/place-ganges-river.webp",
+    "d": "The Ganges is a trans-boundary river of Asia which flows through India and Bangladesh. The 2,525-kilometre-long (1,569 mi) river rises in the western Himalayas in the Indian state of Uttarakhand.",
+    "y": null
+   },
+   {
+    "n": "Prem Mandir",
+    "img": "images/UP/place-prem.webp",
+    "d": "Prem Mandir is a Hindu temple in Vrindavan, Mathura, India. It is maintained by Jagadguru Kripalu Parishat, an international non-profit, educational, spiritual, charitable trust. The complex is on a 54-acre site on the outskirts of Vrindavan, and is dedicated to Lord Radha Krishna and Sita Ram.",
+    "y": 2012
+   }
+  ],
+  "food": [
+   {
+    "n": "Lucknowi Biryani",
+    "img": "images/UP/food-lucknowi-biryani.webp",
+    "d": "Lucknawi Biryani is prepared with cashew nut paste, saffron, curd, mace powder and star anise."
+   },
+   {
+    "n": "Tehri",
+    "img": "images/UP/food-tehri.webp",
+    "d": "It is a very rustic dish which consists of yellow rice, cauliflower, carrots, peas and potatoes."
+   },
+   {
+    "n": "Nargisi Kofta",
+    "img": "images/UP/food-nargisi-kofta.webp",
+    "d": "The Nargisi Kofta is a mutton ball gravy where the egg is stuffed with mutton keema and then deep dried."
+   },
+   {
+    "n": "Jalebi",
+    "img": "images/UP/food-jalebi.webp",
+    "d": "It is a crispy spiral-shaped deep-fried sweet that is made from ghee, sugar syrup and maida."
+   }
+  ],
+  "tradition": {
+   "img": "images/UP/tradition-tradition.webp",
+   "d": "Chhath Pooja is very popular in the eastern part of the state and it is dedicated to the Sun God. Prayagraj is particularly famous for Kumbh Mela – world's largest gathering of humans, Magh Mela, and Ardha Mela, each celebrated with great enthusiasm, reflecting the diverse culture of Uttar Pradesh."
+  }
+ },
+ "UT": {
+  "name": "Uttarakhand",
+  "capital": "Dehradun",
+  "languages": [
+   "Hindi",
+   "Garhwali",
+   "Kumaoni"
+  ],
+  "about": "Uttarakhand, formerly known as Uttaranchal is a state in northern India. The state is bordered by Himachal Pradesh to the northwest, Tibet to the north, Nepal to the east, Uttar Pradesh to the south and southeast, with a small part touching Haryana in the west. Uttarakhand has a total area of 53,483 km2 (20,650 sq mi), equal to 1.6% of the total area of India. Dehradun serves as the state capital, with Nainital being the judicial capital. The state is divided into two divisions, Garhwal and Kumaon, with a total of 13 districts. The forest cover in the state is 45.4% of the state's geographical area. The cultivable area is 16% of the total geographical area. The two major rivers of the state, the Ganges and its tributary Yamuna, originate from the Gangotri and Yamunotri glaciers respectively.",
+  "places": [
+   {
+    "n": "Nainital Lake",
+    "img": "images/UT/place-nainital-lake.webp",
+    "d": "Naini Tal, also known as Naini Lake, is a natural freshwater body, situated amidst the town of Nainital in Kumaon, Uttarakhand, India. It is tectonic in origin and was almost circular,until frequent landslides made it crescent shaped and has an outfall at the southeastern end.",
+    "y": null
+   },
+   {
+    "n": "Shri Kedarnath Jyotirlinga Temple",
+    "img": "images/UT/place-kedarnath-mandir.webp",
+    "d": "Kedarnath Temple is a Hindu temple, one of the twelve jyotirlinga of Shiva. The temple is located on the Garhwal Himalayan range near the Mandakini river, in the state of Uttarakhand, India.",
+    "y": 820,
+    "now": "temple"
+   },
+   {
+    "n": "Valley of Flowers National Park",
+    "img": "images/UT/place-flower.webp",
+    "d": "Valley of Flowers National Park is an Indian national park which was established in 1982. It is located in Chamoli in the state of Uttarakhand and is known for its meadows of endemic alpine flowers and the variety of flora.",
+    "y": 1982
+   }
+  ],
+  "food": [
+   {
+    "n": "Phaanu",
+    "img": "images/UT/food-phaanu.webp",
+    "d": "it is made by mixing lentils of different varieties that are soaked in water overnight. It is a kind of soupy dish, served mostly with rice."
+   },
+   {
+    "n": "Jhangora Ki Kheer",
+    "img": "images/UT/food-jhangora-ki-kheer.webp",
+    "d": "Jhangora is a type of millet that is the main ingredient of this dessert."
+   },
+   {
+    "n": "Gulgula",
+    "img": "images/UT/food-gulgula.webp",
+    "d": "It is a sweet local snack made of jaggery which traces its origin to the Garhwal region."
+   }
+  ],
+  "tradition": {
+   "img": "images/UT/tradition-tradition.webp",
+   "d": "Uttarakhand is a state in India with a rich culture that includes traditional practices, rituals, and beliefs. The state is known for its handicrafts, festivals, and traditional dress."
+  }
+ },
+ "WB": {
+  "name": "West Bengal",
+  "capital": "Kolkata",
+  "languages": [
+   "Bengali",
+   "Hindi",
+   "Santali"
+  ],
+  "about": "West Bengal is a state in the eastern portion of India. It is situated along the Bay of Bengal, along with a population of over 91 million inhabitants within an area of 88,752 km2 (34,267 sq mi) as of 2011. The population estimate as of 2023 is 99,723,000. West Bengal is the fourth-most populous and thirteenth-largest state by area in India, as well as the eighth-most populous country subdivision of the world. As a part of the Bengal region of the Indian subcontinent, it borders Bangladesh in the east, and Nepal and Bhutan in the north. It also borders the Indian states of Jharkhand, Odisha, Bihar, Sikkim and Assam. The state capital is Kolkata, the third-largest metropolis, and seventh largest city by population in India. West Bengal includes the Darjeeling Himalayan hill region, the Ganges delta, the Rarh region, the coastal Sundarbans and the Bay of Bengal.",
+  "places": [
+   {
+    "n": "Victoria Memorial Hall",
+    "img": "images/WB/place-dhani-nala-beach.webp",
+    "d": "The Victoria Memorial is a large marble monument in the Maidan in Central Kolkata, having its entrance on the Queen's Way. It was built between 1906 and 1921 by the British Raj. It is dedicated to the memory of Queen Victoria, the Empress of India from 1876 to 1901.",
+    "y": 1921
+   },
+   {
+    "n": "Howrah Bridge",
+    "img": "images/WB/place-howrah-bridge.webp",
+    "d": "The Howrah Bridge is a balanced steel bridge over the Hooghly River in West Bengal, India. Commissioned in 1943, the bridge was originally named the New Howrah Bridge, because it replaced a pontoon bridge at the same location linking the both sides of cities of Kolkata.",
+    "y": 1943
+   },
+   {
+    "n": "Tiger Hill",
+    "img": "images/WB/place-tiger.webp",
+    "d": "Tiger Hill (2,590 metres (8,500 ft)) is a mountain located in Darjeeling, in the Indian State of West Bengal. It has a panoramic view of Mount Everest and Mount Kanchenjunga together.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Aloo Potol Posto",
+    "img": "images/WB/food-aloo-potol-posto.webp",
+    "d": "It is a preparation of Posto with potatoes and pointed gourd, complete with red and green chillies and sometimes coconut puree to add some much-needed spice to it."
+   },
+   {
+    "n": "Ilish Macher Jhol",
+    "img": "images/WB/food-ilish-macher-jhol.webp",
+    "d": "The pungent smelling curry prepared with Nigella seeds and chilli to give it the required balance that makes it so perfect."
+   },
+   {
+    "n": "Shukto",
+    "img": "images/WB/food-shukto.webp",
+    "d": "Shukto is a combination of different vegetables like Brinjals, Bitter Gourd, Crunchy Drumsticks and Bori"
+   },
+   {
+    "n": "Sandesh",
+    "img": "images/WB/food-sandesh.webp",
+    "d": "The most popular sweet from the Bengali state, this dish is made of khoya, a version of condensed milk and is heavenly in taste."
+   },
+   {
+    "n": "Mishti Doi",
+    "img": "images/WB/food-mishti-doi.webp",
+    "d": "Mishti Doi is a sweetened yoghurt dish that is served at the end of supper and serves as a sweet dish."
+   }
+  ],
+  "tradition": {
+   "img": "images/WB/tradition-tradition.webp",
+   "d": "West Bengal has a long-standing tradition of folk drama known as Jatra. This form of theatre is a musical drama which depicts some story in a melodious manner even while acting it out on stage. It used to be one of the ways to spread the story of Lord Krishna to people."
+  }
+ }
+}

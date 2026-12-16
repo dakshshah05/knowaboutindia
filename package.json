@@ -1,16 +1,35 @@
 {
-  "name": "my-express-server",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "know-about-india",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
-    "csv-parser": "^3.2.0",
-    "express": "^4.21.2"
+    "@emailjs/browser": "^5.0.3",
+    "@fontsource-variable/anek-bangla": "^5.3.1",
+    "@fontsource-variable/anek-devanagari": "^5.3.1",
+    "@fontsource-variable/anek-gujarati": "^5.3.1",
+    "@fontsource-variable/anek-gurmukhi": "^5.3.1",
+    "@fontsource-variable/anek-kannada": "^5.3.1",
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "@fontsource-variable/anek-malayalam": "^5.3.1",
+    "@fontsource-variable/anek-odia": "^5.3.1",
+    "@fontsource-variable/anek-tamil": "^5.3.1",
+    "@fontsource-variable/anek-telugu": "^5.3.1",
+    "@popperjs/core": "^2.11.8",
+    "chart.js": "^4.6.3",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
   }
 }

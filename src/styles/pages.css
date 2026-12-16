@@ -1,0 +1,65 @@
+.page { padding: clamp(2rem, 6vh, 4rem) clamp(1rem, 5vw, 5rem) 5rem; max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
+.page.narrow { max-width: 760px; justify-items: start; }
+.page h1 { font-size: clamp(2.6rem, 1.4rem + 4vw, 5rem); line-height: 0.94; max-width: 16ch; }
+.page-wait { padding: 4rem; }
+
+.player iframe { width: 100%; height: min(70vh, 640px); border: 0; border-radius: 24px; background: #0d0a33; }
+.player span { font-size: 1rem; }
+.player p { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; align-items: center; margin-top: 0.8rem; max-width: none; font-size: 1.25rem; }
+.place.on { outline: 5px solid var(--pink); outline-offset: 3px; }
+.place.plain { background: #d81b5a; }
+
+.wx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.wx-map { --edge: var(--page); position: sticky; top: calc(var(--nav) + 1rem); max-width: 560px; }
+.wx-key { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.9375rem; margin-top: 0.8rem; }
+.wx-key li { display: flex; align-items: center; gap: 0.4rem; }
+.wx-key i { width: 14px; height: 14px; border-radius: 4px; }
+.wx-list { margin-top: 1rem; }
+.wx-list li { display: grid; grid-template-columns: 1.6fr 1fr 3rem; gap: 1rem; align-items: center; padding: 0.55rem 0; border-top: 1px solid var(--rule); }
+.wx-list a { font-weight: 650; text-decoration: none; line-height: 1.25; }
+.wx-list a:hover { text-decoration: underline; }
+.wx-list small { display: block; font-size: 0.9375rem; font-weight: 400; color: var(--soft); }
+.wx-list b { font-size: 1.5rem; font-weight: 750; text-align: right; }
+
+.fx { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr) auto minmax(0, 1fr); gap: 1rem; align-items: end; }
+.fx label { display: grid; gap: 0.3rem; font-weight: 600; min-width: 0; }
+.fx input, .fx select { height: 56px; width: 100%; border: 2px solid var(--rule); border-radius: 14px; padding: 0 1rem; background: var(--panel); font-size: 1.25rem; min-width: 0; }
+.fx .round { margin-bottom: 6px; }
+.fx output { grid-column: 1 / -1; background: var(--sun); color: #201a63; border-radius: 28px; padding: clamp(1.2rem, 4vw, 2.4rem); font-size: 1.25rem; min-height: 8rem; }
+.fx output strong { display: block; font-size: clamp(3rem, 2rem + 5vw, 6rem); font-weight: 800; font-stretch: 78%; line-height: 1; overflow-wrap: anywhere; }
+.fx ul { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.fx li button { background: var(--panel); border-radius: 14px; padding: 0.6rem 1rem; text-align: left; transition: transform 0.15s; }
+.fx li button:hover { transform: translateY(-3px); }
+.fx li b { display: block; font-size: 1.25rem; }
+
+.quiz-page { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 4vw, 4rem); padding-top: 2rem; }
+.quiz-page > div:first-child { display: grid; gap: 1.4rem; align-content: start; justify-items: start; }
+.ask { min-height: 13rem; display: grid; gap: 0.9rem; align-content: start; justify-items: start; }
+.quiz-map { --edge: var(--page); --slab: #8d84cf; width: min(100%, calc((100vh - 8rem) * 0.873)); justify-self: center; }
+[data-theme='night'] .quiz-map { --slab: #080621; }
+.region.quiz { fill: #3b33a8; }
+[data-theme='night'] .region.quiz { fill: #6d64d4; }
+
+.review { display: grid; gap: 1.4rem; width: 100%; justify-items: start; }
+.review fieldset { border: 0; padding: 0; }
+.review legend, .review > label { font-weight: 600; }
+.stars { display: flex; gap: 0.2rem; }
+.stars label { cursor: pointer; color: var(--soft); transition: transform 0.15s; border-radius: 10px; }
+.stars label:hover { transform: scale(1.15) rotate(-6deg); }
+.stars label:has(:focus-visible) { outline: 3px solid var(--pink); }
+.stars input { position: absolute; opacity: 0; }
+.stars svg { width: 48px !important; height: 48px !important; stroke-width: 1.6 !important; }
+.stars .on { color: var(--ink); }
+.stars .on svg { fill: var(--sun); }
+.review > label { width: 100%; display: grid; gap: 0.4rem; }
+.review textarea { border: 2px solid var(--rule); border-radius: 16px; padding: 0.9rem 1rem; background: var(--panel); resize: vertical; width: 100%; font-weight: 400; }
+
+@media (max-width: 820px) {
+  .wx, .quiz-page { grid-template-columns: minmax(0, 1fr); }
+  .wx-map { position: static; }
+  .ask { min-height: 9rem; }
+  .fx { grid-template-columns: minmax(0, 1fr) auto; }
+  .fx label { grid-column: 1; }
+  .fx label:first-child { grid-column: 1 / -1; }
+  .fx .round { grid-column: 2; grid-row: 2 / 4; align-self: center; margin: 0; rotate: 90deg; }
+}

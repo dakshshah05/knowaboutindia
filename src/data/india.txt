@@ -1,0 +1,80 @@
+// What was happening across India. "year | headline"
+-2600 | Cities of the Indus Valley lay out streets, drains and standard weights.
+-1500 | The hymns of the Rigveda are being composed in the north-west.
+-528 | The Buddha begins to teach in the Ganga plain.
+-322 | Chandragupta Maurya founds the first empire to span most of India.
+-268 | Ashoka takes the Mauryan throne.
+-58 | The Vikram Samvat calendar begins its count.
+78 | The Saka era, used in India's national calendar, begins.
+320 | The Gupta Empire rises in Magadha.
+499 | Aryabhata writes that the Earth spins on its axis.
+606 | Harsha begins his reign over north India.
+712 | Arab forces led by Muhammad bin Qasim take Sindh.
+1010 | Rajaraja Chola completes the great temple at Thanjavur.
+1192 | Muhammad of Ghor defeats Prithviraj Chauhan at Tarain.
+1206 | The Delhi Sultanate begins.
+1336 | The Vijayanagara Empire is founded in the south.
+1398 | Timur sacks Delhi.
+1469 | Guru Nanak is born.
+1498 | Vasco da Gama reaches the Malabar coast by sea.
+1526 | Babur wins at Panipat and founds the Mughal Empire.
+1556 | Akbar becomes emperor at 13.
+1600 | The East India Company is chartered in London.
+1632 | Work begins on the Taj Mahal.
+1674 | Shivaji is crowned king of the Marathas.
+1707 | Aurangzeb dies and the Mughal Empire starts to come apart.
+1757 | The East India Company wins at Plassey.
+1761 | Afghans defeat the Marathas at Panipat.
+1799 | Tipu Sultan falls at Srirangapatna.
+1818 | The British defeat the Marathas and dominate India.
+1853 | The first passenger train runs from Bombay to Thane.
+1857 | A great revolt spreads across the north.
+1858 | The Crown takes over from the East India Company.
+1876 | Famine begins in the south and west and kills millions.
+1885 | The Indian National Congress meets for the first time.
+1905 | Bengal is partitioned and the Swadeshi movement begins.
+1911 | The capital moves from Calcutta to Delhi.
+1915 | Gandhi returns from South Africa.
+1919 | Troops fire on a crowd at Jallianwala Bagh.
+1920 | The Non-Cooperation Movement begins.
+1928 | India wins its first Olympic hockey gold.
+1930 | Gandhi walks to Dandi to make salt.
+1935 | The Government of India Act gives provinces their own ministries.
+1942 | The Quit India Movement begins.
+1943 | Famine kills up to 3 million people in Bengal.
+1947 | India becomes independent and is partitioned.
+1948 | Gandhi is assassinated on 30 January.
+1950 | The Constitution takes effect on 26 January.
+1951 | Voting begins in the first general election.
+1956 | State borders are redrawn along language lines.
+1961 | India takes Goa, Daman and Diu from Portugal.
+1962 | India and China fight a war in the Himalaya.
+1965 | India and Pakistan go to war for 17 days.
+1969 | Fourteen large banks are nationalised, and ISRO is founded.
+1971 | Bangladesh is born after a 13-day war between India and Pakistan.
+1974 | India tests its first nuclear device.
+1975 | Indira Gandhi declares the Emergency.
+1977 | The Congress loses a national election for the first time.
+1983 | India wins the cricket World Cup.
+1984 | Indira Gandhi is assassinated, and gas leaks in Bhopal.
+1991 | Economic reforms open the country to trade.
+1992 | Village councils are written into the Constitution.
+1995 | Commercial internet access arrives in August.
+1998 | India tests nuclear weapons at Pokhran.
+1999 | India and Pakistan fight at Kargil.
+2000 | Three new states are formed, and the population passes one billion.
+2004 | The Indian Ocean tsunami strikes on 26 December.
+2005 | Parliament passes the Right to Information Act.
+2008 | Chandrayaan-1 finds signs of water on the Moon.
+2009 | Aadhaar, the national identity number, gets under way.
+2011 | India wins the cricket World Cup at home, and the census counts 1.21 billion people.
+2014 | An Indian spacecraft reaches Mars orbit.
+2016 | The 500 and 1,000 rupee notes are withdrawn overnight.
+2017 | A single goods and services tax replaces dozens of others.
+2018 | The Supreme Court decriminalises gay sex.
+2020 | India goes into lockdown as Covid-19 spreads.
+2021 | A deadly second wave of Covid-19 hits while vaccinations speed up.
+2023 | Chandrayaan-3 lands near the Moon's south pole, and India becomes the most populous country.
+2024 | 642 million people vote in the general election.
+2025 | India wins the women's cricket World Cup for the first time.
+2026 | India hosts and wins the men's T20 World Cup.

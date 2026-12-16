@@ -1,0 +1,393 @@
+// Same format as history-north.txt. See the notes at the top of that file.
+
+# GJ gujarati ગુજરાત
+@-2600 Indus Valley Civilisation | Dholavira stored rain in giant tanks, and Lothal shipped beads to Mesopotamia. [+RJ,HR,PB]
+@-322 Mauryans and Western Satraps | Ashoka's edicts stand on a rock at Girnar, beside later ones in Sanskrit.
+@475 Maitrakas of Vallabhi | Their university drew students who might otherwise have gone to Nalanda.
+@942 Solanki dynasty | Kings at Patan built the stepwells and temples Gujarat is famous for.
+@1304 Delhi and the Gujarat Sultanate | Independent from 1407, the sultans founded Ahmedabad and grew rich on sea trade.
+@1573 Mughal Empire | Surat became the empire's great port and the departure point for Mecca.
+@1758 Marathas | The Gaekwads ruled from Baroda, and local chiefs held Saurashtra and Kutch. [+MH]
+@1818 Bombay Presidency and princely states | The British held a few districts. Over 200 princes ruled the rest. [+MH]
+@1947 Bombay State | Gujarat and Maharashtra were governed together from Bombay. Saurashtra and Kutch joined in 1956. [+MH]
+@1960 State of India | Gujarat was formed on 1 May 1960 after the Mahagujarat movement.
+-2400 b Lothal's dockyard | A brick basin beside the old course of the Sabarmati is often called the world's oldest dock.
+-250 a Ashoka's edicts at Girnar | Fourteen messages on tolerance and kindness are cut into a boulder.
+1025 c Mahmud of Ghazni raids Somnath | The temple is sacked, and is rebuilt many times over the centuries.
+1063 a Rani ki Vav begun | Queen Udayamati builds a stepwell like an upside-down temple at Patan.
+1411 s Ahmedabad founded | Ahmad Shah I lays out a walled city on the Sabarmati.
+1573 c Akbar takes Gujarat | The empire reaches the sea.
+1612 b English traders at Surat | The East India Company gets its first lasting foothold in India.
+1869 p Gandhi is born in Porbandar | His father is the chief minister of the small princely state.
+1917 p Sabarmati Ashram | Gandhi makes his home by the river in Ahmedabad.
+1930 c Salt March | Gandhi walks 24 days from Sabarmati to Dandi and picks up a handful of salt.
+1947 s Junagadh crisis | The nawab joins Pakistan. A vote in 1948 takes the state into India.
+1960 s Gujarat formed | Ahmedabad is the first capital. Gandhinagar takes over in 1970.
+1970 b Operation Flood begins | The model of Amul's co-operatives at Anand turns India into the world's largest milk producer.
+1979 n Machchhu dam failure | A wall of water hits Morbi and kills thousands of people.
+2001 n Bhuj earthquake | A magnitude 7.7 quake on Republic Day kills around 20,000 people.
+2002 c Gujarat riots | After a train fire at Godhra kills 59, violence kills more than 1,000 people, most of them Muslims.
+2017 a Ahmedabad named a World Heritage City | It is the first in India.
+2018 b Statue of Unity unveiled | Sardar Patel's statue stands 182 m tall, the highest in the world.
+2021 a Dholavira listed by UNESCO | The Harappan city in the Rann joins the World Heritage List.
+2023 n Cyclone Biparjoy | Early warning moves over 100,000 people to safety before it hits Kutch.
+
+# DD gujarati દમણ અને દીવ
+@-250 Mauryan and Satrap coasts | The two ports looked out on the trade of the Gulf of Khambhat. [+GJ]
+@942 Solanki and Gujarat sultans | Diu grew into a great trading port under the sultans. [+GJ]
+@1535 Portuguese India | Diu was ceded in 1535 and Daman taken in 1559. They stayed Portuguese for over 400 years. [+GA]
+@1961 Goa, Daman and Diu | Indian troops ended Portuguese rule, and the three were governed as one territory. [+GA]
+@1987 Union territory | Daman and Diu stayed a union territory when Goa became a state.
+@2020 Merged union territory | It joined Dadra and Nagar Haveli on 26 January 2020, with Daman as the capital. [+DN]
+1509 c Battle of Diu | A Portuguese fleet beats Egypt, Gujarat and Calicut, and goes on to control the Indian Ocean.
+1535 b Diu Fort built | The Portuguese raise it in exchange for help against the Mughals.
+1559 c Daman captured | The Portuguese viceroy takes the port and walls the town.
+1610 a St Paul's Church in Diu | Its carved façade is one of the finest Baroque fronts in India.
+1961 c Operation Vijay | India takes Daman and Diu in about a day and a half of fighting in December.
+1971 c INS Khukri sunk | A Pakistani submarine sinks the frigate off Diu. Captain Mahendra Nath Mulla goes down with over 190 others.
+1987 s Separate territory | Goa becomes a state on 30 May.
+2018 b Diu runs on sunshine | It becomes the first district in India to meet all its daytime power needs from solar.
+2020 s Territories merged | The new union territory has one of India's longest names.
+
+# DN gujarati દાદરા અને નગર હવેલી
+@1262 Rajput rulers of Ramnagar | A Rajput prince took the area from Koli chiefs and divided it into villages.
+@1760 Marathas | The Peshwas controlled the area and its forests. [+MH]
+@1783 Portuguese India | Given to the Portuguese as compensation for a ship the Maratha navy had seized. [+GA,DD]
+@1954 Self-governing enclave | Volunteers expelled the Portuguese. The territory ran itself for seven years.
+@1961 Union territory | It formally joined India on 11 August 1961.
+@2020 Merged union territory | It joined Daman and Diu on 26 January 2020. [+DD]
+1783 s Nagar Haveli handed over | The Marathas give the revenue of 72 villages to Portugal. Dadra follows in 1785.
+1954 c Liberation | Local groups and volunteers take Dadra in July and Silvassa on 2 August.
+1960 s World Court ruling | The Hague accepts India's refusal to let Portuguese troops cross to the enclaves.
+1961 s Prime minister for a day | Officer K. G. Badlani is made head of government so that he can sign the merger with India.
+1984 b Factories arrive | Tax breaks turn Silvassa into one of India's busiest textile and plastics centres.
+2020 s Territories merged | Silvassa becomes a district headquarters.
+
+# MH devanagari महाराष्ट्र
+@-230 Satavahanas | Their capital was at Paithan. Monks cut the first caves at Ajanta and Karla. [+TG,AP]
+@250 Vakatakas and Chalukyas | Ajanta's greatest paintings belong to this age.
+@753 Rashtrakutas | One of the largest powers of its time, and builders of the Kailasa Temple at Ellora. [+KA]
+@1187 Yadavas of Devagiri | Marathi became a language of court and of saints.
+@1317 Sultanates of the Deccan | The Bahmanis and then Ahmadnagar and Bijapur ruled from great forts. [+KA,TG]
+@1674 Maratha Empire | Shivaji was crowned at Raigad. Under the Peshwas of Pune the Marathas reached Delhi and beyond.
+@1818 Bombay Presidency | Cotton mills and a harbour made Bombay the commercial capital of India. [+GJ]
+@1947 Bombay State | A huge bilingual state was governed from Bombay. [+GJ]
+@1960 State of India | Formed on 1 May 1960 after the Samyukta Maharashtra movement, in which 106 people died.
+-200 a Ajanta's first caves | Buddhist monks start carving into a horseshoe gorge. Painting goes on until about 480 CE.
+757 b Kailasa Temple at Ellora begun | Workers cut a whole temple downwards out of a single hill.
+1290 a Dnyaneshwari | The teenage saint Dnyaneshwar explains the Gita in Marathi.
+1630 s Shivaji is born | His birthplace is Shivneri Fort, near Junnar.
+1674 s Shivaji crowned | He takes the title Chhatrapati at Raigad on 6 June.
+1818 c End of the Peshwas | The British win the Third Anglo-Maratha War.
+1848 p A school for girls in Pune | Savitribai and Jyotirao Phule start it against fierce opposition.
+1853 b India's first passenger train | It runs 34 km from Bombay to Thane on 16 April.
+1885 s Indian National Congress founded | 72 delegates meet in Bombay in December.
+1896 n Bombay plague | The outbreak kills thousands and spreads across India.
+1913 a First Indian feature film | Dadasaheb Phalke shows Raja Harishchandra in Bombay.
+1924 b Gateway of India opens | The last British troops leave through it in 1948.
+1942 c Quit India | Gandhi tells a crowd at Gowalia Tank to do or die.
+1956 p Ambedkar embraces Buddhism | Hundreds of thousands of followers join him in Nagpur on 14 October.
+1960 s Maharashtra formed | Bombay becomes its capital.
+1993 c Bombay bombings | Twelve blasts on 12 March kill 257 people after riots in the city.
+1993 n Latur earthquake | The quake on 30 September kills nearly 10,000 people.
+1995 s Bombay becomes Mumbai | The name honours the goddess Mumbadevi.
+2008 c 26/11 attacks | Ten gunmen hold Mumbai for nearly three days and kill 166 people.
+2009 b Bandra–Worli Sea Link opens | Its cables span Mahim Bay.
+2024 b Atal Setu opens | The 21.8 km sea bridge to Navi Mumbai is India's longest.
+
+# GA devanagari गोंय
+@-200 Bhojas and Satavahanas | Ports on the Zuari and Mandovi traded with Arabia and Rome.
+@960 Kadambas of Goa | They made Chandrapura and later Govapuri their capital.
+@1312 Sultanates and Vijayanagara | Control passed back and forth, mostly over the trade in Arabian horses. [+KA]
+@1510 Portuguese India | Goa was capital of an empire that stretched from Mozambique to Macau. [+DD]
+@1961 Goa, Daman and Diu | India ended 451 years of Portuguese rule in 36 hours. [+DD]
+@1987 State of India | Goa became the 25th state on 30 May 1987, with Konkani as its official language.
+1510 c Albuquerque takes Goa | He captures the city from Bijapur on 25 November.
+1542 a Francis Xavier arrives | His remains are kept in the Basilica of Bom Jesus.
+1556 b Asia's first printing press | It is meant for Ethiopia, and stays at St Paul's College in Old Goa.
+1560 c The Goa Inquisition | It targets converts and their customs for over two centuries.
+1605 b Basilica of Bom Jesus consecrated | The unplastered red church is now part of a World Heritage Site.
+1787 c Pinto conspiracy | Goan priests and soldiers plan a republic. They are betrayed and punished.
+1843 s Capital moves to Panjim | Plague and malaria had emptied Old Goa.
+1946 p Lohia's civil disobedience | Ram Manohar Lohia's speech at Margao on 18 June restarts the freedom movement.
+1961 c Operation Vijay | The Portuguese governor-general surrenders on 19 December.
+1967 s Opinion poll | Voters choose to stay separate and not join Maharashtra.
+1987 s Statehood | Goa becomes India's smallest state.
+1998 b Konkan Railway fully opens | Trains run along the coast from Mumbai to Mangalore.
+2004 a International film festival moves to Panaji | IFFI gets a permanent home.
+2022 b Second airport at Mopa | It is inaugurated in December, named after Manohar Parrikar.
+
+# MP devanagari मध्य प्रदेश
+@-600 Avanti | Ujjain was one of the great cities on India's trade routes.
+@-322 Mauryans to Guptas | Ashoka was governor at Ujjain before he was emperor, and built at Sanchi. [+BR,UP]
+@850 Chandelas, Paramaras and Kalachuris | Khajuraho's temples and Raja Bhoja's learned court at Dhar belong to this time.
+@1401 Malwa Sultanate and the Gonds | Sultans built Mandu while Gond rulers held the forests.
+@1562 Mughal Empire | Malwa was a province, and the road to the Deccan ran through it.
+@1731 Marathas | Holkars at Indore and Scindias at Gwalior carved out their own kingdoms.
+@1818 Central India and Central Provinces | Dozens of princely states sat beside districts ruled from Nagpur. [+CT]
+@1956 State of India | Four units were joined into India's largest state, with Bhopal as capital. [+CT]
+@2000 State of India, without Chhattisgarh | Sixteen south-eastern districts left to form a new state.
+-250 a Great Stupa at Sanchi | Ashoka builds the core. The carved gateways come two centuries later.
+1025 a Kandariya Mahadeva Temple | The tallest temple at Khajuraho is finished around this time.
+1564 c Rani Durgavati dies in battle | The Gond queen kills herself sooner than surrender to the Mughals.
+1767 s Ahilyabai Holkar rules Indore | For 28 years she builds temples, wells and rest-houses across India.
+1818 b Sanchi rediscovered | A British officer, General Taylor, reports the ruins.
+1858 c Rani Lakshmibai dies at Gwalior | The queen of Jhansi falls fighting the British in June.
+1956 s Madhya Pradesh formed | The state is created on 1 November.
+1973 n Project Tiger | Kanha is among the first nine reserves.
+1984 n Bhopal gas disaster | Toxic gas leaks from the Union Carbide plant on the night of 2 December. Thousands die within days, and many more in the years that follow.
+1986 a Khajuraho listed by UNESCO | Sanchi follows in 1989, and the painted caves of Bhimbetka in 2003.
+2000 s Chhattisgarh separates | The state loses almost a third of its area.
+2017 p Indore ranked India's cleanest city | It goes on to top the national survey year after year.
+2022 n Cheetahs return | Eight animals from Namibia are released at Kuno, 70 years after India's own were declared extinct.
+
+# CT devanagari छत्तीसगढ़
+@350 Dakshina Kosala | Kings at Sirpur built brick temples and Buddhist monasteries.
+@1000 Kalachuris of Ratanpur | They ruled for seven centuries, and the 36 forts in the state's name are said to be theirs.
+@1741 Marathas of Nagpur | The Bhonsles collected the region's taxes. [+MH]
+@1854 Central Provinces | The British ruled from Nagpur. Bastar and other princely states stayed semi-independent. [+MP]
+@1947 Part of Madhya Pradesh | It was known as the rice bowl, and for its steel and coal. [+MP]
+@2000 State of India | Chhattisgarh became the 26th state on 1 November 2000.
+639 p Xuanzang visits | The Chinese pilgrim describes a country of monasteries.
+650 b Lakshmana Temple at Sirpur | It is one of the finest early brick temples in India.
+1857 c Veer Narayan Singh executed | The landlord of Sonakhan gave out hoarded grain in a famine, then joined the revolt.
+1910 c Bhumkal rebellion | Gunda Dhur leads Bastar's tribes against forest laws.
+1959 b Bhilai Steel Plant opens | Built with Soviet help, it goes on to make the rails for India's trains.
+1966 c Pravir Chandra Bhanj Deo killed | Bastar's former ruler, a champion of tribal rights, dies in police firing.
+1988 a Teejan Bai honoured | The Padma Shri recognises her one-woman Pandavani performances of the Mahabharata.
+2000 s Statehood | Raipur becomes the capital.
+2010 c Dantewada ambush | Maoists kill 76 security personnel in the deadliest attack of the conflict.
+2013 c Darbha valley attack | A Maoist ambush kills much of the state's Congress leadership.
+2025 c Maoist leader killed | Basavaraju, head of the CPI (Maoist), dies in an operation in May.
+
+# OR odia ଓଡ଼ିଶା
+@-350 Kalinga | A seafaring kingdom that Ashoka conquered at terrible cost.
+@-50 Kharavela and after | Kharavela recorded his wars and public works in a cave near Bhubaneswar.
+@736 Bhaumakaras and Somavamshis | Buddhist centres flourished at Ratnagiri, and Bhubaneswar filled with temples.
+@1112 Eastern Gangas | Builders of the Jagannath Temple and Konark.
+@1434 Gajapati kings | At their height they ruled from the Hooghly to the Kaveri. [+AP]
+@1568 Afghans and Mughals | Independence ended with the fall of Cuttack. [+WB]
+@1751 Marathas of Nagpur | They controlled the coast and the pilgrim road to Puri.
+@1803 Bengal Presidency | British rule split Odia speakers between several provinces. [+WB,BR]
+@1936 Province of Orissa | One of the first Indian provinces drawn along language lines.
+@1947 State of India | Over twenty princely states joined by 1949. The name changed to Odisha in 2011.
+-261 c Kalinga War | Ashoka's own inscription speaks of 100,000 killed, and of his remorse.
+1135 a Jagannath Temple at Puri | Anantavarman Chodaganga begins the great temple.
+1250 b Sun Temple at Konark | Narasimhadeva I builds it as a stone chariot with 24 wheels.
+1568 c Cuttack falls | Mukunda Deva, the last independent king, is killed.
+1817 c Paika Rebellion | Bakshi Jagabandhu leads the old militia against the British.
+1866 n Orissa famine | About a million people die while officials hesitate to import rice.
+1936 s Orissa formed | The new province comes into being on 1 April, still marked as Utkala Dibasa.
+1948 s Capital moves to Bhubaneswar | The German planner Otto Koenigsberger designs the new city.
+1957 b Hirakud Dam opens | Its main dam and dykes run for almost 26 km across the Mahanadi.
+1959 b Rourkela Steel Plant starts | It is built with West German help.
+1999 n Super cyclone | Winds near 260 km/h kill about 10,000 people on 29 October.
+2011 s Orissa becomes Odisha | The spelling now matches how people say it.
+2013 n Cyclone Phailin | About a million people are moved in time and deaths stay under 50.
+2018 p Odisha sponsors Indian hockey | Bhubaneswar hosts the men's World Cup.
+2023 n Balasore train crash | Three trains collide on 2 June and nearly 300 people die.
+
+# TG telugu తెలంగాణ
+@-230 Satavahanas | One of their early centres was Kotilingala on the Godavari. [+MH,AP]
+@624 Chalukyas and Rashtrakutas | Vemulawada's court poets wrote in Kannada, Telugu and Sanskrit. [+KA]
+@1163 Kakatiyas of Warangal | They dug thousands of village tanks that still hold water. [+AP]
+@1347 Bahmani Sultanate | Golconda was held by one of its governors. [+MH,KA]
+@1518 Golconda Sultanate | The Qutb Shahis founded Hyderabad and traded the world's diamonds. [+AP]
+@1687 Mughal Deccan | Aurangzeb took Golconda after an eight-month siege.
+@1724 Nizams of Hyderabad | One of the largest princely states in India, with its own money, army and railway.
+@1948 Hyderabad State | The Indian Army ended the Nizam's rule in five days.
+@1956 Part of Andhra Pradesh | Telugu-speaking regions were united, with promises to protect Telangana. [+AP]
+@2014 State of India | Telangana became the 29th state on 2 June 2014.
+1213 a Ramappa Temple | Its tower is built with bricks light enough to float in water.
+1262 s Rudrama Devi rules | She reigns over the Kakatiya kingdom for nearly thirty years.
+1591 b Charminar built | Muhammad Quli Qutb Shah marks the founding of Hyderabad.
+1687 c Golconda falls | Tradition says a gate was opened from inside.
+1724 s First Nizam | Asaf Jah I breaks away from Delhi.
+1908 n Musi flood | Around 15,000 people die in Hyderabad. New reservoirs are built to stop it happening again.
+1918 p Osmania University founded | It teaches in Urdu, a first for an Indian university.
+1946 c Telangana armed struggle | Peasants rise against landlords in Nalgonda and Warangal.
+1948 s Operation Polo | The Nizam surrenders and Hyderabad joins India in September.
+1969 c First statehood agitation | Students lead months of protest, and many are killed in police firing.
+1996 b Ramoji Film City opens | It holds the record for the largest film studio complex in the world.
+1998 b HITEC City opens | Cyber Towers starts Hyderabad's software boom.
+2009 p KCR's fast | The hunger strike pushes Delhi to promise a new state.
+2014 s Statehood | K. Chandrashekar Rao becomes the first chief minister.
+2017 b Hyderabad Metro opens | The first 30 km are launched in November.
+2021 a Ramappa listed by UNESCO | It is the state's first World Heritage Site.
+
+# AP telugu ఆంధ్ర ప్రదేశ్
+@-230 Satavahanas and Ikshvakus | Amaravati's great stupa drew pilgrims, and Nagarjuna is said to have taught in the Krishna valley. [+TG,MH]
+@624 Eastern Chalukyas | Kings at Vengi and Rajahmundry gave Telugu its first literature.
+@1163 Kakatiyas | Motupalli port traded with the world. Marco Polo praised the country's cloth. [+TG]
+@1336 Vijayanagara and the Reddis | Krishnadevaraya wrote poetry in Telugu. Penukonda and Chandragiri were later capitals. [+KA]
+@1565 Golconda Sultanate | Masulipatnam's printed cotton was sold from Persia to Europe. [+TG]
+@1766 Madras Presidency | The British took the northern coast, and then the Nizam's southern districts in 1800. [+TN,KL]
+@1953 Andhra State | The first state created for a language, with Kurnool as capital.
+@1956 Andhra Pradesh, united | Andhra and Telangana were joined, with Hyderabad as capital. [+TG]
+@2014 State of India, after bifurcation | Telangana left, and a new capital was planned at Amaravati.
+-200 a Amaravati Stupa | One of the greatest Buddhist monuments in Asia is built beside the Krishna.
+1053 a Nannaya's Mahabharata | The Telugu translation is commissioned at Rajahmundry.
+1611 b English traders at Masulipatnam | The Company opens one of its first trading posts in India.
+1852 b Dowleswaram barrage | Arthur Cotton's dam turns the Godavari delta into rich farmland.
+1876 n The Great Famine | Failed rains kill millions across the Deccan and Madras.
+1922 c Alluri Sitarama Raju | He leads the Rampa rebellion in the hills until he is shot in 1924.
+1952 p Potti Sriramulu dies | His fast for a Telugu state, of more than 50 days, forces Nehru to act.
+1953 s Andhra State formed | It separates from Madras on 1 October.
+1967 b Nagarjuna Sagar Dam | One of the world's largest masonry dams irrigates both banks of the Krishna.
+1977 n Diviseema cyclone | A tidal surge kills at least 10,000 people.
+1980 b Satellite launch from Sriharikota | SLV-3 puts Rohini into orbit, the first Indian rocket to do so.
+2014 s State divided | Telangana is created on 2 June.
+2014 n Cyclone Hudhud | It hits Visakhapatnam in October.
+2019 b Chandrayaan-2 launched | It leaves Sriharikota in July.
+2023 b Chandrayaan-3 lifts off | The mission lands near the Moon's south pole in August, a world first.
+2024 n Krishna and Budameru floods | Much of Vijayawada goes under water.
+2026 b Bhogapuram airport opens | The airport near Visakhapatnam is named after Alluri Sitarama Raju.
+
+# KA kannada ಕರ್ನಾಟಕ
+@-300 Mauryans and Satavahanas | Ashoka's name was first matched to his edicts through a rock found at Maski.
+@345 Kadambas and Gangas | Kannada appears in stone, at Halmidi.
+@543 Chalukyas of Badami | They tried out temple designs at Aihole and Pattadakal. [+MH]
+@753 Rashtrakutas | Their capital at Manyakheta was known to Arab travellers as one of the world's great courts. [+MH]
+@973 Western Chalukyas and Hoysalas | Basava's movement questioned caste. Hoysala masons carved Belur and Halebidu.
+@1336 Vijayanagara Empire | Hampi was one of the largest cities on earth. [+AP,TN]
+@1565 Mysore and Bijapur | The Wodeyars rose in the south while Adil Shahi sultans built the Gol Gumbaz.
+@1761 Hyder Ali and Tipu Sultan | They fought the British in four wars, with iron-cased rockets.
+@1799 Princely Mysore and British districts | Mysore became known as a model state. The rest was split between Bombay, Madras and Hyderabad.
+@1947 Mysore State | Kannada regions were united in 1956.
+@1973 State of India, renamed Karnataka | The new name took in the whole Kannada-speaking region.
+450 a Halmidi inscription | It is among the oldest known writing in Kannada.
+981 a Gommateshwara at Shravanabelagola | The Jain statue, 17 m tall, is cut from a single rock.
+1160 p Basava and the Anubhava Mantapa | Poets of every caste debate as equals at Kalyana.
+1336 s Vijayanagara founded | Harihara and Bukka set up on the south bank of the Tungabhadra.
+1509 s Krishnadevaraya crowned | The empire reaches its peak under him.
+1537 b Bengaluru founded | Kempe Gowda I builds a mud fort.
+1565 c Hampi destroyed | The Deccan sultans win at Talikota, and the capital is never rebuilt.
+1656 b Gol Gumbaz finished | The tomb at Bijapur has one of the largest domes of the pre-modern world.
+1799 c Tipu Sultan killed | The British storm Srirangapatna on 4 May.
+1902 b Hydroelectric power at Shivanasamudra | By 1905 Bengaluru has electric streetlights.
+1909 p Indian Institute of Science founded | It grows from a plan and gift by Jamsetji Tata.
+1912 b Mysore Palace completed | It replaces one lost to fire in 1897.
+1956 s Kannada regions unified | The day, 1 November, is celebrated as Rajyotsava.
+1969 b ISRO founded | India's space agency has its headquarters in Bengaluru.
+1973 s Mysore becomes Karnataka | Devaraj Urs is chief minister when the name changes.
+1985 b Texas Instruments comes to Bengaluru | The software industry follows it.
+1986 a Hampi listed by UNESCO | Pattadakal follows in 1987, and the Hoysala temples in 2023.
+2011 b Namma Metro opens | It is the first metro in south India.
+2014 b Mangalyaan reaches Mars | Bengaluru's scientists get there on India's first try.
+2026 s D. K. Shivakumar takes office | He replaces Siddaramaiah as chief minister.
+
+# KL malayalam കേരളം
+@-300 Cheras of the Sangam age | Pepper from Muziris filled the holds of Roman ships. [+TN]
+@800 Cheras of Mahodayapuram | Malayalam grew apart from Tamil. Arab, Jewish and Christian traders settled on the coast.
+@1124 Rival kingdoms | Calicut, Cochin, Kannur and Venad shared the coast between them.
+@1498 Europeans on the spice coast | Portuguese and then Dutch companies fought over pepper.
+@1729 Travancore | Marthanda Varma built a modern state in the south and beat the Dutch.
+@1792 Malabar, Cochin and Travancore | The British ruled Malabar. Two princely states governed the rest, and spent on schools.
+@1949 Travancore–Cochin | The two kingdoms merged. Malabar stayed with Madras.
+@1956 State of India | Malayalam-speaking areas were united on 1 November 1956.
+-100 b Muziris trades with Rome | Thousands of Roman amphora pieces have been found at Pattanam.
+52 a St Thomas arrives, by tradition | Kerala's Syrian Christians trace their church to the apostle.
+1341 n Periyar flood | It silts up Muziris and opens the harbour at Kochi.
+1498 b Vasco da Gama lands near Calicut | He opens the sea route from Europe.
+1568 a Paradesi Synagogue built | It still stands in Mattancherry, Kochi.
+1741 c Battle of Colachel | Travancore defeats the Dutch East India Company.
+1888 p Sree Narayana Guru at Aruvippuram | He consecrates a Shiva shrine, a right denied to his caste.
+1921 c Malabar rebellion | A rising against the British and landlords ends with thousands dead.
+1924 p Vaikom Satyagraha | Protesters demand the use of roads around the temple for all castes.
+1936 p Temple Entry Proclamation | Travancore opens its temples to every Hindu.
+1957 s Elected communist government | E. M. S. Namboodiripad leads one of the first in the world.
+1984 n Silent Valley saved | A rainforest becomes a national park after a campaign against a dam.
+1991 p Declared fully literate | Kerala is the first state to be given the title, on 18 April.
+1999 b Cochin airport opens | It is the first in India built with public investment, and runs fully on solar from 2015.
+2018 n The great floods | The worst monsoon in almost a century kills over 480 people. Fishermen rescue tens of thousands.
+2024 n Wayanad landslides | Villages are buried on 30 July, and hundreds die.
+2025 b Vizhinjam port inaugurated | India gets a deep-water port for the largest container ships.
+2026 s Kerala becomes Keralam | The Lok Sabha passes the renaming bill on 11 August, so the official name matches the Malayalam one.
+
+# TN tamil தமிழ்நாடு
+@-300 Sangam age | Cheras, Cholas and Pandyas ruled while poets wrote some of the oldest works in a living language. [+KL]
+@300 Pallavas and Pandyas | Temples moved from cave to stone at Mahabalipuram and Kanchipuram.
+@850 Chola Empire | From Thanjavur its navy reached Sumatra and the Maldives.
+@1279 Pandyas, then Madurai sultans | Marco Polo wrote in wonder of the Pandya kingdom's wealth.
+@1371 Vijayanagara and the Nayaks | Temple gateways grew into painted towers at Madurai. [+KA,AP]
+@1639 Madras rises | Nayaks, Marathas and nawabs ruled inland while the English held Fort St George.
+@1801 Madras Presidency | One province ran from southern Odisha to Kanyakumari. [+AP]
+@1947 Madras State | Telugu, Malayalam and Kannada districts left by 1956.
+@1969 State of India, renamed Tamil Nadu | The new name means Tamil country.
+-580 p Keeladi settlement | Digs near Madurai show a literate town with brick buildings on the Vaigai.
+100 a Tirukkural | Tiruvalluvar's 1,330 couplets on virtue, wealth and love are often dated to the centuries around this one.
+700 a Shore Temple at Mahabalipuram | The Pallava king Narasimhavarman II builds it at the edge of the sea.
+1010 b Brihadisvara Temple completed | Rajaraja Chola's tower at Thanjavur rises about 60 m.
+1025 c Chola navy raids Srivijaya | Rajendra I sends a fleet across the Bay of Bengal.
+1639 b Fort St George founded | The town around it becomes Madras.
+1655 a Meenakshi Temple rebuilt | Tirumalai Nayak gives Madurai much of what visitors see today.
+1806 c Vellore Mutiny | Sepoys rise over new dress rules, 51 years before 1857.
+1887 p Srinivasa Ramanujan is born | The self-taught mathematician from Erode later astonishes Cambridge.
+1925 p Self-Respect Movement | Periyar starts a campaign against caste.
+1930 p Raman effect wins a Nobel | C. V. Raman of Tiruchirappalli takes the physics prize.
+1937 c First anti-Hindi agitation | Protests make language the centre of politics.
+1956 p Midday meals | Kamaraj's government expands free school lunches, later copied across India.
+1967 s DMK elected | No national party has led the state's government since.
+1969 s Madras State becomes Tamil Nadu | The change takes effect on 14 January.
+1996 s Madras becomes Chennai | The city takes its Tamil name.
+2004 n Indian Ocean tsunami | Waves on 26 December kill around 8,000 people in the state.
+2015 n Chennai floods | The heaviest December rain in a century covers the city.
+2017 p Jallikattu protests | Crowds on Marina Beach win back the bull-taming sport.
+2026 s Vijay becomes chief minister | The actor's new party, TVK, wins the most seats in its first assembly election.
+
+# PY tamil புதுச்சேரி
+@-200 Arikamedu port | A trading town sent beads and cloth to Rome.
+@300 Pallavas, Cholas and Vijayanagara | It shared the history of the Tamil coast. [+TN]
+@1674 French India | François Martin built a settlement. Dupleix dreamed of an empire from here.
+@1954 Merged with India | Power passed on 1 November 1954. The treaty was completed in 1962.
+@1963 Union territory | Four enclaves on two coasts: Puducherry, Karaikal, Mahe and Yanam.
+-100 b Roman goods at Arikamedu | Mortimer Wheeler's dig in 1945 found Italian pottery and wine jars.
+1674 s French settlement founded | The French East India Company sets up at Pondicherry.
+1742 s Dupleix becomes governor | His forces take Madras from the British four years later.
+1761 c Pondicherry razed | The British level the town. The French rebuild it on a grid.
+1908 p Subramania Bharati finds refuge | The Tamil poet escapes British arrest and writes many of his best works here.
+1910 p Sri Aurobindo arrives | The revolutionary turned philosopher settles here for life.
+1954 s French rule ends | Representatives vote 170 to 8 to join India.
+1963 s Union territory | It gets its own elected assembly.
+1968 a Auroville founded | Youth from 124 countries put soil in an urn at the opening.
+2004 n Tsunami | Hundreds of people die, most of them in Karaikal.
+2006 s Pondicherry becomes Puducherry | The Tamil name means new town.
+
+# LD malayalam ലക്ഷദ്വീപ്
+@700 First settlers | People from the Malabar coast settled the atolls. Local tradition says Islam arrived in the 7th century.
+@1100 Kolathiri and Arakkal rule | The rulers of Kannur collected coir and coconuts.
+@1787 Tipu Sultan's Amindivis | Northern islanders asked Mysore for protection.
+@1799 British Laccadives | The islands were run from Malabar and South Canara.
+@1956 Union territory | The Laccadive, Minicoy and Amindivi Islands came under Delhi.
+661 a Ubaidullah shipwrecked | The saint who, by tradition, brought Islam is buried on Andrott.
+1498 c Portuguese raids begin | Islanders later throw out a Portuguese garrison at Amini.
+1885 b Minicoy lighthouse | The tower, around 48 m high, still works.
+1956 s Union territory formed | Its first headquarters are in Kozhikode.
+1964 s Capital at Kavaratti | Administration moves to the islands.
+1973 s Renamed Lakshadweep | The name means a hundred thousand islands. There are 36, ten of them lived on.
+1988 b Agatti airstrip opens | The runway takes up most of the island's southern tip.
+1998 n Coral bleaching | Warm seas damage much of the reef, and again in 2010 and 2016.
+2005 b Desalination at Kavaratti | A plant uses the temperature difference in deep seawater to make fresh water.
+2024 a Tourism spotlight | Photographs from the prime minister's visit bring a surge of interest.
+
+# AN devanagari अण्डमान और निकोबार
+@-2000 First islanders | Great Andamanese, Onge, Jarawa and Sentinelese lived here, cut off from the mainland for thousands of years.
+@1050 Chola contact | Inscriptions at Thanjavur mention the Nicobars.
+@1755 Danes and British | A Danish colony in the Nicobars failed to malaria. A British one of 1789 did too.
+@1858 British penal colony | Prisoners from the 1857 revolt were shipped across the black water.
+@1942 Japanese occupation | Subhas Chandra Bose raised the flag here in 1943, while Japanese forces killed many islanders.
+@1945 Return to the British | The penal settlement was closed for good.
+@1947 Territory of India | Refugees from East Bengal and others settled on the islands.
+@1956 Union territory | Forests and tribal reserves cover most of the land.
+1789 s First settlement | Archibald Blair surveys the harbour that will carry his name.
+1858 c Penal colony opens | The first 200 prisoners land in March.
+1872 c Viceroy killed | Sher Ali Afridi, a convict, stabs Lord Mayo at Port Blair.
+1906 b Cellular Jail completed | Its 696 single cells keep political prisoners alone.
+1942 c Japan takes the islands | Occupation lasts until October 1945.
+1943 s Bose visits Port Blair | He raises the tricolour on 30 December.
+1956 s Union territory | It takes effect on 1 November.
+1991 n Barren Island erupts | India's only active volcano wakes after more than 150 years.
+2004 n Tsunami | The quake and waves kill several thousand people and sink the southern tip of Great Nicobar by over 4 m.
+2010 p Last speaker of Bo dies | Boa Sr was about 85. Her language may have been tens of thousands of years old.
+2018 s Islands renamed | Ross, Neil and Havelock become Netaji Subhas Chandra Bose, Shaheed and Swaraj Dweep.
+2024 s Port Blair renamed | The capital becomes Sri Vijaya Puram.

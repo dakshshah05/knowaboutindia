@@ -1,0 +1,472 @@
+// State histories. One block per state.
+// "# CODE script-font name-in-its-own-script"
+// "@year Who ruled | What that meant [+XX,YY]"   an era, lasting until the next "@" line.
+//      [+XX] lists other present-day states that shared the same government.
+// "year kind Title | Detail"                      a single event.
+//      kinds: s statecraft, c conflict, a arts and faith, b building and industry, n nature, p people
+// Negative years are BCE.
+
+# JK devanagari जम्मू और कश्मीर
+@-2600 Neolithic Kashmir | At Burzahom near Srinagar, people lived in pits dug into the plateau, hunted, and buried dogs beside their dead.
+@-250 Mauryan and Kushan Kashmir | Ashoka is credited with founding the first Srinagar. Under the Kushans the valley became a great centre of Buddhist learning.
+@625 Karkota and Utpala kings | Hindu dynasties ruled from the valley, building stone temples and irrigation works along the Jhelum.
+@1339 Kashmir Sultanate | Shah Mir founded a dynasty that ruled for over two centuries. Persian craft, shawl weaving and Sufi orders took root.
+@1586 Mughal Empire | Akbar annexed Kashmir. It became the summer retreat of emperors, who laid out terraced gardens around Dal Lake. [+PB,HR,DL,UP]
+@1752 Afghan Durrani rule | Governors sent from Kabul ruled the valley, and taxed it hard.
+@1819 Sikh Empire | Ranjit Singh's army took Kashmir. Gulab Singh, a Dogra noble, was made raja of Jammu in 1822. [+PB]
+@1846 Dogra princely state | Gulab Singh bought Kashmir from the British under the Treaty of Amritsar. His family ruled Jammu, Kashmir and Ladakh for a century.
+@1947 State of India | The Maharaja acceded to India in October 1947. The state had its own constitution and special status under Article 370.
+@2019 Union territory | Article 370 was revoked and the state was split into two union territories: Jammu and Kashmir, and Ladakh. This map still shows them together.
+-2400 p Pit houses at Burzahom | Families dug homes into the ground to survive the winters on a terrace above Dal Lake.
+724 s Lalitaditya Muktapida takes the throne | The most powerful Karkota king. He built the Martand Sun Temple, whose ruins still stand near Anantnag.
+1148 a Kalhana writes the Rajatarangini | This verse chronicle of Kashmir's kings is one of the earliest works of history in India.
+1420 a Zain-ul-Abidin's long reign begins | Remembered as Budshah, the great king, he brought in papermaking and carpet weaving.
+1586 c Akbar's army enters Srinagar | Kashmir loses its independence and becomes part of the Mughal province of Kabul.
+1619 b Shalimar Bagh laid out | Jahangir builds a terraced garden on Dal Lake for Nur Jahan.
+1846 s Treaty of Amritsar | The British transfer Kashmir to Gulab Singh for 7.5 million rupees.
+1931 c Protests against the Maharaja | Police firing on a crowd in Srinagar on 13 July turns discontent into a mass movement.
+1947 c Accession and the first war | Tribal fighters cross from Pakistan. Maharaja Hari Singh signs the Instrument of Accession on 26 October.
+1949 s Ceasefire line drawn | The UN-backed ceasefire leaves the former princely state divided.
+1965 c Second war over Kashmir | India and Pakistan fight for 17 days in September before a ceasefire.
+1972 s Simla Agreement | The ceasefire line is renamed the Line of Control.
+1984 c Siachen occupied | Indian troops take the heights of what becomes the world's highest battlefield.
+1989 c Insurgency begins | Armed militancy spreads across the valley. Most Kashmiri Pandits leave from early 1990.
+1999 c Kargil War | India retakes posts above the Srinagar–Leh road after more than two months of mountain fighting.
+2005 n Kashmir earthquake | A magnitude 7.6 quake centred near Muzaffarabad kills more than 80,000 people, over a thousand of them on the Indian side.
+2014 n Floods drown Srinagar | The Jhelum bursts its banks in September, the worst flooding in decades.
+2019 s Article 370 revoked | Parliament ends special status and divides the state into two union territories on 31 October.
+2025 b Chenab Rail Bridge opens | The world's highest rail arch bridge, 359 m above the river, links the valley by train to the rest of India.
+
+# HP devanagari हिमाचल प्रदेश
+@-600 Hill janapadas | Small mountain republics such as Trigarta and Kuluta controlled the valleys and minted their own coins.
+@650 Rajput hill states | Chamba, Kangra, Kullu and dozens more kingdoms grew up, each in its own valley.
+@1620 Mughal overlords | Jahangir captured Kangra Fort. The hill rajas kept their thrones and paid tribute.
+@1809 Sikhs and Gurkhas | Ranjit Singh took Kangra while the Gurkhas held the eastern hills until the British drove them out in 1815.
+@1846 British hills | Some valleys came under direct rule, others stayed princely. Shimla governed the whole empire each summer. [+PB,HR]
+@1948 Chief Commissioner's province | Thirty hill states were merged into a new province called Himachal Pradesh.
+@1956 Union territory | Himachal was run from Delhi, and grew in 1966 when the hill districts of Punjab joined it.
+@1971 State of India | Himachal Pradesh became the 18th state on 25 January 1971.
+920 s Chamba town founded | Raja Sahil Varman moves his capital and, by tradition, names it after his daughter Champavati.
+1620 c Kangra Fort falls | Jahangir's forces take the fort after a siege of more than a year.
+1775 a Kangra painting flowers | Under Raja Sansar Chand, artists paint Radha and Krishna among the blossoms of the lower Himalaya.
+1815 c Gurkhas defeated | The British win the hills around Shimla and build hill stations on the ridges.
+1864 s Shimla becomes summer capital | The government of British India moves uphill every year to escape the heat.
+1903 b Kalka–Shimla Railway opens | 96 km of narrow-gauge track with over 100 tunnels. It is now a World Heritage Site.
+1905 n Kangra earthquake | A magnitude 7.8 quake on 4 April kills about 20,000 people.
+1914 s Simla Convention | British India and Tibet agree the McMahon Line.
+1945 s Simla Conference | Viceroy Wavell's talks on self-government break down over who represents Muslims.
+1948 s Himachal is born | Thirty princely states merge on 15 April. The day is still celebrated as Himachal Day.
+1960 p The Dalai Lama settles in Dharamshala | McLeod Ganj becomes the home of the Tibetan government in exile.
+1963 b Bhakra Dam dedicated | Nehru calls the dam on the Sutlej a temple of resurgent India.
+1971 s Full statehood | Indira Gandhi announces it on the Ridge in Shimla, in falling snow.
+2020 b Atal Tunnel opens | A 9 km tunnel under the Rohtang Pass keeps Lahaul connected through winter.
+2023 n Monsoon disaster | Record July and August rain causes landslides that kill hundreds of people.
+
+# PB gurmukhi ਪੰਜਾਬ
+@-2600 Indus Valley Civilisation | Harappan towns such as Ropar stood along the Sutlej. [+HR,RJ,GJ]
+@-1500 Vedic age | Many hymns of the Rigveda were composed in this land of rivers. [+HR]
+@-326 Greeks, Mauryans and Kushans | Alexander reached the Beas and turned back. Mauryan and then Kushan rulers followed.
+@1000 Ghaznavids and the Delhi Sultanate | Punjab was the gateway to north India, and every invading army crossed it. [+HR,DL]
+@1526 Mughal Empire | Lahore was an imperial capital. In the same century, Guru Nanak's teaching grew into the Sikh faith. [+HR,DL,UP]
+@1716 Afghans and Sikh misls | As Mughal power broke, twelve Sikh confederacies fought Afghan invaders for control.
+@1799 Sikh Empire | Maharaja Ranjit Singh united Punjab from Lahore, with an army trained by European officers. [+JK]
+@1849 British Punjab | Annexed after two Anglo-Sikh wars. Canals turned dry land into the empire's granary. [+HR,HP]
+@1947 East Punjab | Partition cut the province in two. Millions crossed the new border in both directions. [+HR,HP]
+@1966 State of India | Punjab was reorganised along language lines, and Haryana and the hill districts were separated.
+-326 c Alexander stops at the Beas | His exhausted army refuses to go further into India.
+1469 a Guru Nanak is born | The founder of Sikhism is born at Talwandi, now Nankana Sahib in Pakistan.
+1604 a Golden Temple completed | Guru Arjan installs the Adi Granth, the Sikh scripture, at Harmandir Sahib in Amritsar.
+1699 a Khalsa founded | Guru Gobind Singh gathers his followers at Anandpur Sahib on Baisakhi.
+1799 s Ranjit Singh takes Lahore | Aged 18, he begins four decades that unite the Sikh misls into an empire.
+1849 c Annexed by the British | The Sikh Empire ends after the Battle of Gujrat.
+1919 c Jallianwala Bagh massacre | On 13 April troops under General Dyer fire on an unarmed crowd in a walled garden in Amritsar. The official count was 379 dead, and Indian estimates are far higher.
+1931 p Bhagat Singh hanged | The 23-year-old revolutionary is executed in Lahore with Rajguru and Sukhdev.
+1947 c Partition | The border splits Punjab. Hundreds of thousands are killed and around 10 million people move.
+1966 s Punjabi-speaking state formed | Haryana is carved out on 1 November.
+1968 b Green Revolution takes hold | New wheat varieties and tube wells more than double harvests within a decade.
+1984 c Operation Blue Star | The army storms the Golden Temple complex in June to remove armed militants. Years of violence follow.
+2019 a Kartarpur Corridor opens | Pilgrims can cross the border without a visa to visit Guru Nanak's last resting place.
+2020 p Farmers march on Delhi | Punjab's farmers lead a year-long protest until three farm laws are repealed.
+
+# CH devanagari चण्डीगढ़
+@-2600 Harappan settlement | Pottery and burials found while building Sector 17 show people lived here over 4,000 years ago. [+PB,HR]
+@1526 Farming villages | For centuries this was farmland below the Shivalik hills, ruled from Delhi, Sirhind and later Lahore. [+PB,HR]
+@1849 British Punjab | About two dozen villages in Ambala district stood where the city is today. [+PB,HR,HP]
+@1952 New capital of Punjab | A planned city rises to replace Lahore, lost in Partition. [+PB,HR]
+@1966 Union territory, shared capital | When Punjab was divided, Chandigarh became a union territory and the capital of both Punjab and Haryana.
+1948 s Site chosen | Punjab's government picks a plain below the hills for its new capital.
+1951 b Le Corbusier takes over the plan | He divides the city into numbered, self-contained sectors, working with Pierre Jeanneret, Maxwell Fry and Jane Drew.
+1953 s City inaugurated | President Rajendra Prasad opens Chandigarh on 7 October.
+1958 b Sukhna Lake created | A dam across a seasonal stream gives the city its waterfront.
+1966 s Capital of two states | Chandigarh becomes a union territory on 1 November.
+1976 a Rock Garden opens | Nek Chand had secretly built it from city waste for 18 years. The city kept it and made it public.
+2007 p Named India's first smoke-free city | Smoking is banned in public places across the territory.
+2016 a Capitol Complex listed by UNESCO | Le Corbusier's government buildings join the World Heritage List.
+
+# HR devanagari हरियाणा
+@-2600 Indus Valley Civilisation | Rakhigarhi, near Hisar, was one of the largest of all Harappan cities. [+PB,RJ,GJ]
+@-1200 Kuru kingdom | The Kurus ruled the land between the Sarasvati and Yamuna. The Mahabharata sets its great war at Kurukshetra. [+DL]
+@606 Harsha's empire | Harshavardhana ruled much of north India, first from Thanesar.
+@1014 Sultans of Delhi | Panipat and Karnal became the battlefields on the road to Delhi. [+DL,PB]
+@1526 Mughal Empire | Three battles at Panipat each changed who ruled north India. [+DL,PB,UP]
+@1803 British rule | Taken from the Marathas, then moved into Punjab province after the 1857 rising. [+PB,HP]
+@1947 Part of East Punjab | Hindi-speaking districts campaigned for a state of their own. [+PB,HP]
+@1966 State of India | Haryana was formed on 1 November 1966, sharing Chandigarh as its capital with Punjab.
+-2500 b Rakhigarhi at its height | The city had planned streets, drains and bead workshops.
+606 s Harsha crowned at Thanesar | He is about 16. His court later hosts the Chinese pilgrim Xuanzang.
+1526 c First Battle of Panipat | Babur's guns defeat Ibrahim Lodi and found the Mughal Empire.
+1556 c Second Battle of Panipat | Akbar's army defeats Hemu and recovers Delhi.
+1761 c Third Battle of Panipat | Ahmad Shah Durrani crushes the Marathas in one of the bloodiest days of the 18th century.
+1857 c Revolt across the region | Rewari, Jhajjar and Ballabgarh rise against the Company.
+1966 s Haryana formed | Seven districts separate from Punjab.
+1970 b Every village electrified | Haryana says it is the first Indian state to do so.
+1983 b Maruti 800 rolls out of Gurgaon | The small car puts India's middle class on wheels, and the town becomes an industrial hub.
+2000 p Olympic bronze | Karnam Malleswari, who settled in Yamunanagar, becomes the first Indian woman to win an Olympic medal.
+2015 p Beti Bachao, Beti Padhao launched at Panipat | The national campaign starts in the state with the country's lowest child sex ratio.
+2021 p Neeraj Chopra wins gold | The farmer's son from Panipat wins the javelin in Tokyo, India's first Olympic athletics gold.
+
+# DL devanagari दिल्ली
+@-1000 Indraprastha | Tradition places the Pandavas' capital here. Grey pottery from the period has been found at Purana Qila. [+HR]
+@736 Tomars and Chauhans | Rajput kings built Lal Kot, the first of Delhi's many cities.
+@1192 Delhi Sultanate | Five dynasties ruled much of India from here over three centuries. [+UP,HR,PB]
+@1526 Mughal Empire | Delhi shared the court with Agra until Shah Jahan built a new walled city. [+UP,HR,PB]
+@1803 East India Company | The emperor kept his title and little else. Company officers ran the city.
+@1858 British India | Delhi was demoted to a district of Punjab, then chosen as the new imperial capital in 1911. [+PB,HR]
+@1911 Capital of British India | A new city by Edwin Lutyens and Herbert Baker went up south of the old one.
+@1947 Capital of India | Delhi took in hundreds of thousands of Partition refugees and doubled in size within a few years.
+@1991 National Capital Territory | Delhi has its own assembly and chief minister, while police and land stay with the central government.
+1060 s Lal Kot built | Anangpal Tomar raises Delhi's first known fort.
+1199 b Qutub Minar begun | Qutb-ud-din Aibak starts the tower. His successor Iltutmish adds three more storeys.
+1236 s Razia Sultan crowned | She is the only woman to rule the Delhi Sultanate.
+1398 c Timur sacks Delhi | The city takes decades to recover.
+1572 b Humayun's Tomb completed | India's first great garden tomb, and a model for the Taj Mahal.
+1648 b Red Fort and Shahjahanabad | Shah Jahan moves the capital from Agra into his new walled city.
+1739 c Nadir Shah loots the city | The Persian king carries off the Peacock Throne and the Koh-i-Noor.
+1857 c The great revolt | Rebels proclaim Bahadur Shah Zafar their emperor. The British retake Delhi in September and exile him.
+1911 s Capital moves from Calcutta | George V announces it at the Delhi Durbar.
+1931 b New Delhi inaugurated | Lutyens' city takes twenty years to finish.
+1947 s Independence | Nehru speaks of a tryst with destiny at midnight on 14 August.
+1948 p Gandhi assassinated | He is shot on his way to evening prayers at Birla House on 30 January.
+1982 a Asian Games | The city builds stadiums and flyovers, and India gets colour television.
+1984 c Anti-Sikh violence | Nearly 3,000 people are killed in Delhi after the assassination of Indira Gandhi.
+2002 b Delhi Metro opens | The first line runs from Shahdara to Tis Hazari.
+2010 a Commonwealth Games | Delhi hosts 71 teams.
+2012 p Nirbhaya protests | The gang rape and murder of a student leads to mass protests and tougher laws.
+2023 s G20 summit and a new Parliament | Leaders meet at Bharat Mandapam months after the new Parliament building opens.
+
+# UP devanagari उत्तर प्रदेश
+@-1000 Kosala, Vatsa and Kashi | Some of India's first great kingdoms grew on the Ganga plain.
+@-322 Mauryan and Kushan empires | Ashoka raised a lion pillar at Sarnath that is now India's emblem. Mathura became a school of sculpture. [+BR]
+@320 Gupta Empire | A long stretch of prosperity, art and mathematics centred on the Ganga valley. [+BR,MP]
+@606 Kannauj's kings | Harsha made Kannauj his capital, and empires fought over it for 200 years afterwards.
+@1194 Delhi Sultanate | Jaunpur broke away for most of the 15th century under its own Sharqi sultans. [+DL,HR]
+@1526 Mughal Empire | Agra and Fatehpur Sikri were capitals of one of the richest states on earth. [+DL,HR,PB]
+@1722 Nawabs of Awadh | Faizabad and then Lucknow became famous for poetry, food and manners.
+@1856 British rule | The annexation of Awadh helped set off the 1857 revolt. Later the region became the United Provinces. [+UT]
+@1950 State of India | The United Provinces were renamed Uttar Pradesh, India's most populous state. [+UT]
+@2000 State of India, without the hills | The Himalayan districts left to form Uttarakhand.
+-528 a Buddha's first sermon at Sarnath | He speaks to five companions in a deer park near Varanasi.
+-250 a Ashoka's lion capital | The four lions at Sarnath become the national emblem in 1950.
+1571 b Fatehpur Sikri founded | Akbar builds a new capital in red sandstone and leaves it about 14 years later.
+1632 b Taj Mahal begun | Shah Jahan starts the tomb for Mumtaz Mahal. The main building is finished in 1648 and the whole complex in 1653.
+1784 b Bara Imambara begun | Asaf-ud-Daula builds it in Lucknow to give people work during a famine.
+1857 c Revolt begins at Meerut | Sepoys rise on 10 May. Lucknow, Kanpur and Jhansi become its main battlegrounds.
+1875 p Aligarh college founded | Sir Syed Ahmad Khan's school grows into Aligarh Muslim University.
+1916 p Banaras Hindu University opens | Madan Mohan Malaviya raises the money by public subscription.
+1922 c Chauri Chaura | A crowd burns a police station and 22 policemen die. Gandhi calls off the Non-Cooperation Movement.
+1925 c Kakori train robbery | Revolutionaries stop a train near Lucknow and take government money.
+1963 s Sucheta Kripalani takes office | She is the first woman to be chief minister of any Indian state.
+1992 c Babri Masjid demolished | A crowd destroys the 16th-century mosque in Ayodhya on 6 December. Riots follow across India.
+2000 s Uttarakhand separates | Thirteen hill districts become a new state in November.
+2012 b Yamuna Expressway opens | 165 km of road cut the drive between Delhi and Agra.
+2024 a Ram temple opens in Ayodhya | The consecration on 22 January follows a 2019 Supreme Court ruling.
+2025 a Maha Kumbh at Prayagraj | Officials count over 600 million visits in 45 days.
+2026 b Noida International Airport opens | The Jewar airport is inaugurated on 28 March. Later in the year Sarnath joins the World Heritage List.
+
+# UT devanagari उत्तराखण्ड
+@-200 Kunindas | Hill chiefs traded across the Himalaya and minted silver coins with a deer on them.
+@700 Katyuri kings | They ruled Kumaon and Garhwal, and built many of the stone temples at Jageshwar and Baijnath.
+@1200 Garhwal and Kumaon | Panwar kings ruled the west from Srinagar, and Chand kings the east from Almora.
+@1790 Gurkha rule | Nepal's army took Kumaon in 1790 and Garhwal in 1804.
+@1815 British Kumaon and Tehri | The British kept Kumaon and eastern Garhwal, and returned Tehri to its raja. [+UP]
+@1950 Part of Uttar Pradesh | Hill districts felt far from Lucknow, and a campaign for a separate state grew. [+UP]
+@2000 State of India | Formed on 9 November 2000 as Uttaranchal, and renamed Uttarakhand in 2007.
+820 a Adi Shankara dies at Kedarnath | Tradition credits the philosopher with reviving the shrines at Badrinath and Kedarnath.
+1815 c Gurkhas leave | The British take Kumaon and Garhwal.
+1841 b Nainital becomes a hill station | An English trader builds the first house beside the lake.
+1847 b Roorkee engineering college | Asia's oldest technical institution trains the builders of the Ganges Canal. It is now an IIT.
+1878 b Forest training starts at Dehradun | It becomes India's Forest Research Institute.
+1936 n India's first national park | Hailey National Park is later renamed after the hunter and conservationist Jim Corbett.
+1973 p Chipko movement | Villagers in Chamoli, many of them women, hug trees to stop loggers.
+1994 c Statehood protests | Police fire on marchers at Khatima, Mussoorie and Rampur Tiraha.
+2000 s Uttaranchal formed | The 27th state takes Dehradun as its interim capital.
+2006 b Tehri Dam begins generating | India's tallest dam, at 260 m, drowned the old town of Tehri.
+2013 n Kedarnath floods | A cloudburst and glacial lake outburst in June kill more than 5,000 people.
+2021 n Chamoli flood | Rock and ice fall from a peak and sweep away two hydropower projects.
+2023 p Silkyara tunnel rescue | All 41 trapped workers are brought out alive after 17 days.
+2025 s Uniform civil code takes effect | Uttarakhand is the first state since independence to bring one in.
+
+# RJ devanagari राजस्थान
+@-2600 Harappans and Ahar culture | Kalibangan has one of the oldest ploughed fields ever found. Copper was smelted near Udaipur. [+HR,PB,GJ]
+@-600 Matsya and the republics | Viratnagar was capital of the Matsya kingdom, later part of the Mauryan Empire.
+@700 Rajput kingdoms | Guhilas, Chauhans and Rathores built hill forts across the Aravallis and the desert.
+@1200 Rajputs and sultans | Ranthambore and Chittor fell to Delhi and rose again under Mewar.
+@1562 Mughal alliance | Amber married into the Mughal court. Mewar kept fighting. [+DL,UP]
+@1707 Rajput states and Marathas | Jaipur was built as a planned city while Maratha armies demanded tribute.
+@1818 Rajputana under the British | Around 20 princely states signed treaties and kept their courts. Only Ajmer was ruled directly.
+@1949 Union of Rajasthan | The states merged in stages between 1948 and 1950, with Jaipur as capital.
+@1956 State of India | Ajmer joined on 1 November 1956 and gave the state its present borders.
+-2600 b Kalibangan's ploughed field | Furrows found under later buildings show people farmed here even before the Harappan city.
+1303 c Siege of Chittor | Alauddin Khalji takes the fort after eight months.
+1459 b Jodhpur founded | Rao Jodha begins Mehrangarh on a cliff above his new city.
+1527 c Battle of Khanwa | Babur defeats Rana Sanga of Mewar and secures his hold on north India.
+1576 c Haldighati | Maharana Pratap fights Akbar's army to an escape, and goes on resisting for twenty years.
+1592 b Amber Palace begun | Raja Man Singh I builds on the hill above Maota Lake.
+1727 b Jaipur founded | Sawai Jai Singh II lays it out on a grid. His observatory, Jantar Mantar, follows by 1734.
+1818 s Treaties with the British | Most Rajput states accept protection in return for their independence.
+1899 n The great famine | Chhappaniya Akal, the famine of Samvat 1956, kills about a million people in Rajputana.
+1949 s Greater Rajasthan formed | Jodhpur, Jaipur, Bikaner and Jaisalmer join on 30 March, now Rajasthan Day.
+1959 s Panchayati Raj begins at Nagaur | Nehru launches elected village councils on 2 October.
+1974 b India's first nuclear test | Smiling Buddha is detonated at Pokhran on 18 May.
+1987 b Indira Gandhi Canal reaches the far desert | Himalayan water gets to Jaisalmer district, 649 km from its source.
+1998 b Pokhran-II | Five more tests in May make India a declared nuclear power.
+2013 a Six hill forts listed by UNESCO | Amber, Chittor, Kumbhalgarh, Ranthambore, Gagron and Jaisalmer.
+2019 a Jaipur named a World Heritage City | It is the second Indian city on the list, after Ahmedabad.
+
+# BR devanagari बिहार
+@-1000 Videha and the first republics | The Vajji confederacy at Vaishali governed itself by assembly, centuries before most of the world.
+@-600 Magadha | From Rajgir and then Pataliputra, Magadha swallowed its neighbours. The Buddha and Mahavira taught here. [+JH]
+@-322 Mauryan Empire | Chandragupta and Ashoka ruled most of the subcontinent from Pataliputra, today's Patna. [+UP,MP,OR]
+@320 Gupta Empire | Aryabhata worked out the value of pi here, and Nalanda began teaching. [+UP,MP]
+@750 Pala Empire | Buddhist kings funded Nalanda and founded Vikramashila. [+WB]
+@1200 Sultanate and Afghans | Sher Shah Suri, a local Afghan chief, seized the throne of Delhi in 1540. [+JH]
+@1576 Mughal Empire | Bihar was a province, later joined to Bengal. Patna traded in saltpetre, cloth and opium. [+WB,JH]
+@1765 Bengal Presidency | The East India Company collected the taxes after its win at Buxar. [+WB,OR,JH]
+@1912 Bihar and Orissa province | Separated from Bengal, with Patna as capital. Orissa left in 1936. [+OR,JH]
+@1947 State of India | Bihar included the mineral-rich south until 2000. [+JH]
+@2000 State of India, without Jharkhand | The southern plateau became a separate state.
+-528 a The Buddha's enlightenment | Siddhartha Gautama meditates under a fig tree at Bodh Gaya.
+-322 s Chandragupta founds the Mauryan Empire | With his adviser Chanakya he overthrows the Nandas.
+-261 c Ashoka turns from war | After conquering Kalinga he governs from Pataliputra by a policy of dhamma.
+427 p Nalanda founded | The Gupta-era university draws students from as far as China and Korea.
+499 p Aryabhata finishes the Aryabhatiya | It explains that the Earth turns on its axis.
+1200 c Nalanda and Vikramashila destroyed | Bakhtiyar Khalji's raids end centuries of Buddhist learning.
+1540 s Sher Shah Suri takes Delhi | In five years he reforms taxes, issues the rupiya and rebuilds the Grand Trunk Road.
+1666 a Guru Gobind Singh born in Patna | The tenth Sikh Guru's birthplace is marked by Takht Sri Patna Sahib.
+1764 c Battle of Buxar | The Company defeats three Indian rulers and wins the right to tax Bengal and Bihar.
+1857 c Kunwar Singh leads the revolt | The zamindar of Jagdishpur fights the British at about 80.
+1917 p Champaran Satyagraha | Gandhi's first campaign in India wins relief for indigo farmers.
+1934 n Bihar–Nepal earthquake | A magnitude 8.0 quake destroys Munger and Muzaffarpur, killing over 10,000 people.
+1974 p JP movement | Jayaprakash Narayan calls for total revolution from Patna's Gandhi Maidan.
+2000 s Jharkhand separates | Bihar loses most of its mines and industry.
+2008 n Kosi floods | The river breaks its bank and shifts course, displacing around 3 million people.
+2016 a Nalanda listed by UNESCO | The ruins join Bodh Gaya on the World Heritage List.
+2023 p Caste survey published | Bihar releases the first state-wide caste count since 1931.
+
+# JH devanagari झारखण्ड
+@-2000 Plateau peoples | Rock art near Hazaribagh, and some of India's early iron smelting. Munda, Santhal and Oraon communities settled the forests.
+@-322 Edge of empire | Mauryan, Gupta and Pala power reached the passes but left the forest largely to itself. [+BR]
+@1000 Nagvanshi kings | The rulers of Chotanagpur held the plateau, with the Cheros in Palamu.
+@1585 Mughal tributary | Jahangir jailed the Nagvanshi raja over payments in diamonds.
+@1771 East India Company | New land taxes broke village ownership and brought a century of uprisings. [+BR,WB]
+@1912 Bihar and Orissa province | Coal at Jharia and steel at Jamshedpur fed the empire. [+BR,OR]
+@1947 Part of Bihar | A movement for a separate tribal homeland began almost at once. [+BR]
+@2000 State of India | Formed on 15 November, the birthday of Birsa Munda.
+1831 c Kol uprising | Mundas, Oraons and Hos rise against outside landlords.
+1855 c Santhal rebellion | Sidhu and Kanhu Murmu lead tens of thousands against moneylenders and the Company.
+1899 c Birsa Munda's Ulgulan | The young leader's revolt forces the British to pass a law protecting tribal land in 1908. He dies in jail in 1900, aged 24.
+1907 b Tata Steel founded | Asia's first integrated private steel plant starts at Sakchi, later named Jamshedpur.
+1938 s Adivasi Mahasabha | Hockey Olympian Jaipal Singh Munda leads the call for a separate state.
+1967 b Uranium mining at Jaduguda | India's first uranium mine supplies its reactors.
+1972 b Bokaro steel furnace lit | The plant is built with Soviet help.
+1975 n Chasnala mine disaster | A flood in a colliery near Dhanbad kills 375 miners.
+2000 s Jharkhand formed | The 28th state takes Ranchi as its capital.
+2011 p National Games in Ranchi | The state's archers and hockey players get a new home.
+
+# SK devanagari सिक्किम
+@1200 Lepcha homeland | The Lepchas, who call this Nye-mae-el, were joined by Bhutia settlers from Tibet.
+@1642 Kingdom of Sikkim | Phuntsog Namgyal was crowned the first Chogyal at Yuksom by three lamas.
+@1861 British protectorate | The Treaty of Tumlong opened a road towards Tibet. Nepali farmers settled in large numbers.
+@1950 Protectorate of India | The Chogyal ruled at home while India handled defence and foreign affairs.
+@1975 State of India | A referendum ended the monarchy, and Sikkim became the 22nd state.
+1642 s First Chogyal crowned | The stone throne at Norbugang in Yuksom can still be visited.
+1705 a Pemayangtse Monastery enlarged | It becomes the leading Nyingma monastery of the kingdom.
+1835 s Darjeeling ceded | The Chogyal gives the hill to the Company for a sanatorium.
+1894 s Capital moves to Gangtok | It shifts from Tumlong as trade grows.
+1955 n Kanchenjunga climbed | A British team stops just short of the summit of the world's third-highest mountain, out of respect for its sanctity.
+1967 c Clash at Nathu La | Indian and Chinese troops fight with artillery at the pass in September.
+1975 s Monarchy abolished | Sikkim joins India on 16 May.
+2003 p Organic farming pledge | The assembly resolves to phase out chemical fertiliser and pesticide.
+2006 b Nathu La reopens for trade | It had been shut since the 1962 war with China.
+2011 n Sikkim earthquake | A magnitude 6.9 quake kills over 100 people across the region.
+2016 p First fully organic state | All 75,000 hectares of farmland are certified.
+2016 n Khangchendzonga listed by UNESCO | It is India's first mixed site, for both nature and culture.
+2018 b Pakyong Airport opens | Sikkim gets its first airport, cut into a mountainside.
+2023 n Glacial lake flood | South Lhonak Lake bursts and destroys the Teesta III dam.
+
+# AR devanagari अरुणाचल प्रदेश
+@-1000 Hill peoples | Ancestors of the Monpa, Adi, Nyishi, Apatani and others settled separate valleys, each with its own laws.
+@1200 Ahom neighbours | Ahom kings to the south traded with the hill tribes, and paid some of them to keep the peace. Tawang looked to Tibet. [+AS]
+@1826 Loosely British | Officers in Assam rarely went beyond the foothills.
+@1914 North-East Frontier Tracts | The McMahon Line set the border with Tibet. China has never accepted it.
+@1954 North-East Frontier Agency | NEFA was governed through the Ministry of External Affairs and the Governor of Assam.
+@1972 Union territory | It was renamed Arunachal Pradesh, land of the dawn-lit mountains.
+@1987 State of India | It became a state on 20 February 1987. China still claims the area.
+1681 a Tawang Monastery founded | Merak Lama Lodre Gyatso builds what is now India's largest Buddhist monastery.
+1683 a The sixth Dalai Lama is born | Tsangyang Gyatso, a poet, is born near Tawang.
+1911 c Adi resist the British | A punitive expedition follows the killing of an official, Noel Williamson.
+1951 s India takes charge of Tawang | Major Bob Khathing raises the flag there in February.
+1959 p The Dalai Lama crosses at Khenzimane | He reaches safety in India on 31 March after fleeing Lhasa.
+1962 c War with China | Chinese troops reach Bomdila, then withdraw north of the McMahon Line.
+1972 s Renamed Arunachal Pradesh | NEFA becomes a union territory.
+1983 n Namdapha National Park | The forest is home to tiger, leopard, clouded leopard and, in the heights, snow leopard.
+1987 s Statehood | Arunachal becomes the 24th state.
+2014 b First train to Naharlagun | The capital area gets a railway.
+2017 b Bhupen Hazarika Setu opens | The 9 km Dhola–Sadiya bridge links eastern Arunachal to Assam.
+2022 b Donyi Polo Airport opens | Itanagar gets its own airport.
+2024 b Sela Tunnel opens | The road to Tawang stays open through winter.
+
+# AS bengali অসম
+@350 Kamarupa | Varman kings ruled the Brahmaputra valley. Xuanzang visited their court in the 640s. [+ML]
+@1228 Ahom kingdom | Sukaphaa crossed the Patkai hills from the east. His descendants ruled for almost 600 years.
+@1826 British Assam | The Treaty of Yandabo gave the valley to the Company after a Burmese invasion. Tea changed everything. [+ML,NL,MZ]
+@1947 State of India, Greater Assam | Assam once covered most of the north-east. [+ML,NL,MZ]
+@1972 State of India, today's borders | Nagaland, Meghalaya and Mizoram had been separated one by one.
+642 p Xuanzang at Bhaskaravarman's court | The Chinese pilgrim describes a learned kingdom of damp, rich soil.
+1228 s Sukaphaa founds the Ahom kingdom | He sets his capital at Charaideo a few years later.
+1565 a Kamakhya Temple rebuilt | The Koch king Naranarayan restores the great goddess shrine on Nilachal hill.
+1671 c Battle of Saraighat | Lachit Borphukan's boats defeat a much larger Mughal force on the Brahmaputra.
+1826 s Treaty of Yandabo | Burma gives up Assam to the British.
+1839 b Assam tea auctioned in London | Commercial estates follow, worked by labourers brought from central India.
+1889 b Digboi oil field | Asia's first oil well of commercial scale is drilled. A refinery follows in 1901.
+1905 n Kaziranga protected | A forest reserve is proposed for the one-horned rhino, when only a handful are left.
+1950 n Assam–Tibet earthquake | At magnitude 8.6 it is the strongest ever recorded on land.
+1962 b Saraighat Bridge opens | It is the first bridge over the Brahmaputra.
+1979 c Assam Movement begins | Students campaign for six years against illegal immigration. The Nellie massacre of 1983 falls in this period.
+1985 s Assam Accord | Rajiv Gandhi signs a settlement with the student leaders.
+2018 b Bogibeel Bridge opens | At 4.94 km it is India's longest combined rail and road bridge.
+2019 s Citizens' register published | The final NRC leaves out about 1.9 million people.
+2020 s Bodo peace accord | It ends decades of armed struggle for Bodoland.
+2024 a Charaideo moidams listed by UNESCO | The burial mounds of the Ahom kings join the World Heritage List.
+
+# NL latin Nagaland
+@1200 Naga village states | Independent hilltop villages with their own councils, terraces and alliances.
+@1832 British contact | Officials clashed with Angami villages, then made Kohima an administrative centre in 1878.
+@1881 Naga Hills district | It was run from Assam, with outsiders needing a permit to enter. [+AS]
+@1947 Part of Assam | A movement for Naga independence led to armed conflict in the 1950s. [+AS]
+@1963 State of India | Nagaland became the 16th state on 1 December 1963.
+1879 c Siege of Kohima | Angami warriors from Khonoma surround the British garrison.
+1918 s Naga Club formed | Men back from labour service in wartime France help start the first pan-Naga body.
+1944 c Battle of Kohima | British and Indian troops stop Japan's advance in fighting across the Deputy Commissioner's tennis court.
+1951 s Naga plebiscite | The Naga National Council says almost everyone voted for independence.
+1963 s Statehood | Nagaland separates from Assam.
+1975 s Shillong Accord | Some Naga leaders accept the Constitution. Others split off and fight on.
+1997 s Ceasefire with the NSCN-IM | Peace talks with the government begin.
+2000 a Hornbill Festival starts | Every December the tribes gather at Kisama, near Kohima.
+2013 n Amur falcons protected | Villagers at Pangti stop hunting the migrating birds and become their guardians.
+2015 s Framework agreement | The government and NSCN-IM sign an outline for a final settlement.
+2023 p First women in the assembly | Hekani Jakhalu and Salhoutuonuo Kruse are elected after 60 years of statehood.
+
+# MN bengali মণিপুর
+@33 Kingdom of Kangleipak | Royal chronicles begin with King Pakhangba. Historians treat the early dates as legend.
+@1074 Meitei kingdom grows | Loiyumba wrote down a constitution in the early 12th century and gave clans their trades.
+@1714 Garib Niwaz and his heirs | Vaishnavism became the court religion, and wars with Burma went back and forth.
+@1891 British protected state | Manipur lost a short war and kept a king under British supervision.
+@1949 Part C state and union territory | The Maharaja signed a merger agreement with India.
+@1972 State of India | Manipur became a state on 21 January 1972.
+1110 s Loiyumba Shinyen | The king's written code sets out duties for each family.
+1779 a Ras Lila first performed | King Bhagyachandra creates the dance that becomes Manipuri.
+1819 c Seven years' devastation | Burmese armies occupy the valley and empty much of it.
+1859 a Polo goes worldwide | British officers in neighbouring Cachar found a club after learning the Manipuri game sagol kangjei.
+1891 c Anglo-Manipur War | Prince Tikendrajit and General Thangal are hanged after the British victory at Khongjom.
+1939 p Nupi Lan | Women close the markets to stop rice being exported during shortages.
+1944 c Battle of Imphal | Japan's invasion of India is broken in four months of fighting. INA troops raise their flag at Moirang.
+1949 s Merger with India | The agreement is signed in Shillong in September.
+1972 s Statehood | Manipur becomes a full state.
+1977 n Keibul Lamjao National Park | The world's only floating national park protects the sangai deer.
+2000 p Irom Sharmila begins her fast | She goes 16 years without eating in protest at the Armed Forces Special Powers Act.
+2012 p Mary Kom wins Olympic bronze | The boxer from Kangathei is already five times world champion.
+2023 c Violence between communities | Clashes between Meitei and Kuki-Zo people from May kill over 200 and displace about 60,000.
+2025 s President's rule | It is imposed in February and lasts until an elected government returns in February 2026.
+
+# MZ latin Mizoram
+@1500 Mizo chiefdoms | Clans moved west from the Chin hills, each village under its own chief, or lal.
+@1890 British Lushai Hills | After two expeditions the hills were annexed. Missionaries gave the language a written form. [+AS]
+@1947 Part of Assam | Anger over a famine grew into rebellion. [+AS]
+@1972 Union territory | The Lushai Hills became Mizoram while fighting went on.
+@1987 State of India | Statehood followed a peace accord that has held ever since.
+1871 c First Lushai Expedition | British troops enter the hills after raids on tea gardens.
+1894 p Mizo gets an alphabet | Missionaries J. H. Lorrain and F. W. Savidge write down the language. Literacy is now among India's highest.
+1954 s Chiefs lose their powers | Elected village councils replace hereditary rule.
+1959 n Mautam famine | Bamboo flowers once in about 48 years, rats multiply, and the crops are eaten.
+1966 c Mizo uprising | The Mizo National Front declares independence. The air force bombs Aizawl.
+1972 s Union territory | Mizoram separates from Assam.
+1986 s Mizoram Peace Accord | Laldenga signs on 30 June and becomes chief minister.
+1987 s Statehood | Mizoram becomes the 23rd state on 20 February.
+2007 n Mautam returns | The bamboo flowers on schedule, and this time the state has planned for it.
+2025 b Railway reaches Aizawl | The Bairabi–Sairang line links the capital with 48 tunnels.
+
+# TR bengali ত্রিপুরা
+@700 Early hill kingdoms | The rock faces of Unakoti were carved around this time by Shaiva devotees.
+@1400 Manikya kingdom | A long line of kings took the title Manikya and ruled hills and plains in what is now Bangladesh.
+@1761 British Hill Tippera | The Company took the plains. The king kept the hills.
+@1949 Union territory of India | Queen Regent Kanchan Prabha Devi signed the merger after Partition surrounded the state on three sides.
+@1972 State of India | Tripura became a state on 21 January 1972.
+1501 a Tripura Sundari Temple built | Dhanya Manikya founds the shrine at Udaipur.
+1849 s Capital moves to Agartala | Krishna Kishore Manikya builds a new town.
+1899 a Tagore visits | It starts a lifelong friendship with the royal family, who were early patrons of his poetry.
+1901 b Ujjayanta Palace completed | It is now the state museum.
+1938 b Neermahal completed | Bir Bikram's summer palace stands in the middle of Rudrasagar lake.
+1949 s Merger with India | It takes effect on 15 October.
+1971 p Refugees from the Bangladesh war | Over a million people shelter in a state of 1.5 million.
+1972 s Statehood | Tripura becomes a full state.
+1982 s Tribal council set up | An autonomous district council gives indigenous communities a say over two-thirds of the land.
+2008 b Railway reaches Agartala | The capital is joined to India's rail network, then upgraded to broad gauge in 2016.
+2015 s AFSPA lifted | The emergency law ends after 18 years as violence falls.
+2024 s Last insurgent groups lay down arms | The NLFT and ATTF sign a peace agreement in September.
+
+# ML latin Meghalaya
+@1500 Khasi, Jaintia and Garo lands | Khasi chiefs called syiems ruled with councils, and families passed property through daughters.
+@1835 British hills | The Jaintia kingdom was annexed. Shillong became capital of Assam in 1874. [+AS]
+@1947 Part of Assam | Hill leaders campaigned against Assamese as the only official language. [+AS]
+@1970 Autonomous state | Meghalaya governed itself within Assam for two years.
+@1972 State of India | Meghalaya, abode of clouds, became a state on 21 January 1972.
+1829 c Tirot Sing fights the British | The Khasi chief resists a road through his land for four years.
+1841 p Khasi written in Roman script | The Welsh missionary Thomas Jones starts the first schools.
+1861 n World record rainfall | Cherrapunji measures 26,461 mm in twelve months to July 1861, still the most ever recorded.
+1874 s Shillong becomes capital of Assam | It stays so for almost a century.
+1897 n Great Assam earthquake | A quake above magnitude 8 levels Shillong.
+1972 s Statehood | Assam moves its capital to Dispur.
+2014 n Rat-hole coal mining banned | The National Green Tribunal rules the narrow tunnels unsafe, though illegal mining goes on.
+2018 n The Meghalayan Age | Geologists name the last 4,200 years of Earth's history after a stalagmite from Mawmluh Cave.
+2022 n Living root bridges proposed to UNESCO | The bridges, trained from fig roots over generations, join the tentative list.
+
+# WB bengali পশ্চিমবঙ্গ
+@-600 Vanga and Gauda | Ancient ports such as Tamralipta shipped cloth to South-East Asia.
+@750 Pala and Sena kings | The Palas were the last great Buddhist dynasty in India. [+BR]
+@1204 Bengal Sultanate | Independent sultans ruled from Gaur and Pandua, and Bengali literature grew at their courts.
+@1576 Mughal Bengal | The empire's richest province, known for muslin, silk and rice. [+BR]
+@1717 Nawabs of Bengal | Murshidabad ruled almost independently while European companies traded along the Hooghly. [+BR,OR]
+@1757 East India Company | Plassey gave Britain its first large territory in India, governed from Calcutta. [+BR,OR,JH]
+@1858 Bengal Presidency | Calcutta was capital of British India until 1911. [+BR,OR,JH]
+@1947 State of India | Partition divided Bengal. The west stayed in India, and millions of refugees came in from the east.
+1690 b Calcutta's traditional founding | Job Charnock of the East India Company lands at Sutanuti. A court ruled in 2003 that the city has no single founder.
+1757 c Battle of Plassey | Robert Clive defeats Siraj-ud-Daulah with the help of a paid-off general, Mir Jafar.
+1770 n Great Bengal famine | Up to 10 million people are thought to have died across Bengal and Bihar.
+1829 p Sati outlawed | Rammohun Roy's campaign persuades the Governor-General to ban it.
+1854 b First train from Howrah | Eastern India's railway begins with a run to Hooghly.
+1886 a Dakshineswar's Ramakrishna dies | His student Vivekananda carries his teaching to the world.
+1905 c Partition of Bengal | Curzon divides the province. The Swadeshi boycott forces the British to reverse it in 1911.
+1913 a Tagore wins the Nobel Prize | Gitanjali makes him the first non-European literature laureate.
+1921 b Victoria Memorial opens | The marble hall takes 15 years to build.
+1943 n Bengal famine | War, inflation and government policy contribute to some 2 to 3 million deaths.
+1943 b Howrah Bridge opens | The cantilever is built without a single nut or bolt.
+1955 a Pather Panchali | Satyajit Ray's first film wins a prize at Cannes the following year.
+1967 c Naxalbari | A peasant uprising in a north Bengal village gives its name to a Maoist movement.
+1977 s Left Front elected | It governs for 34 years in a row.
+1984 b Calcutta Metro runs | India's first underground railway opens on 24 October.
+2001 s Calcutta becomes Kolkata | The name is changed to match how Bengalis say it.
+2011 s Mamata Banerjee elected | The Trinamool Congress ends Left rule.
+2021 a Durga Puja recognised by UNESCO | Kolkata's festival joins the list of intangible heritage.
+2023 a Santiniketan listed by UNESCO | Tagore's university town becomes a World Heritage Site.
+2026 s Change of government | Suvendu Adhikari is sworn in as chief minister on 9 May.
