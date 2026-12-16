@@ -1,5 +1,6 @@
 /* The wheel stands on the left like a sun coming over the edge of the page. */
-.state { --d: min(84vh, 52vw, 860px); display: grid; grid-template-columns: calc(var(--d) * 0.5 + 9.5rem) minmax(0, 1fr); }
+.state { --d: min(74vh, 40vw, 720px); position: relative; }
+.time-rail { position: absolute; inset: 0 auto 0 0; width: calc(var(--d) * 0.5 + 9.5rem); z-index: 6; pointer-events: none; }
 .time { position: sticky; top: var(--nav); height: calc(100vh - var(--nav)); z-index: 5; }
 .wheel { position: absolute; inset: 0; pointer-events: none; }
 .wheel-face { pointer-events: auto; position: absolute; width: var(--d); height: var(--d); border-radius: 50%; touch-action: none; cursor: grab; user-select: none; }
@@ -39,13 +40,11 @@
 .wheel-ctl button:active:not(:disabled) { transform: scale(0.9); }
 .wheel-hint { font-size: 0.9375rem; line-height: 1.3; color: var(--soft); max-width: 8.5rem; margin-left: 1.2rem; }
 
-.story { padding: clamp(1.5rem, 5vh, 3rem) clamp(1rem, 4vw, 4rem) 4rem 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2.5rem, 7vh, 4.5rem); max-width: 1080px; }
-.who { position: relative; min-height: 9rem; }
-.who h1 { font-size: clamp(2.8rem, 1.2rem + 4.6vw, 5.4rem); line-height: 0.92; }
+.story { position: relative; z-index: 3; background: var(--page); padding: clamp(3rem, 9vh, 6rem) clamp(1rem, 4vw, 4rem) 4rem calc(var(--d) * 0.5 + 10.5rem); display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(3rem, 8vh, 5rem); }
+.story > * { max-width: 1080px; min-width: 0; }
 .native { font-size: clamp(1.5rem, 1rem + 1.6vw, 2.3rem); font-weight: 650; color: var(--pink); line-height: 1.3; }
 .s-latin { visibility: hidden; }
 .facts { margin-top: 0.8rem; max-width: 52ch; }
-.who-shape { position: absolute; right: 0; top: 0; height: 100%; max-width: 34%; fill: var(--sun); z-index: -1; }
 
 .ribbon { position: relative; display: flex; gap: 3px; margin-top: -1.5rem; }
 .ribbon-seg { position: relative; flex: 1 1 0; min-width: 12px; container-type: inline-size; transition: flex-grow 0.4s; }
@@ -58,41 +57,9 @@
 .ribbon button.on { background: var(--ink); color: var(--page); }
 .ribbon-pin { position: absolute; top: -7px; bottom: -7px; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--pink); pointer-events: none; z-index: 1; }
 
-.era { background: #201a63; color: #fff; border-radius: 28px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 0.62fr); overflow: clip; }
-[data-theme='night'] .era { background: #0d0a33; }
-.era-text { padding: clamp(1.4rem, 3vw, 2.4rem); display: flex; flex-direction: column; gap: 1rem; min-height: 25rem; }
-.era h2 { font-size: 1.125rem; font-weight: 600; font-stretch: 100%; letter-spacing: 0; color: #ffd35c; }
-.era h3 { font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); font-weight: 800; font-stretch: 80%; letter-spacing: -0.015em; }
-.era-span { margin: 0.5rem 0 0.8rem; font-weight: 600; color: #cfc9ff; }
-.era .pill { border-color: rgb(255 255 255 / 0.45); margin-top: 0.8rem; }
-.era .pill:hover { background: var(--sun); border-color: var(--sun); color: #201a63; }
-.era-with { margin-top: 1.1rem; }
-.era-with .pill { margin: 0.5rem 0.4rem 0 0; padding: 0.3rem 0.8rem; min-height: 36px; }
-.office { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / 0.2); }
-.office dt { font-size: 0.9375rem; color: #cfc9ff; }
-.office dd { margin: 0; font-weight: 600; line-height: 1.3; }
-.era-map { --edge: #201a63; align-self: center; padding: 1rem 1.2rem 1rem 0; }
-[data-theme='night'] .era-map { --edge: #0d0a33; }
-.region.me { fill: #ff3f7d; }
-.region.ally { fill: var(--sun); }
-.region.rest { fill: #453d9c; }
-.region.rest:hover, .region.ally:hover { fill: #8f87e0; }
 
-.now { display: grid; gap: 1.2rem; }
-.stack { display: grid; min-height: 17rem; padding: 2rem 2rem 0 0; }
-.card { grid-area: 1 / 1; --k: var(--k-s); background: var(--panel); border-radius: 24px; padding: clamp(1.2rem, 3vw, 2rem); display: flex; flex-direction: column; gap: 0.6rem; box-shadow: 0 0 0 1px var(--rule), 0 14px 30px rgb(32 20 90 / 0.14); border-bottom: 10px solid var(--k); transform-origin: 30% 100%; }
 .k-s { --k: var(--k-s); } .k-c { --k: var(--k-c); } .k-a { --k: var(--k-a); } .k-b { --k: var(--k-b); } .k-n { --k: var(--k-n); } .k-p { --k: var(--k-p); }
-.card[inert] > * { opacity: 0; }
-.card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-.card-top b { font-size: 2rem; font-weight: 800; font-stretch: 80%; line-height: 1; color: var(--k); }
 .kind { color: var(--k); font-weight: 600; }
-.card h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); font-weight: 700; font-stretch: 88%; }
-.card > p { font-size: 1.125rem; }
-.card .ago { margin-top: auto; font-size: 1rem; color: var(--soft); }
-.card.blank .pill { align-self: start; }
-.stack-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
-.nation { border-left: 6px solid var(--sun); padding-left: 1rem; }
-.nation b { display: block; }
 
 .numbers { display: grid; gap: 1.1rem; justify-items: start; }
 .num-now { display: flex; flex-wrap: wrap; gap: 1rem 3rem; min-height: 5.6rem; }
@@ -130,14 +97,6 @@ select { height: 44px; padding: 0 0.8rem; border-radius: 12px; border: 2px solid
 .filters button { padding: 0.35rem 0.85rem; min-height: 38px; border-radius: 19px; background: var(--panel); font-weight: 550; display: flex; align-items: center; gap: 0.5rem; }
 .filters button[aria-pressed='true'] { background: var(--ink); color: var(--page); }
 .filters i, .all li i { width: 11px; height: 11px; border-radius: 50%; background: var(--k); flex: none; }
-.all ol { columns: 2; column-gap: 2rem; }
-.all li { break-inside: avoid; }
-.all li button { display: grid; grid-template-columns: 11px 5.2rem 1fr; gap: 0.7rem; align-items: baseline; width: 100%; text-align: left; padding: 0.42rem 0.6rem; border-radius: 10px; line-height: 1.3; }
-.all li button:hover { background: var(--panel); }
-.all li b { font-variant-numeric: tabular-nums; }
-.all li.later button { color: var(--soft); }
-.all li.later i { background: none; box-shadow: inset 0 0 0 2px var(--k); }
-.all li button[aria-current] { background: var(--ink); color: var(--page); }
 
 .today > .fine { margin-top: 0.4rem; }
 .today-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 2rem; margin-top: 1.4rem; }
@@ -168,7 +127,8 @@ select { height: 44px; padding: 0 0.8rem; border-radius: 12px; border: 2px solid
 
 @media (max-width: 959px) {
   /* On small screens the wheel rises from the bottom edge, under the thumb. */
-  .state { --d: min(150vw, 820px); display: block; padding-bottom: 12.5rem; }
+  .state { --d: min(150vw, 820px); padding-bottom: 12.5rem; background: var(--page); }
+  .time-rail { position: static; }
   .time { position: fixed; inset: auto 0 0; top: auto; height: 11.2rem; overflow: clip; overflow-clip-margin: 0; z-index: 20; pointer-events: none; }
   .time::before { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent, var(--page) 1.7rem); }
   .wheel-bottom .wheel-face { left: 50%; top: 4.7rem; translate: -50% 0; box-shadow: 0 -8px 30px rgb(32 20 90 / 0.3); }
@@ -182,23 +142,16 @@ select { height: 44px; padding: 0 0.8rem; border-radius: 12px; border: 2px solid
   /* Play sits outside the trio so the year stays centred over the pointer. */
   .wheel-bottom .wheel-ctl button:nth-child(2) { position: absolute; left: calc(100% + 0.5rem); }
   .wheel-hint { display: none; }
-  .story { padding: 1.5rem 1rem 2rem; max-width: 760px; margin: 0 auto; }
+  .story { padding: 2.5rem 1rem 2rem; }
+  .story > * { width: 100%; max-width: 760px; margin-inline: auto; }
   .rail { margin-right: -1rem; }
 }
 @media (max-width: 700px) {
-  .era { grid-template-columns: minmax(0, 1fr); }
-  .era-text { min-height: 0; }
-  .era-map { padding: 0 1.2rem 1.4rem; width: min(100%, 340px); justify-self: center; }
-  .who-shape { height: 5.6rem; max-width: 30%; }
-  .all ol { columns: 1; }
   .today-grid, .tradition { grid-template-columns: minmax(0, 1fr); }
   .tradition img { max-width: 280px; }
   .ribbon button { padding: 0 0.3rem; }
-  .stack { min-height: 19rem; padding-right: 1.4rem; }
 }
 @media (min-width: 960px) and (max-width: 1150px) {
-  .era { grid-template-columns: minmax(0, 1fr); }
-  .era-map { width: 300px; justify-self: center; padding: 0 0 1.4rem; }
   .today-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {

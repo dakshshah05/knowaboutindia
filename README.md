@@ -1,8 +1,8 @@
 # Know About India
 
-Pick a state on the map, then turn the wheel to any year from 2600 BCE to 2026. The page shows who ruled it, what had just happened, how many people lived there and which landmarks existed yet.
+Pick a state on the map, then scroll. You fly over a 3D model of it, from one era to the next, and land at each place as its buildings go up and its people walk in. Or turn the wheel to any year from 2600 BCE to 2026.
 
-Built with React and Vite.
+Built with React, Vite and three.js.
 
 ## Run it
 
@@ -18,8 +18,13 @@ Open http://localhost:5173. `npm run build` writes the finished site to `dist/`,
 ## What's in it
 
 - **Map**: colour the states by population, density, literacy or sex ratio, and play 1901 to 2023.
+- **The flight**: 273 scenes, one for every era of every state, set on real terrain. Scrolling moves the camera and the year together, and the wheel moves the scroll.
 - **State pages**: the year wheel can be dragged, flicked, scrolled, typed into, played, or driven with the arrow keys. The year is in the address, so any moment can be shared as a link, for example `#/state/GJ?year=1411`.
-- **Map quiz**, **360° tours**, **Weather**, **Currency** and **Review**.
+- **India in 360°**: over 110 real 360° films, from the Taj Mahal to the Golden Temple, with at least one for every state. Drag to look around.
+- **Sound**: one real recording for each state, such as Bismillah Khan for Uttar Pradesh or a 1906 disc for Odisha. Nothing plays until you press play.
+- **3D models**: a landmark and a relief map on each state page. 22 also have a detailed model from Sketchfab.
+- **Archive**: over 14,000 dated entries that can be searched and filtered, and the full Wikipedia history article for each state.
+- **Map quiz**, **Weather**, **Currency** and **Review**.
 - Day and night colours, phone layout, keyboard support, and no animation for people who turn motion off.
 
 ## Where things live
@@ -30,7 +35,15 @@ Open http://localhost:5173. `npm run build` writes the finished site to `dist/`,
 | `src/data/india.txt` | Events across India |
 | `src/data/stats.json` | Population, literacy, sex ratio, economy, chief ministers |
 | `src/data/content.json` | Descriptions, places, food, traditions |
+| `src/data/scenes-north.txt`, `scenes-south.txt` | The place, building and people shown for each era |
+| `src/data/landmarks.js`, `scans.json` | The 3D landmark and Sketchfab model for each state |
+| `src/data/around.js` | The 360° films, by state |
+| `src/data/sounds.js` | The recording for each state, where it starts and who to credit |
+| `src/three/` | Terrain, buildings, figures and the camera flight |
+| `src/components/Journey.jsx` | Ties the scroll, the year and the camera together |
 | `src/components/YearWheel.jsx` | The wheel |
+| `public/archive/`, `public/terrain/` | Crawled entries and height maps |
+| `tools/` | `crawl.mjs` then `digest.mjs` rebuild the archive, `terrain.py` the height maps |
 | `public/images/` | Photographs, by state code |
 
 To add or correct history, edit the text files and run `npm test`.
@@ -39,8 +52,24 @@ To add or correct history, edit the text files and run `npm test`.
 
 - Population is from the census, 1901 to 2011, and official projections for 2023. Years in between are estimates, and the page says so.
 - Figures before 1951 use today's state borders. The 1901 to 1941 figures for 17 states were entered without a source to hand. The state totals match the published totals for India, but check individual values before quoting them.
+- The archive was crawled from Wikidata. Volunteers keep it, so some dates will be wrong, and well-documented states have far more entries than small ones.
+- The figures in the 3D scenes are types, such as a weaver or a sultan, not portraits. Buildings are simplified, and scenes that share a city are spread apart so they don't overlap.
 - The history is a short summary written for this site. Early dates and borders are approximate, and it has not been reviewed by a historian.
 - Chief ministers come from Wikidata, with some gaps filled by hand.
 - The map keeps the original project's 36 regions, so Ladakh is shown with Jammu and Kashmir, and Dadra and Nagar Haveli is separate from Daman and Diu.
 
-Weather is from [Open-Meteo](https://open-meteo.com/), exchange rates from [Exchange Rate API](https://www.exchangerate-api.com), and panoramas from [AirPano](https://www.airpano.com/). None of them needs a key.
+- The films and recordings stream from YouTube, the Internet Archive and Wikimedia Commons, so they need a connection and can disappear if their owner removes them. On phones YouTube may show a film flat in the browser. The link under it opens the YouTube app, where it turns.
+- Many recordings are marked for non-commercial use only (CC BY-NC 4.0), and some state no licence at all. Check each one before using this site commercially.
+- Arunachal Pradesh, Meghalaya, Mizoram, Nagaland and Chandigarh use field tapes that cover several states. The starting points follow the order in the tape's title.
+
+## Sources
+
+- 360° films: their makers on [YouTube](https://www.youtube.com/), credited under each one
+- Recordings: mostly the [National Cultural Audiovisual Archives](https://ncaa.gov.in/) of the Government of India, through the [Internet Archive](https://archive.org/), with others from [radio aporee](https://aporee.org/maps/) and Wikimedia Commons
+- Archive: [Wikidata](https://www.wikidata.org/), CC0
+- Long articles: [Wikipedia](https://en.wikipedia.org/), CC BY-SA 4.0, loaded live and credited on the page
+- Elevation: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) by Mapzen and Tilezen, which combine SRTM, GMTED2010, ETOPO1 and other public data
+- Detailed models: their authors on [Sketchfab](https://sketchfab.com/), credited beside each one
+- Weather: [Open-Meteo](https://open-meteo.com/). Exchange rates: [Exchange Rate API](https://www.exchangerate-api.com)
+
+None of them needs a key.

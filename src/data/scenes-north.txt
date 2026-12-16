@@ -1,0 +1,161 @@
+// Where the camera lands for each era, in the same order as the "@" lines of the history files.
+// "# CODE", then one line per era: "year | place | lat,lon | building | figures"
+// Buildings are listed in src/three/buildings.js, figures in src/three/people.js.
+
+# JK
+-2600 | Burzahom | 34.17,74.87 | pit | tribal,tribal,potter
+-250 | Harwan | 34.16,74.90 | stupa | monk,monk,king
+625 | Martand | 33.75,75.22 | martand | king,priest,soldier
+1339 | Srinagar | 34.09,74.81 | khanqah | sultan,weaver,merchant
+1586 | Shalimar Bagh | 34.15,74.87 | garden | mughal,queen,soldier
+1752 | Hari Parbat | 34.10,74.82 | fort | sultan,horse,soldier
+1819 | Jammu | 32.73,74.87 | fort | sikh,sikh,horse
+1846 | Leh Palace | 34.17,77.59 | gompa | king,monk,yak
+1947 | Uri | 34.08,74.05 | camp | jawan,jawan,officer
+2019 | Chenab bridge | 33.15,74.88 | bridge | worker,woman,student
+# HP
+-600 | Kangra | 32.10,76.27 | village | tribal,soldier,farmer
+650 | Chamba | 32.55,76.13 | nagara | king,priest,woman
+1620 | Kangra Fort | 32.09,76.25 | fort | mughal,rajput,elephant
+1809 | Arki | 31.15,76.97 | fort | gurkha,sikh,horse
+1846 | Shimla | 31.10,77.17 | colonial | officer,memsahib,train
+1948 | Mandi | 31.71,76.93 | nagara | netaji,woman,farmer
+1956 | Bhakra Dam | 31.41,76.43 | dam | worker,worker,netaji
+1971 | Shimla Ridge | 31.12,77.22 | church | woman,student,farmer
+# PB
+-2600 | Ropar | 30.97,76.53 | harappa | potter,merchant,ox
+-1500 | Banks of the Beas | 31.50,75.30 | village | priest,farmer,ox
+-326 | The Beas | 31.60,75.35 | camp | greek,greek,elephant
+1000 | Bathinda | 30.21,74.94 | fort | sultan,soldier,horse
+1526 | Amritsar | 31.62,74.88 | gurdwara | sikh,woman,farmer
+1716 | Anandpur | 31.23,76.50 | fort | sikh,sikh,horse
+1799 | Phillaur | 31.02,75.79 | fort | sikh,officer,elephant
+1849 | Jallianwala Bagh | 31.60,74.90 | memorial | satyagrahi,sepoy,officer
+1947 | Attari | 31.60,74.60 | station | refugee,refugee,train
+1966 | Ludhiana | 30.90,75.85 | field | farmer,woman,tractor
+# CH
+-2600 | Sector 17 | 30.74,76.78 | harappa | potter,woman,ox
+1526 | Burail | 30.71,76.77 | village | farmer,woman,ox
+1849 | Manimajra | 30.72,76.83 | fort | officer,farmer,horse
+1952 | Capitol Complex | 30.76,76.80 | capitol | architect,worker,worker
+1966 | Sukhna Lake | 30.74,76.82 | openhand | student,woman,netaji
+# HR
+-2600 | Rakhigarhi | 29.29,76.11 | harappa | potter,merchant,ox
+-1200 | Kurukshetra | 29.97,76.87 | camp | soldier,king,horse
+606 | Thanesar | 29.98,76.82 | nagara | king,monk,elephant
+1014 | Karnal | 29.69,76.99 | fort | sultan,soldier,horse
+1526 | Panipat | 29.39,76.97 | camp | mughal,cannon,elephant
+1803 | Ambala | 30.38,76.78 | colonial | officer,sepoy,horse
+1947 | Rohtak | 28.90,76.60 | field | farmer,woman,ox
+1966 | Gurugram | 28.46,77.03 | city | student,worker,woman
+# DL
+-1000 | Purana Qila | 28.61,77.24 | village | king,priest,potter
+736 | Lal Kot | 28.52,77.18 | fort | rajput,king,horse
+1192 | Qutub Minar | 28.53,77.19 | minar | sultan,soldier,merchant
+1526 | Red Fort | 28.66,77.24 | redfort | mughal,queen,elephant
+1803 | Kashmere Gate | 28.67,77.22 | colonial | officer,mughal,sepoy
+1858 | Civil Lines | 28.68,77.21 | colonial | officer,memsahib,satyagrahi
+1911 | India Gate | 28.61,77.22 | indiagate | officer,satyagrahi,sepoy
+1947 | Red Fort | 28.65,77.23 | redfort | netaji,jawan,woman
+1991 | Connaught Place | 28.63,77.21 | city | student,woman,train
+# UP
+-1000 | Ayodhya | 26.79,82.19 | village | king,priest,ox
+-322 | Sarnath | 25.38,83.02 | pillar | monk,king,monk
+320 | Deogarh | 24.53,78.24 | nagara | king,scholar,woman
+606 | Kannauj | 27.05,79.92 | nagara | king,monk,elephant
+1194 | Jaunpur | 25.75,82.69 | mosque | sultan,scholar,merchant
+1526 | Agra | 27.17,78.04 | taj | mughal,queen,elephant
+1722 | Lucknow | 26.87,80.91 | imambara | nawab,dancer,merchant
+1856 | Allahabad | 25.44,81.85 | colonial | satyagrahi,officer,sepoy
+1950 | Varanasi | 25.31,83.01 | ghats | priest,woman,boat
+2000 | Noida | 28.53,77.39 | city | student,worker,woman
+# UT
+-200 | Kalsi | 30.52,77.85 | pillar | tribal,king,merchant
+700 | Jageshwar | 29.64,79.85 | nagara | priest,king,woman
+1200 | Almora | 29.60,79.66 | fort | king,soldier,farmer
+1790 | Srinagar, Garhwal | 30.22,78.78 | fort | gurkha,gurkha,horse
+1815 | Nainital | 29.38,79.46 | church | officer,memsahib,boat
+1950 | Chamoli | 30.40,79.32 | forest | woman,woman,farmer
+2000 | Kedarnath | 30.73,79.07 | kedarnath | priest,woman,student
+# RJ
+-2600 | Kalibangan | 29.47,74.13 | harappa | potter,farmer,camel
+-600 | Viratnagar | 27.45,76.18 | stupa | monk,king,soldier
+700 | Chittorgarh | 24.89,74.65 | fort | rajput,queen,horse
+1200 | Ranthambore | 26.02,76.46 | fort | rajput,sultan,elephant
+1562 | Amber | 26.99,75.85 | palace | rajput,mughal,elephant
+1707 | Jaipur | 26.92,75.83 | hawamahal | rajput,merchant,camel
+1818 | Jodhpur | 26.30,73.02 | palace | king,officer,horse
+1949 | Udaipur | 24.58,73.68 | palace | netaji,woman,boat
+1956 | Jaisalmer | 26.92,70.91 | fort | woman,merchant,camel
+# BR
+-1000 | Vaishali | 25.99,85.13 | village | king,scholar,woman
+-600 | Rajgir | 25.03,85.42 | stupa | monk,king,monk
+-322 | Pataliputra | 25.60,85.14 | pillar | king,soldier,elephant
+320 | Nalanda | 25.14,85.44 | vihara | scholar,monk,student
+750 | Vikramashila | 25.32,87.28 | stupa | monk,king,scholar
+1200 | Sasaram | 24.95,84.01 | tomb | sultan,soldier,horse
+1576 | Patna | 25.61,85.16 | mosque | mughal,merchant,boat
+1765 | Buxar | 25.56,83.98 | camp | officer,sepoy,cannon
+1912 | Champaran | 26.65,84.92 | field | satyagrahi,farmer,officer
+1947 | Bodh Gaya | 24.70,84.99 | mahabodhi | monk,netaji,woman
+2000 | Patna | 25.59,85.10 | bridge | student,woman,worker
+# JH
+-2000 | Isko, Hazaribagh | 23.90,85.40 | cave | tribal,tribal,potter
+-322 | Deoghar | 24.49,86.70 | nagara | tribal,monk,merchant
+1000 | Ranchi | 23.40,85.35 | nagara | king,tribal,elephant
+1585 | Palamu Fort | 23.80,84.05 | fort | mughal,tribal,soldier
+1771 | Ulihatu | 22.95,85.50 | village | tribal,tribal,officer
+1912 | Jamshedpur | 22.79,86.19 | mill | worker,officer,train
+1947 | Jharia | 23.75,86.42 | mill | worker,woman,tribal
+2000 | Ranchi | 23.36,85.33 | city | dancer,student,worker
+# SK
+1200 | Kabi Lungchok | 27.40,88.62 | village | tribal,tribal,yak
+1642 | Yuksom | 27.37,88.22 | gompa | king,monk,monk
+1861 | Rumtek | 27.29,88.56 | gompa | officer,king,yak
+1950 | Gangtok | 27.33,88.61 | palace | king,monk,woman
+1975 | Namchi | 27.17,88.36 | gompa | woman,student,monk
+# AR
+-1000 | Ziro | 27.55,93.83 | longhouse | tribal,tribal,farmer
+1200 | Bhismaknagar | 28.06,95.98 | fort | ahom,tribal,elephant
+1826 | Pasighat | 28.07,95.33 | longhouse | officer,tribal,boat
+1914 | Tawang | 27.59,91.87 | gompa | monk,officer,yak
+1954 | Bomdila | 27.26,92.42 | camp | jawan,tribal,monk
+1972 | Itanagar | 27.08,93.61 | assembly | netaji,tribal,woman
+1987 | Sela | 27.50,92.10 | gompa | jawan,monk,yak
+# AS
+350 | Guwahati | 26.17,91.71 | nagara | king,scholar,elephant
+1228 | Sivasagar | 26.98,94.63 | rangghar | ahom,ahom,elephant
+1826 | Jorhat | 26.75,94.20 | tea | officer,teapicker,teapicker
+1947 | Guwahati | 26.14,91.74 | bridge | netaji,worker,boat
+1972 | Kaziranga | 26.58,93.17 | forest | dancer,student,rhino
+# NL
+1200 | Khonoma | 25.65,94.02 | longhouse | naga,naga,farmer
+1832 | Kohima | 25.67,94.11 | longhouse | naga,officer,naga
+1881 | Mokokchung | 26.32,94.52 | church | naga,memsahib,officer
+1947 | Kohima cemetery | 25.68,94.13 | memorial | naga,jawan,woman
+1963 | Kisama | 25.60,94.12 | longhouse | naga,dancer,student
+# MN
+33 | Kangla | 24.81,93.94 | kangla | king,priest,horse
+1074 | Imphal | 24.80,93.92 | kangla | king,scholar,soldier
+1714 | Bishnupur | 24.63,93.77 | nagara | dancer,king,horse
+1891 | Khongjom | 24.54,94.03 | fort | soldier,officer,cannon
+1949 | Moirang | 24.50,93.78 | memorial | jawan,netaji,woman
+1972 | Loktak Lake | 24.56,93.85 | lake | dancer,woman,boat
+# MZ
+1500 | Champhai | 23.47,93.33 | longhouse | naga,farmer,naga
+1890 | Aizawl | 23.73,92.72 | church | officer,naga,memsahib
+1947 | Lunglei | 22.89,92.74 | village | farmer,woman,jawan
+1972 | Serchhip | 23.31,92.85 | field | woman,farmer,student
+1987 | Aizawl | 23.75,92.73 | city | dancer,student,woman
+# TR
+700 | Unakoti | 24.32,92.07 | unakoti | tribal,priest,potter
+1400 | Udaipur | 23.53,91.49 | nagara | king,priest,soldier
+1761 | Agartala | 23.84,91.28 | colonial | king,officer,elephant
+1949 | Neermahal | 23.49,91.31 | lakepalace | queen,netaji,boat
+1972 | Agartala | 23.83,91.30 | assembly | dancer,woman,student
+# ML
+1500 | Nartiang | 25.57,92.22 | monolith | tribal,king,woman
+1835 | Shillong | 25.57,91.88 | church | officer,tribal,memsahib
+1947 | Cherrapunji | 25.28,91.73 | rootbridge | woman,tribal,farmer
+1970 | Tura | 25.51,90.20 | longhouse | dancer,tribal,netaji
+1972 | Mawlynnong | 25.20,91.92 | rootbridge | student,woman,farmer

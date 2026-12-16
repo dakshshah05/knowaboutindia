@@ -1,0 +1,155 @@
+// The second half of the scene list. The format is explained in scenes-north.txt.
+
+# WB
+-600 | Tamralipta | 22.30,87.92 | port | merchant,potter,boat
+750 | Bishnupur | 23.07,87.32 | nagara | king,monk,scholar
+1204 | Gaur and Pandua | 25.14,88.15 | mosque | sultan,scholar,merchant
+1576 | Malda | 24.95,88.13 | village | weaver,mughal,boat
+1717 | Murshidabad | 24.18,88.27 | palace | nawab,merchant,elephant
+1757 | Plassey | 23.80,88.25 | camp | officer,sepoy,cannon
+1858 | Calcutta | 22.55,88.34 | victoria | officer,scholar,satyagrahi
+1947 | Howrah Bridge | 22.59,88.35 | bridge | refugee,worker,boat
+# GJ
+-2600 | Dholavira | 23.89,70.21 | harappa | potter,merchant,ox
+-322 | Girnar | 21.53,70.48 | pillar | king,monk,merchant
+475 | Vallabhi | 21.89,71.88 | vihara | scholar,monk,king
+942 | Patan | 23.86,72.10 | stepwell | king,woman,potter
+1304 | Ahmedabad | 23.02,72.58 | mosque | sultan,weaver,merchant
+1573 | Surat | 21.20,72.83 | port | mughal,merchant,boat
+1758 | Baroda | 22.30,73.19 | palace | maratha,horse,woman
+1818 | Dandi | 20.95,72.93 | beach | satyagrahi,satyagrahi,officer
+1947 | Junagadh | 21.52,70.46 | fort | netaji,farmer,woman
+1960 | Statue of Unity | 21.84,73.72 | colossus | worker,woman,student
+# DD
+-250 | Diu coast | 20.75,70.80 | port | merchant,soldier,boat
+942 | Diu town | 20.80,70.85 | mosque | sultan,merchant,boat
+1535 | St Paul's, Diu | 20.78,70.75 | church | portuguese,friar,boat
+1961 | Diu Fort | 20.73,70.86 | fort | jawan,woman,student
+1987 | Nagoa Beach | 20.72,70.72 | beach | woman,student,boat
+2020 | Diu lighthouse | 20.82,70.78 | lighthouse | worker,student,woman
+
+# DN
+1262 | Silvassa | 20.27,73.02 | village | rajput,tribal,horse
+1760 | Dudhni | 20.14,73.06 | forest | maratha,tribal,horse
+1783 | Silvassa church | 20.28,73.00 | church | portuguese,friar,tribal
+1954 | Naroli | 20.27,72.94 | village | satyagrahi,woman,tribal
+1961 | Khanvel | 20.17,73.05 | forest | tribal,dancer,farmer
+2020 | Silvassa | 20.25,73.03 | mill | worker,student,woman
+# MH
+-230 | Paithan | 19.48,75.38 | stupa | king,monk,merchant
+250 | Ajanta | 20.55,75.70 | cave | monk,painter,king
+753 | Ellora | 20.02,75.18 | kailasa | king,mason,elephant
+1187 | Devagiri | 19.94,75.22 | fort | king,scholar,soldier
+1317 | Ahmadnagar | 19.09,74.75 | fort | sultan,cannon,horse
+1674 | Raigad | 18.23,73.45 | fort | maratha,maratha,horse
+1818 | Bombay | 18.95,72.84 | vt | officer,worker,train
+1947 | Bombay mills | 19.02,72.86 | mill | worker,netaji,woman
+1960 | Mumbai | 19.08,72.88 | city | student,woman,dancer
+# GA
+-200 | Zuari estuary | 15.41,73.90 | port | merchant,king,boat
+960 | Tambdi Surla | 15.44,74.25 | nagara | king,priest,woman
+1312 | Govapuri | 15.46,73.87 | port | sultan,merchant,horse
+1510 | Old Goa | 15.50,73.91 | church | portuguese,friar,boat
+1961 | Panaji | 15.49,73.83 | colonial | jawan,woman,netaji
+1987 | Calangute | 15.54,73.76 | beach | dancer,student,boat
+# MP
+-600 | Ujjain | 23.18,75.78 | village | king,merchant,ox
+-322 | Sanchi | 23.48,77.74 | stupa | king,monk,elephant
+850 | Khajuraho | 24.85,79.92 | khajuraho | king,dancer,mason
+1401 | Mandu | 22.36,75.40 | mosque | sultan,queen,musician
+1562 | Burhanpur | 21.31,76.23 | tomb | mughal,merchant,horse
+1731 | Gwalior | 26.23,78.17 | palace | maratha,horse,soldier
+1818 | Jabalpur | 23.17,79.95 | colonial | officer,satyagrahi,train
+1956 | Bhopal | 23.26,77.41 | assembly | netaji,worker,woman
+2000 | Indore | 22.72,75.86 | city | student,woman,worker
+# CT
+350 | Sirpur | 21.35,82.18 | nagara | king,monk,mason
+1000 | Ratanpur | 22.29,82.17 | nagara | king,priest,soldier
+1741 | Raipur | 21.23,81.63 | fort | maratha,farmer,horse
+1854 | Bastar | 19.09,82.03 | village | officer,tribal,tribal
+1947 | Bhilai | 21.19,81.38 | mill | worker,worker,train
+2000 | Jagdalpur | 19.20,81.80 | forest | dancer,tribal,student
+# OR
+-350 | Dhauli | 20.19,85.84 | stupa | king,soldier,elephant
+-50 | Udayagiri | 20.26,85.78 | cave | king,monk,mason
+736 | Ratnagiri | 20.64,86.34 | vihara | monk,scholar,queen
+1112 | Konark | 19.89,86.09 | konark | king,mason,horse
+1434 | Cuttack | 20.48,85.87 | fort | king,elephant,soldier
+1568 | Barabati | 20.50,85.84 | fort | sultan,mughal,horse
+1751 | Puri | 19.81,85.83 | jagannath | priest,maratha,woman
+1803 | Balasore | 21.49,86.93 | colonial | officer,farmer,boat
+1936 | Sambalpur | 21.47,83.97 | village | scholar,weaver,satyagrahi
+1947 | Hirakud Dam | 21.52,83.87 | dam | worker,netaji,tribal
+# TG
+-230 | Kotilingala | 18.87,79.18 | stupa | king,monk,boat
+624 | Vemulawada | 18.47,78.87 | dravida | king,scholar,priest
+1163 | Warangal | 17.96,79.61 | torana | queen,soldier,elephant
+1347 | Medak | 18.05,78.26 | fort | sultan,cannon,soldier
+1518 | Golconda | 17.38,78.40 | fort | sultan,merchant,camel
+1687 | Charminar | 17.36,78.47 | charminar | mughal,soldier,horse
+1724 | Hyderabad | 17.38,78.48 | charminar | nawab,officer,merchant
+1948 | Nizamabad | 18.67,78.10 | village | jawan,farmer,woman
+1956 | Nagarjuna Sagar | 16.62,79.31 | dam | worker,netaji,farmer
+2014 | HITEC City | 17.45,78.38 | city | student,woman,worker
+# AP
+-230 | Amaravati | 16.57,80.36 | stupa | monk,scholar,king
+624 | Rajahmundry | 17.00,81.80 | dravida | king,scholar,boat
+1163 | Motupalli | 15.72,80.30 | port | merchant,queen,boat
+1336 | Penukonda | 14.09,77.60 | dravida | king,scholar,elephant
+1565 | Masulipatnam | 16.17,81.10 | port | merchant,weaver,boat
+1766 | Visakhapatnam | 17.69,83.22 | lighthouse | officer,sepoy,boat
+1953 | Kurnool | 15.83,78.04 | assembly | netaji,satyagrahi,farmer
+1956 | Tirupati | 13.63,79.42 | gopuram | priest,woman,farmer
+2014 | Amaravati | 16.51,80.52 | city | student,farmer,worker
+# KA
+-300 | Maski | 15.96,76.65 | pillar | king,monk,merchant
+345 | Halmidi | 13.20,75.80 | dravida | king,scholar,mason
+543 | Badami | 15.92,75.68 | cave | king,mason,soldier
+753 | Malkhed | 17.19,77.16 | fort | king,merchant,elephant
+973 | Belur | 13.16,75.86 | hoysala | dancer,mason,king
+1336 | Hampi | 15.33,76.46 | hampi | king,merchant,elephant
+1565 | Bijapur | 16.83,75.74 | tomb | sultan,musician,soldier
+1761 | Srirangapatna | 12.42,76.69 | fort | tipu,rocket,soldier
+1799 | Mysore Palace | 12.31,76.65 | mysore | king,officer,elephant
+1947 | Bengaluru | 12.98,77.59 | assembly | netaji,woman,farmer
+1973 | Bengaluru | 12.97,77.70 | city | student,worker,woman
+# KL
+-300 | Muziris | 10.15,76.21 | port | merchant,greek,boat
+800 | Mahodayapuram | 10.22,76.20 | keralatemple | king,priest,merchant
+1124 | Calicut | 11.26,75.78 | keralatemple | king,merchant,elephant
+1498 | Kappad | 11.38,75.72 | port | portuguese,merchant,boat
+1729 | Padmanabhapuram | 8.25,77.33 | keralatemple | king,soldier,elephant
+1792 | Fort Kochi | 9.97,76.24 | church | officer,merchant,boat
+1949 | Alappuzha | 9.50,76.34 | houseboat | worker,woman,boat
+1956 | Kovalam | 8.40,76.98 | lighthouse | dancer,student,boat
+# TN
+-300 | Keeladi | 9.86,78.18 | village | scholar,potter,king
+300 | Mahabalipuram | 12.62,80.19 | shore | king,mason,elephant
+850 | Thanjavur | 10.78,79.13 | thanjavur | king,dancer,elephant
+1279 | Madurai | 9.93,78.11 | fort | king,sultan,merchant
+1371 | Madurai | 9.92,78.12 | gopuram | king,queen,elephant
+1639 | Fort St George | 13.08,80.28 | fort | officer,merchant,boat
+1801 | Madras | 13.05,80.26 | colonial | officer,scholar,train
+1947 | Coimbatore | 11.02,76.96 | mill | worker,satyagrahi,netaji
+1969 | Chennai | 13.00,80.24 | city | student,dancer,woman
+# PY
+-200 | Arikamedu | 11.89,79.81 | port | greek,potter,boat
+300 | Villianur | 11.92,79.76 | dravida | king,priest,merchant
+1674 | White Town | 11.93,79.83 | colonial | french,memsahib,merchant
+1954 | Promenade | 11.94,79.84 | beach | netaji,woman,officer
+1963 | Auroville road | 11.98,79.82 | matrimandir | student,woman,scholar
+# LD
+700 | Amini | 11.12,72.73 | beach | islander,islander,boat
+1100 | Kavaratti | 10.57,72.64 | mosque | islander,merchant,boat
+1787 | Kiltan | 11.48,73.00 | beach | tipu,islander,boat
+1799 | Minicoy | 8.28,73.05 | lighthouse | officer,islander,boat
+1956 | Agatti | 10.85,72.19 | beach | woman,student,boat
+# AN
+-2000 | Little Andaman | 10.65,92.50 | forest | islander,islander,boat
+1050 | Car Nicobar | 9.17,92.78 | beach | soldier,islander,boat
+1755 | Ross Island | 11.68,92.76 | church | officer,friar,boat
+1858 | Cellular Jail | 11.67,92.75 | jail | prisoner,prisoner,officer
+1942 | Port Blair | 11.66,92.73 | memorial | netaji,jawan,islander
+1945 | Chatham | 11.70,92.72 | mill | officer,worker,boat
+1947 | Diglipur | 13.26,92.97 | village | refugee,farmer,woman
+1956 | Havelock | 12.02,93.00 | beach | student,woman,boat

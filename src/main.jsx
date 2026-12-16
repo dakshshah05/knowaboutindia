@@ -13,6 +13,7 @@ import '@fontsource-variable/anek-telugu';
 import './styles/base.css';
 import './styles/home.css';
 import './styles/state.css';
+import './styles/journey.css';
 import './styles/pages.css';
 import App from './App.jsx';
 

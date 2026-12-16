@@ -1,12 +1,16 @@
 import north from './history-north.txt?raw';
 import south from './history-south.txt?raw';
 import india from './india.txt?raw';
+import scenesNorth from './scenes-north.txt?raw';
+import scenesSouth from './scenes-south.txt?raw';
 import stats from './stats.json';
 import content from './content.json';
 import map from './map.json';
 import { parseHistory, parseIndia } from '../lib/history.js';
+import { parseScenes } from '../lib/scenes.js';
 
 export const HISTORY = { ...parseHistory(north), ...parseHistory(south) };
+export const SCENES = { ...parseScenes(scenesNorth), ...parseScenes(scenesSouth) };
 export const INDIA = parseIndia(india);
 export const STATS = stats;
 export const CONTENT = content;

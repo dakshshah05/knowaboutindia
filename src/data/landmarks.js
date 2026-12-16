@@ -1,0 +1,45 @@
+// The model shown for each state: name, place, building, figures, and a photo-real scan when a good one exists.
+import scans from './scans.json';
+
+const L = {
+  AN: ['Cellular Jail', 'Port Blair', 'jail', 'prisoner,prisoner,officer'],
+  AP: ['Venkateswara Temple gateway', 'Tirupati', 'gopuram', 'priest,woman,elephant'],
+  AR: ['Tawang Monastery', 'Tawang', 'gompa', 'monk,monk,yak'],
+  AS: ['Rang Ghar', 'Sivasagar', 'rangghar', 'ahom,dancer,elephant'],
+  BR: ['Mahabodhi Temple', 'Bodh Gaya', 'mahabodhi', 'monk,monk,woman'],
+  CH: ['Open Hand Monument', 'Capitol Complex', 'openhand', 'architect,student,woman'],
+  CT: ['Lakshmana Temple', 'Sirpur', 'nagara', 'king,monk,mason'],
+  DD: ['Diu Fort', 'Diu', 'fort', 'portuguese,friar,boat'],
+  DL: ['Qutub Minar', 'Mehrauli', 'minar', 'sultan,scholar,merchant'],
+  DN: ['Warli village', 'Khanvel', 'village', 'tribal,dancer,farmer'],
+  GA: ['Old Goa church', 'Velha Goa', 'church', 'portuguese,friar,woman'],
+  GJ: ['Rani ki Vav', 'Patan', 'stepwell', 'queen,woman,potter'],
+  HP: ['Hidimba Devi Temple', 'Manali', 'hidimba', 'priest,woman,yak'],
+  HR: ['Chariot of the Gita', 'Kurukshetra', 'chariot', 'king,soldier,priest'],
+  JH: ['Tata steelworks', 'Jamshedpur', 'mill', 'worker,worker,tribal'],
+  JK: ['Shah Hamdan Khanqah', 'Srinagar', 'khanqah', 'weaver,merchant,boat'],
+  KA: ['Stone Chariot', 'Hampi', 'hampi', 'king,dancer,elephant'],
+  KL: ['Kettuvallam houseboat', 'Alappuzha', 'houseboat', 'woman,farmer,boat'],
+  LD: ['Minicoy Lighthouse', 'Minicoy', 'lighthouse', 'islander,islander,boat'],
+  MH: ['Gateway of India', 'Mumbai', 'gateway', 'officer,student,woman'],
+  ML: ['Living root bridge', 'Nongriat', 'rootbridge', 'woman,tribal,student'],
+  MN: ['Kangla Gate', 'Imphal', 'kangla', 'king,dancer,horse'],
+  MP: ['Great Stupa', 'Sanchi', 'stupa', 'monk,king,elephant'],
+  MZ: ['Zawlbuk, the young men’s house', 'Reiek', 'longhouse', 'naga,farmer,dancer'],
+  NL: ['Naga morung', 'Kisama', 'longhouse', 'naga,naga,naga'],
+  OR: ['Sun Temple', 'Konark', 'konark', 'dancer,mason,horse'],
+  PB: ['Golden Temple', 'Amritsar', 'gurdwara', 'sikh,woman,farmer'],
+  PY: ['French Quarter', 'White Town', 'colonial', 'officer,woman,student'],
+  RJ: ['Hawa Mahal', 'Jaipur', 'hawamahal', 'rajput,woman,camel'],
+  SK: ['Rumtek Monastery', 'Rumtek', 'gompa', 'monk,monk,yak'],
+  TG: ['Charminar', 'Hyderabad', 'charminar', 'nawab,merchant,camel'],
+  TN: ['Brihadisvara Temple', 'Thanjavur', 'thanjavur', 'king,dancer,elephant'],
+  TR: ['Neermahal', 'Melaghar', 'lakepalace', 'queen,woman,boat'],
+  UP: ['Taj Mahal', 'Agra', 'taj', 'mughal,queen,elephant'],
+  UT: ['Kedarnath Temple', 'Kedarnath', 'kedarnath', 'priest,woman,student'],
+  WB: ['Victoria Memorial', 'Kolkata', 'victoria', 'officer,scholar,woman'],
+};
+
+export const LANDMARKS = Object.fromEntries(
+  Object.entries(L).map(([c, [name, place, set, people]]) => [c, { name, place, spec: { set, people: people.split(',') }, scan: scans[c] ?? null }]),
+);

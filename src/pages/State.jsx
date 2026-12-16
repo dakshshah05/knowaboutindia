@@ -1,15 +1,21 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { motion } from 'motion/react';
 import YearWheel from '../components/YearWheel.jsx';
-import EraPanel from '../components/EraPanel.jsx';
-import { AllEvents, EventStack } from '../components/EventStack.jsx';
+import Journey from '../components/Journey.jsx';
+import Archive from '../components/Archive.jsx';
+import LongRead from '../components/LongRead.jsx';
+import LookAround from '../components/Look.jsx';
+import Sound, { SoundPill } from '../components/Sound.jsx';
+import { ModelTabs } from '../components/Model.jsx';
 import Ribbon from '../components/Ribbon.jsx';
 import Numbers from '../components/Numbers.jsx';
 import { FoodRail, Places } from '../components/Places.jsx';
 import WeatherNow from '../components/WeatherNow.jsx';
 import { CODES, CONTENT, HISTORY, MAP, asset } from '../data/index.js';
-import { useMedia, useTitle } from '../lib/hooks.js';
+import { useArchive } from '../lib/archive.js';
+import { useMedia, useTheme, useTitle } from '../lib/hooks.js';
+import { scrollToY } from '../lib/scroll.js';
+import { carryOn } from '../lib/sound.js';
 import { LAST, parseYear, yearLabel } from '../lib/time.js';
 
 export default function StatePage() {
@@ -29,84 +35,120 @@ export default function StatePage() {
 function StateView({ code }) {
   const go = useNavigate();
   const [params, setParams] = useSearchParams();
-  const [year, setYear] = useState(() => parseYear(params.get('year') ?? '') ?? 1947);
-  const wide = useMedia('(min-width: 960px)');
   const info = CONTENT[code];
   const hist = HISTORY[code];
+  const asked = parseYear(params.get('year') ?? '');
+  const [first] = useState(asked);
+  const [year, setYear] = useState(asked ?? hist.eras[0].from);
+  const wide = useMedia('(min-width: 960px)');
+  const [theme] = useTheme();
+  const journey = useRef(null);
+  const hand = useRef(false); // true while the wheel, not the scroll, is choosing the year
+  const archive = useArchive(code);
   useTitle(`${info.name} in ${yearLabel(year)}`);
 
-  const onYear = useCallback((y) => setYear(y), []);
-  const onState = useCallback((c) => c !== code && go(`/state/${c}?year=${year}`), [code, go, year]);
+  useEffect(() => {
+    const release = (e) => {
+      if (!e.target.closest?.('.wheel')) hand.current = false;
+    };
+    const kinds = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    kinds.forEach((k) => window.addEventListener(k, release, { passive: true, capture: true }));
+    return () => kinds.forEach((k) => window.removeEventListener(k, release, { capture: true }));
+  }, []);
 
-  // Keep the year in the address so a moment can be shared. Wait for the wheel to settle.
-  const asked = parseYear(params.get('year') ?? '');
+  useEffect(() => { carryOn(code); }, [code]);
+
+  const fromScroll = useCallback((y) => hand.current || setYear(y), []);
+  const fromWheel = useCallback((y) => {
+    hand.current = true;
+    setYear(y);
+    if (journey.current?.inside()) journey.current.goTo(y);
+  }, []);
+  const fly = useCallback((y) => {
+    hand.current = true;
+    setYear(y);
+    journey.current?.goTo(y);
+  }, []);
+  const choose = useCallback((y) => setYear(y), []);
+  const onState = useCallback((c) => c !== code && go(`/state/${c}?year=${year}`), [code, go, year]);
+  const toArchive = useCallback(() => scrollToY(document.querySelector('.archive').getBoundingClientRect().top + window.scrollY - 80), []);
+
+  // Keep the year in the address so a moment can be shared. Wait for things to settle.
   const seen = useRef(asked);
   useEffect(() => {
     if (asked !== seen.current) {
       // The address changed from outside: a link, the back button or a typed URL.
       seen.current = asked;
       if (asked != null && asked !== year) {
-        setYear(asked);
+        fly(asked);
         return undefined;
       }
     }
-    if (asked === year) return undefined;
+    if (asked === year || (asked == null && year === hist.eras[0].from)) return undefined;
     const t = setTimeout(() => {
       seen.current = year;
-      setParams({ year }, { replace: true });
-    }, 400);
+      setParams({ year }, { replace: true, preventScrollReset: true });
+    }, 600);
     return () => clearTimeout(t);
-  }, [asked, year, setParams]);
+  }, [asked, year, setParams, fly, hist]);
 
-  const n = CODES.indexOf(code);
-  const [x, y, w, h] = MAP[code].b;
-
+  const calm = useDeferredValue(year);
   return (
     <div className="state">
-      <aside className="time" aria-label="Choose a year">
-        <YearWheel year={year} onChange={onYear} events={hist.events} eras={hist.eras} side={wide ? 'left' : 'bottom'} />
+      <aside className="time-rail" aria-label="Choose a year">
+        <div className="time"><YearWheel year={year} onChange={fromWheel} events={hist.events} eras={hist.eras} side={wide ? 'left' : 'bottom'} /></div>
       </aside>
-      <div className="story">
-        <motion.header className="who" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}>
-          <svg viewBox={`${x - 2} ${y - 2} ${w + 4} ${h + 4}`} className="who-shape" aria-hidden="true">
-            <path d={MAP[code].d} />
-          </svg>
+      <Journey ref={journey} code={code} rows={archive.rows ?? (archive.error ? NONE : null)} start={first} theme={theme} wide={wide} onYear={fromScroll} onState={onState} onArchive={toArchive}>
+        <header className="arrive">
           <p className={`native s-${hist.script}`} lang="und">{hist.native}</p>
           <h1>{info.name}</h1>
-          <p className="facts">
-            Capital: {info.capital}. Widely spoken: {info.languages.join(', ')}.
-          </p>
-        </motion.header>
-
-        <Ribbon eras={hist.eras} year={year} onYear={onYear} />
-        <EraPanel code={code} year={year} onYear={onYear} onState={onState} />
-        <EventStack code={code} year={year} onYear={onYear} />
-        <Numbers code={code} year={year} onYear={onYear} />
-        <Places items={info.places} year={year} onYear={onYear} />
-        <AllEvents code={code} year={year} onYear={onYear} />
-
-        <section className="today">
-          <h2>{info.name} today</h2>
-          {year !== LAST && <p className="fine">This part stays in the present, whatever the wheel says.</p>}
-          <div className="today-grid">
-            <div className="about">
-              <p>{info.about}</p>
-            </div>
-            <WeatherNow code={code} capital={info.capital} />
-            <figure className="tradition">
-              {info.tradition.img && <img src={asset(info.tradition.img)} alt={`Traditional dress or performance in ${info.name}`} loading="lazy" />}
-              <figcaption><b>Traditions</b> {info.tradition.d}</figcaption>
-            </figure>
+          <p className="facts">Capital: {info.capital}. Widely spoken: {info.languages.join(', ')}.</p>
+          <div className="arrive-row">
+            <SoundPill code={code} />
+            <p className="arrive-cue"><i aria-hidden="true" />Scroll to fly through {Math.round((LAST - hist.eras[0].from) / 100) * 100} years</p>
           </div>
-        </section>
-        <FoodRail items={info.food} />
-
-        <nav className="onward" aria-label="More states">
-          <Link to={`/state/${CODES.at(n - 1)}?year=${year}`}>{CONTENT[CODES.at(n - 1)].name}</Link>
-          <Link to="/">Back to the map</Link>
-          <Link to={`/state/${CODES[(n + 1) % CODES.length]}?year=${year}`}>{CONTENT[CODES[(n + 1) % CODES.length]].name}</Link>
-        </nav>
-      </div>
+        </header>
+      </Journey>
+      <Details code={code} year={calm} choose={choose} fly={fly} archive={archive} />
     </div>
   );
 }
+const NONE = [];
+
+const Details = memo(function Details({ code, year, choose, fly, archive }) {
+  const info = CONTENT[code];
+  const hist = HISTORY[code];
+  const n = CODES.indexOf(code);
+  const pins = useMemo(() => archive.rows?.filter((r) => r.at), [archive.rows]);
+  const [prev, next] = [CODES.at(n - 1), CODES[(n + 1) % CODES.length]];
+  return (
+    <div className="story">
+      <Ribbon eras={hist.eras} year={year} onYear={fly} />
+      <LookAround code={code} />
+      <Sound code={code} />
+      <ModelTabs code={code} name={info.name} pins={pins} />
+      <Numbers code={code} year={year} onYear={choose} />
+      <LongRead code={code} name={info.name} year={year} />
+      <Archive events={hist.events} rows={archive.rows} error={archive.error} retry={archive.retry} onFly={fly} />
+      <Places items={info.places} year={year} onYear={choose} />
+      <section className="today">
+        <h2>{info.name} today</h2>
+        {year !== LAST && <p className="fine">This part stays in the present, whatever the wheel says.</p>}
+        <div className="today-grid">
+          <div className="about"><p>{info.about}</p></div>
+          <WeatherNow code={code} capital={info.capital} />
+          <figure className="tradition">
+            {info.tradition.img && <img src={asset(info.tradition.img)} alt={`Traditional dress or performance in ${info.name}`} loading="lazy" />}
+            <figcaption><b>Traditions</b> {info.tradition.d}</figcaption>
+          </figure>
+        </div>
+      </section>
+      <FoodRail items={info.food} />
+      <nav className="onward" aria-label="More states">
+        <Link to={`/state/${prev}`}>{CONTENT[prev].name}</Link>
+        <Link to="/">Back to the map</Link>
+        <Link to={`/state/${next}`}>{CONTENT[next].name}</Link>
+      </nav>
+    </div>
+  );
+});

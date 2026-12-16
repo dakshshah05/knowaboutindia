@@ -50,7 +50,7 @@ export default function Weather() {
             <ul className="wx-list">
               {order.map((c) => (
                 <li key={c}>
-                  <Link to={`/state/${c}?year=2026`}>{nameOf(c)}<small>{CONTENT[c].capital.replace(/ \(.*/, '')}</small></Link>
+                  <Link to={`/state/${c}`}>{nameOf(c)}<small>{CONTENT[c].capital.replace(/ \(.*/, '')}</small></Link>
                   <span>{skyText(now[c].weather_code)}</span>
                   <b>{Math.round(now[c].temperature_2m)}°</b>
                 </li>
