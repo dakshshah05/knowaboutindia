@@ -1,0 +1,213 @@
+// Dynasties and the rulers people most often look for, oldest first.
+// "# Dynasty | seat | one line", then "from to Name | note". Years before 300 CE are scholars' estimates.
+
+# Haryanka and Shishunaga kings of Magadha | Rajgir, then Pataliputra | The small kingdom in Bihar that swallowed its neighbours.
+-544 -492 Bimbisara | Met the Buddha, and grew Magadha by marriage and war
+-492 -460 Ajatashatru | Fought the Vajji republic for sixteen years
+-460 -444 Udayin | Founded Pataliputra, today's Patna
+-413 -395 Shishunaga | Ended the rival kingdom of Avanti
+-395 -367 Kalashoka | The second Buddhist council met in his reign
+# Nanda Empire | Pataliputra | Rich enough that Alexander's soldiers refused to march against it.
+-345 -329 Mahapadma Nanda | Called the destroyer of all the Kshatriyas
+-329 -322 Dhana Nanda | Overthrown by Chandragupta
+# Mauryan Empire | Pataliputra | The first state to cover most of the subcontinent.
+-322 -297 Chandragupta Maurya | Took the Punjab back from Alexander's successors
+-297 -273 Bindusara | Pushed the empire into the Deccan
+-268 -232 Ashoka | Turned to Buddhism after the Kalinga war and carved edicts across India
+-232 -224 Dasharatha | Ashoka's grandson, who gave caves to the Ajivikas
+-195 -187 Brihadratha | The last Maurya, killed at a parade by his own general
+# Shunga and Kanva kings | Pataliputra and Vidisha | Brahmin dynasties of the Ganga plain.
+-187 -151 Pushyamitra Shunga | The general who killed the last Maurya
+-151 -141 Agnimitra | Hero of a play by Kalidasa
+-75 -66 Vasudeva Kanva | Founder of the short Kanva line
+# Indo-Greek kings | Sagala, in the Punjab | Greeks from Bactria who ruled the north-west.
+-200 -180 Demetrius I | Crossed the Hindu Kush into India
+-155 -130 Menander I | Known as Milinda in a Buddhist book of questions
+-115 -95 Antialcidas | His envoy Heliodorus raised a pillar to Vasudeva at Vidisha
+# Satavahanas | Pratishthana, today's Paithan | Lords of the Deccan and its trade with Rome.
+-70 -60 Simuka | Founder. Some scholars place him far earlier
+-50 -25 Satakarni I | Performed the horse sacrifice twice
+60 85 Hala | Said to have collected the Gatha Sattasai love poems
+86 110 Gautamiputra Satakarni | Beat the Western Satraps. His mother's inscription survives at Nashik
+152 181 Yajna Sri Satakarni | Put ships on his coins
+# Kalinga | Near Bhubaneswar | The land Ashoka fought for.
+-50 -30 Kharavela | His life story is cut year by year into the Hathigumpha cave
+# Western Satraps | Ujjain | Shakas who ruled Gujarat and Malwa for three centuries.
+78 130 Chashtana | Founder of the line at Ujjain. The Shaka era begins in 78
+130 150 Rudradaman I | Left the first long inscription in Sanskrit, at Junagadh
+# Kushan Empire | Purushapura and Mathura | From the Oxus to the Ganga. It carried Buddhism to China.
+30 80 Kujula Kadphises | United the five Yuezhi tribes
+95 127 Vima Kadphises | Issued India's first great gold coinage
+127 150 Kanishka I | Patron of the fourth Buddhist council
+155 190 Huvishka | His coins show Greek, Iranian and Indian gods
+190 225 Vasudeva I | The last of the great Kushans
+# Sangam kings of the south | Madurai, Uraiyur and Vanchi | Known from Tamil poems, so their dates are loose.
+150 180 Karikala Chola | Built the Kallanai dam on the Kaveri, still in use
+180 220 Senguttuvan Chera | Hero of the Silappatikaram epic
+210 230 Nedunjeliyan II Pandya | Won the battle of Talaiyalanganam as a young man
+# Gupta Empire | Pataliputra | An age of plays, temples, zero and steel.
+319 335 Chandragupta I | The Gupta era counts from his coronation
+335 375 Samudragupta | A pillar at Prayagraj lists the kings he defeated
+375 415 Chandragupta II Vikramaditya | Took Gujarat and its ports. Faxian visited in his time
+415 455 Kumaragupta I | Founded Nalanda
+455 467 Skandagupta | Held off the first Hunas
+# Vakatakas | Nandivardhana and Vatsagulma | Partners of the Guptas in the Deccan.
+335 360 Prithvisena I | Ruled Vidarbha for a generation
+385 405 Prabhavatigupta, regent | A Gupta princess who ruled for her sons
+475 500 Harishena | The finest caves at Ajanta were cut in his reign
+# Hunas | Sakala, today's Sialkot | Central Asian cavalry who broke the Gupta state.
+500 515 Toramana | Reached as far as Eran in Madhya Pradesh
+515 540 Mihirakula | Defeated by Yashodharman of Malwa in 528
+# Pushyabhutis | Kannauj | One great reign.
+606 647 Harsha | Wrote three plays. Xuanzang lived at his court
+# Pallavas | Kanchipuram | The first masters of stone building in the Tamil country.
+600 630 Mahendravarman I | King, engineer and author of a comedy
+630 668 Narasimhavarman I | Took Badami, and built at Mamallapuram
+700 728 Narasimhavarman II | Built the Shore Temple and the Kailasanatha
+# Chalukyas of Badami | Badami | The Deccan's answer to Harsha.
+543 566 Pulakeshin I | Fortified Badami
+610 642 Pulakeshin II | Stopped Harsha at the Narmada
+655 680 Vikramaditya I | Won Badami back from the Pallavas
+733 744 Vikramaditya II | His two queens built the great temples at Pattadakal
+# Karkotas of Kashmir | Parihaspora | When Kashmir was a great power.
+625 661 Durlabhavardhana | Founder of the line
+724 760 Lalitaditya Muktapida | Built the sun temple at Martand
+# Rashtrakutas | Manyakheta, today's Malkhed | Lords of the Deccan who three times took Kannauj.
+735 756 Dantidurga | Broke the Chalukyas
+756 774 Krishna I | Had the Kailasa temple at Ellora cut from one hill
+780 793 Dhruva | Marched to the Ganga
+793 814 Govinda III | Campaigned from Kannauj to Kanchi
+814 878 Amoghavarsha | Wrote on poetics in Kannada and ruled for 64 years
+939 967 Krishna III | Beat the Cholas at Takkolam
+# Palas of Bengal | Bengal and Bihar | The last great Buddhist dynasty of India.
+750 770 Gopala | Chosen as king to end years of chaos
+770 810 Dharmapala | Founded Vikramashila university
+810 850 Devapala | Received an embassy from Sumatra
+988 1038 Mahipala I | Revived the kingdom
+1077 1130 Ramapala | Won north Bengal back from rebels
+# Gurjara-Pratiharas | Kannauj | They held the north-west against the Arabs of Sindh.
+730 760 Nagabhata I | Turned back the Arab advance
+805 833 Nagabhata II | Took Kannauj
+836 885 Mihira Bhoja | An Arab visitor called his cavalry the best in India
+885 910 Mahendrapala I | Patron of the playwright Rajashekhara
+# Chola Empire | Thanjavur and Gangaikonda Cholapuram | A navy, a civil service and bronze gods.
+848 871 Vijayalaya | Took Thanjavur
+907 955 Parantaka I | Conquered Madurai. His Uttaramerur inscription sets rules for village elections
+985 1014 Rajaraja I | Built the Brihadisvara temple
+1014 1044 Rajendra I | Reached the Ganga, and raided Srivijaya across the sea
+1070 1122 Kulottunga I | Joined the Chola and Eastern Chalukya crowns
+1216 1256 Rajaraja III | Saw the empire shrink
+1246 1279 Rajendra III | The last Chola
+# Western Chalukyas | Kalyani | Rivals of the Cholas for a century.
+973 997 Tailapa II | Ended the Rashtrakutas
+1042 1068 Someshvara I | Moved the capital to Kalyani
+1076 1126 Vikramaditya VI | The law book Mitakshara was written at his court
+# Rajput and northern kings | Ajmer, Dhar, Khajuraho and Kannauj | Many courts, often at war with one another.
+950 999 Dhanga Chandela | Built the Vishvanatha temple at Khajuraho
+1010 1055 Bhoja Paramara | Scholar king of Dhar, and founder of Bhojpur
+1003 1035 Vidyadhara Chandela | Held off Mahmud of Ghazni
+1114 1155 Govindachandra Gahadavala | Last great king of Kannauj
+1094 1143 Jayasimha Siddharaja | Made Gujarat rich
+1143 1172 Kumarapala | The Jain king of Gujarat
+1178 1192 Prithviraj Chauhan | Beat Muhammad of Ghor in 1191 and lost to him in 1192
+# Kings of the later south | Dwarasamudra, Warangal, Devagiri, Puri and Madurai | Neighbours who shared out the Chola lands.
+1108 1152 Vishnuvardhana Hoysala | Built the Belur temple
+1173 1220 Ballala II Hoysala | Made the Hoysalas an empire
+1199 1262 Ganapati Deva Kakatiya | United the Telugu country
+1262 1289 Rudrama Devi Kakatiya | One of the few women to rule in her own name
+1289 1323 Prataparudra Kakatiya | Fell to the army of Delhi
+1200 1247 Singhana Yadava | Devagiri at its height
+1238 1264 Narasimhadeva I Eastern Ganga | Built the sun temple at Konark
+1268 1308 Maravarman Kulasekhara Pandya | Marco Polo saw his ports
+# Ahom kingdom | Charaideo, Garhgaon and Rangpur | Six hundred years in the Brahmaputra valley.
+1228 1268 Sukaphaa | Crossed the Patkai hills and founded the kingdom
+1497 1539 Suhungmung | First to take a Hindu title
+1603 1641 Pratap Singha | Organised the paik labour system
+1663 1670 Chakradhwaj Singha | Sent Lachit Borphukan against the Mughals
+1696 1714 Rudra Singha | The kingdom at its widest
+# Delhi Sultanate: Mamluks | Delhi | Former slave soldiers who founded a state.
+1206 1210 Qutb ud-Din Aibak | Began the Qutub Minar
+1211 1236 Iltutmish | Made Delhi the capital and issued the silver tanka
+1236 1240 Razia | The only woman to rule Delhi as sultan
+1266 1287 Balban | Held the Mongol frontier
+# Delhi Sultanate: Khaljis | Delhi | Thirty years of conquest.
+1290 1296 Jalal ud-Din Khalji | Murdered by his nephew
+1296 1316 Alauddin Khalji | Fixed market prices, beat back the Mongols and raided the far south
+# Delhi Sultanate: Tughlaqs | Tughlaqabad and Delhi | The Sultanate at its widest, and its collapse.
+1320 1325 Ghiyas ud-Din Tughlaq | Built Tughlaqabad
+1325 1351 Muhammad bin Tughlaq | Moved the capital to Daulatabad, and issued token money that failed
+1351 1388 Firuz Shah Tughlaq | Canals, hospitals and new towns
+1394 1413 Nasir ud-Din Mahmud | Timur sacked Delhi in 1398
+# Delhi Sultanate: Sayyids and Lodis | Delhi and Agra | A small kingdom that grew again.
+1414 1421 Khizr Khan | Ruled as Timur's deputy
+1451 1489 Bahlul Lodi | The first Afghan sultan
+1489 1517 Sikandar Lodi | Founded Agra
+1517 1526 Ibrahim Lodi | Killed at Panipat
+# Vijayanagara Empire | Hampi | Two centuries of wealth on the Tungabhadra.
+1336 1356 Harihara I | Founded the city with his brother Bukka
+1356 1377 Bukka Raya I | Took Madurai
+1424 1446 Deva Raya II | A Persian envoy was amazed by his capital
+1509 1529 Krishnadevaraya | Poet, builder and the empire's greatest general
+1542 1565 Aliya Rama Raya | Killed at Talikota, after which Hampi was destroyed
+# Deccan and regional sultans | Gulbarga, Bijapur, Golconda, Mandu, Ahmedabad and Srinagar | Courts that built as well as they fought.
+1347 1358 Alauddin Bahman Shah | Broke away from Delhi
+1411 1442 Ahmad Shah I of Gujarat | Founded Ahmedabad
+1420 1470 Zain-ul-Abidin of Kashmir | Brought papermaking and carpet weaving
+1436 1469 Mahmud Khalji I of Malwa | Mandu's finest years
+1458 1511 Mahmud Begada of Gujarat | Took Champaner and Junagadh
+1494 1519 Alauddin Husain Shah of Bengal | Patron of Bengali poetry
+1580 1612 Muhammad Quli Qutb Shah | Founded Hyderabad and built the Charminar
+1580 1627 Ibrahim Adil Shah II | Musician king of Bijapur
+1600 1626 Malik Ambar, regent | Born in Ethiopia and sold as a slave, he held the Mughals out of Ahmadnagar
+# Mewar | Chittor and Udaipur | The Rajput house that held out longest.
+1302 1303 Ratnasimha | Lost Chittor to Alauddin Khalji
+1433 1468 Rana Kumbha | Built Kumbhalgarh and many other forts
+1508 1528 Rana Sanga | Fought Babur at Khanwa
+1572 1597 Maharana Pratap | Never gave in to Akbar after Haldighati
+# Mughal Empire | Agra, Fatehpur Sikri, Lahore and Delhi | The richest state of its age.
+1526 1530 Babur | Won at Panipat and wrote his own life
+1530 1540 Humayun | Lost the empire, and came back in 1555
+1556 1605 Akbar | Ended the tax on pilgrims and the jizya, and doubled the empire
+1605 1627 Jahangir | Painter's patron. Nur Jahan ruled beside him
+1628 1658 Shah Jahan | Built the Taj Mahal and the Red Fort
+1658 1707 Aurangzeb | The empire at its widest, worn out by war in the Deccan
+1707 1712 Bahadur Shah I | Made peace with Rajputs and Marathas
+1719 1748 Muhammad Shah | Nadir Shah carried off the Peacock Throne in 1739
+1759 1806 Shah Alam II | Gave the Company the revenues of Bengal
+1837 1857 Bahadur Shah Zafar | Poet and last emperor, exiled to Rangoon
+# Sur Empire | Sasaram and Delhi | Fifteen years that shaped the next two centuries.
+1540 1545 Sher Shah Suri | Rebuilt the Grand Trunk Road and issued the first rupee
+1545 1554 Islam Shah Suri | Kept his father's system running
+# Maratha kingdom and Peshwas | Raigad, Satara and Pune | From a hill state to masters of half of India.
+1674 1680 Shivaji | Crowned at Raigad, with a navy and a council of eight ministers
+1681 1689 Sambhaji | Fought on every front and was executed by Aurangzeb
+1689 1700 Rajaram | Held out at Gingee
+1700 1708 Tarabai, regent | Led the war against Aurangzeb
+1708 1749 Shahu | Handed power to the Peshwas
+1720 1740 Bajirao I, Peshwa | Carried Maratha power to the gates of Delhi
+1740 1761 Balaji Baji Rao, Peshwa | Died weeks after the defeat at Panipat
+1761 1772 Madhavrao I, Peshwa | Rebuilt Maratha power
+1796 1818 Bajirao II, Peshwa | The last Peshwa
+# Maratha houses | Indore, Gwalior, Baroda and Nagpur | Generals who became kings.
+1767 1795 Ahilyabai Holkar | Rebuilt temples from Kashi to Somnath
+1768 1794 Mahadji Scindia | Put the Mughal emperor back on his throne
+1875 1939 Sayajirao Gaekwad III | Made primary schooling free and compulsory in Baroda
+# Mysore | Srirangapatna and Mysuru | Wodeyars, and the sultans between them.
+1638 1659 Kanthirava Narasaraja I | Issued his own gold coins from Srirangapatna
+1761 1782 Haidar Ali | Soldier who took over the state
+1782 1799 Tipu Sultan | Rocket maker, killed defending his capital
+1902 1940 Krishnaraja Wodeyar IV | Gandhi called him a royal saint
+# Sikh Empire | Lahore | One ruler held it together.
+1801 1839 Ranjit Singh | Took Kashmir and Peshawar, and gilded the Golden Temple
+1843 1849 Duleep Singh | A child king who lost the Koh-i-Noor and the Punjab
+# Travancore | Padmanabhapuram and Thiruvananthapuram | A coast that beat a European army.
+1729 1758 Marthanda Varma | Defeated the Dutch at Colachel
+1758 1798 Dharma Raja | Sheltered refugees from Tipu
+1829 1846 Swathi Thirunal | Composer king
+1931 1949 Chithira Thirunal | Opened the state's temples to every caste in 1936
+# Princely states | Hyderabad, Jaipur, Jhansi and Kashmir | More than 560 of them were left in 1947.
+1724 1748 Nizam-ul-Mulk Asaf Jah I | First Nizam of Hyderabad
+1699 1743 Jai Singh II | Planned Jaipur and built five observatories
+1853 1858 Rani Lakshmibai of Jhansi | Died fighting at Gwalior
+1846 1857 Gulab Singh | First maharaja of Jammu and Kashmir
+1911 1948 Mir Osman Ali Khan | Last Nizam, and once called the richest man in the world

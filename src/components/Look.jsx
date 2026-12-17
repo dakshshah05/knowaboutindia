@@ -8,7 +8,7 @@ export const still = (id, size = 'hq') => `https://i.ytimg.com/vi/${id}/${size}d
 // A 360° film. It loads from YouTube only once someone presses play.
 export function Look({ view, playing, onPlay }) {
   const start = () => {
-    pause();
+    pause(false);
     onPlay();
   };
   return (
@@ -52,7 +52,7 @@ export default function LookAround({ code }) {
   const [view, setView] = useState(views[0]);
   const [playing, setPlaying] = useState(false);
   const pick = (v) => {
-    pause();
+    pause(false);
     setView(v);
     setPlaying(true);
   };

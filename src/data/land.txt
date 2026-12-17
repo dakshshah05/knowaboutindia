@@ -1,0 +1,44 @@
+// "group | name | states, main ones first | about". Groups: soil, crop, mineral. Output ranks move a little each year.
+soil | Alluvial | UP,BR,PB,HR,WB,AS,DL,CH | Laid down by the Indus, Ganga and Brahmaputra, and by the deltas of the east coast. About 40% of the country. Wheat, rice and sugar cane.
+soil | Black, or regur | MH,MP,GJ,TG,KA,DN | Weathered from lava that covered the Deccan 66 million years ago. It holds water and cracks in summer. Cotton and soybean.
+soil | Red and yellow | TN,CT,OR,JH,KA,AP,TG,PY | Old granite turned to iron-red soil under little rain. Millets, pulses and groundnut.
+soil | Laterite | KL,GA,ML,KA,TN,DD | Leached by heavy rain and baked hard. Cut into bricks on the west coast. Cashew, tea and rubber.
+soil | Desert | RJ,GJ | Wind-blown sand with salt and little humus. The Indira Gandhi Canal turned part of it green.
+soil | Mountain and forest | JK,LA,HP,UT,SK,AR,NL,MZ,MN,TR,AN | Thin on the slopes, rich in the valley floors. Apples, saffron, walnuts and cardamom.
+soil | Saline and alkaline | GJ,HR,UP,WB | White crusts in the Rann, and fields spoiled by too much canal water.
+soil | Peaty and marshy | KL,WB | Black, wet and sour. The Kuttanad rice fields lie below sea level.
+soil | Coral sand | LD | Broken coral and shells on low islands. Coconut palms and little else.
+crop | Rice | TG,UP,WB,PB,OR,CT,TN,AP,BR,AS | Planted as the monsoon arrives. India grows more than a quarter of the world's rice and sells the most abroad.
+crop | Wheat | UP,MP,PB,HR,RJ,BR | Sown in November, cut in April. The Green Revolution of the 1960s began in these fields.
+crop | Millets | RJ,KA,MH,UP,HR,GJ | Bajra, jowar and ragi have been grown here for thousands of years, and need little water.
+crop | Pulses | MP,RJ,MH,UP,KA | Chickpea, tur, moong and urad. India grows and eats more than any other country.
+crop | Sugar cane | UP,MH,KA,TN,BR | Sugar was first made into crystals in India, and the word comes from Sanskrit sharkara.
+crop | Cotton | GJ,MH,TG,RJ,KA | Spun and woven in the Indus cities more than 4,000 years ago.
+crop | Jute | WB,BR,AS | The golden fibre of the Ganga delta, needing warm rain and standing water.
+crop | Tea | AS,WB,TN,KL,TR | Wild in Assam, and planted by the British from the 1830s.
+crop | Coffee | KA,KL,TN,AP | Said to have been carried to Chikkamagaluru in the 1600s by the pilgrim Baba Budan, as seven beans.
+crop | Spices | KL,MP,GJ,RJ,AP,TG,KA | Pepper brought Rome, Arabia and Portugal to Kerala. Garlic, cumin, chilli and turmeric lead today.
+crop | Coconut | KL,KA,TN,AP,LD,AN | Coir, oil and toddy from one tree.
+crop | Rubber | KL,TR,AS,KA | Kerala grows most of it, with Tripura second.
+crop | Groundnut | GJ,RJ,TN,AP,KA | Came from South America and became Gujarat's cooking oil.
+crop | Soybean | MP,MH,RJ | The black soil's summer crop since the 1970s.
+crop | Mustard | RJ,MP,HR,UP,WB | Yellow fields in January, and the sharp oil of the north and east.
+crop | Apples and saffron | JK,HP,UT | Pampore's saffron is picked before sunrise in late October.
+crop | Mango | UP,AP,BR,KA,TG,GJ | India grows close to half the world's mangoes: Alphonso, Dasheri, Langra, Banganapalle.
+crop | Silk | KA,AP,AS,TN,WB,JK | Mulberry in the south, and golden muga silk from Assam.
+mineral | Coal | OR,CT,JH,MP,TG,MH,WB | Jharia, Raniganj, Korba and Talcher. Mined since 1774 and still the source of most electricity.
+mineral | Iron ore | OR,CT,KA,JH,GA | Bailadila, Keonjhar and Ballari. The iron pillar in Delhi has stood for 1,600 years.
+mineral | Bauxite | OR,JH,GJ,MH,CT | Flat hilltops of aluminium ore in Koraput and Kalahandi.
+mineral | Manganese | MP,MH,OR,KA | Balaghat in Madhya Pradesh has the country's largest manganese mine.
+mineral | Copper | RJ,MP,JH | The Khetri belt was worked more than 3,000 years ago. Malanjkhand is the largest mine now.
+mineral | Zinc and lead | RJ | Zawar distilled zinc centuries before Europe did. Rampura Agucha is among the world's largest zinc mines.
+mineral | Gold | KA,JH,AP | Kolar went down 3.2 km and closed in 2001. Hutti still works.
+mineral | Diamonds | MP,AP | Almost the world's only source until the 1700s. Golconda sold the Koh-i-Noor. Panna still has a mine.
+mineral | Mica | AP,RJ,JH,BR | Koderma was once the mica capital of the world.
+mineral | Limestone | RJ,MP,AP,CT,KA,ML | Cement, and the caves of Meghalaya.
+mineral | Marble | RJ,MP,GJ | Makrana's quarries gave the Taj Mahal its stone.
+mineral | Oil and gas | AS,RJ,GJ,MH,TR,AP | Digboi struck oil in 1889. Mumbai High lies about 160 km out at sea.
+mineral | Uranium | JH,AP,ML | The Jaduguda mine opened in 1967.
+mineral | Thorium sands | KL,TN,OR,AP | Monazite in the dark beaches of Chavara and Manavalakurichi.
+mineral | Salt | GJ,TN,RJ | Gujarat makes about four-fifths of it, much of it near the Rann.
+mineral | Chromite | OR | Sukinda valley holds nearly all of India's chromite.

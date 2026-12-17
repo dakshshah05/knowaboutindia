@@ -59,7 +59,7 @@ export function aim(l, p, night) {
 /* The state itself: real elevation, cut out along its border */
 const LUSH = ['KL', 'GA', 'AS', 'ML', 'MN', 'MZ', 'TR', 'NL', 'AR', 'SK', 'AN', 'LD', 'WB', 'DN'];
 const DRY = ['RJ', 'GJ', 'DD'];
-const PLAIN = ['UP', 'BR', 'PB', 'HR', 'DL', 'CH', 'UT', 'HP', 'JK'];
+const PLAIN = ['UP', 'BR', 'PB', 'HR', 'DL', 'CH', 'UT', 'HP', 'JK', 'LA', 'IN'];
 const ramp = (code) => {
   const low = LUSH.includes(code) ? ['#8ecb86', '#4f9f68'] : DRY.includes(code) ? ['#f0cf93', '#d9a05f'] : PLAIN.includes(code) ? ['#c8d68a', '#8fb56a'] : ['#dcc98a', '#b79a5c'];
   return [[0, low[0]], [350, low[1]], [1300, '#a9895c'], [2800, '#94786c'], [4200, '#b9b0bd'], [5200, '#ffffff'], [9000, '#ffffff']].map(([h, c]) => [h, new THREE.Color(c)]);
@@ -102,10 +102,8 @@ export async function makeLand(code, map, top, url) {
     const q = j * nx + i;
     return ((e[q] * (1 - a) + e[q + 1] * a) * (1 - b) + (e[q + nx] * (1 - a) + e[q + nx + 1] * a) * b) * tall;
   };
-  const place = (lat, lon) => {
-    const [mx, my] = toMap(lat, lon);
-    return [(mx - x0) * k - W / 2, (my - y0) * k - H / 2];
-  };
+  const fromMap = (mx, my) => [(mx - x0) * k - W / 2, (my - y0) * k - H / 2];
+  const place = (lat, lon) => fromMap(...toMap(lat, lon));
 
   const geo = new THREE.PlaneGeometry(W, H, nx - 1, ny - 1).rotateX(-Math.PI / 2);
   const pos = geo.attributes.position;
@@ -197,7 +195,7 @@ export async function makeLand(code, map, top, url) {
   const rings = new THREE.Mesh(new THREE.PlaneGeometry(W + big, H + big).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: halo, transparent: true, depthWrite: false, opacity: 0.7 }));
   rings.position.y = deep + 0.03;
   group.add(rings);
-  return { group, at, place, W, H, deep, rings };
+  return { group, at, place, fromMap, W, H, deep, rings };
 }
 
 /* One scene on a round plinth */

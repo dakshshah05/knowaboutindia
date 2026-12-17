@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react';
 import IndiaMap from '../components/IndiaMap.jsx';
 import StateSearch from '../components/StateSearch.jsx';
@@ -11,6 +11,16 @@ import { RANGE, colourFor, rampCss } from '../lib/colour.js';
 import { useTheme, useTitle } from '../lib/hooks.js';
 
 const YEARS = [1901, 1911, 1921, 1931, 1941, 1951, 1961, 1971, 1981, 1991, 2001, 2011, 2023];
+const ASKED = [
+  ['/borders?year=-250', 'How big was Ashoka’s empire?', 'Watch the borders move over 4,600 years'],
+  ['/land', 'What does the Himalaya look like from above?', 'Fly along rivers and mountains in 3D'],
+  ['/politics', 'Who won in 1952, and in 2024?', 'Every general election since the first'],
+  ['/land?tab=rain', 'When does the monsoon reach Mumbai?', 'Rain across India, month by month'],
+  ['/culture', 'What does one sentence look like in 17 languages?', 'Languages, festivals, crafts, food and dance'],
+  ['/journeys', 'Where did the Buddha walk?', 'Old journeys and famous trains, stop by stop'],
+  ['/land?tab=drift', 'Was India once joined to Africa?', 'Follow the plate for 200 million years'],
+  ['/places', 'What is near my village?', 'Nearly 120,000 places to search'],
+];
 const SHOWN = ['pop', 'density', 'lit', 'sex'];
 
 export default function Home() {
@@ -168,9 +178,16 @@ export default function Home() {
       </section>
 
       <section className="gallery">
-        <h2>Thirty-six places to start</h2>
+        <h2>Thirty-seven places to start</h2>
         <p>Drag to spin the globe. Click a photograph to open its state.</p>
         <Dome />
+      </section>
+
+      <section className="explore" aria-labelledby="ex-h">
+        <h2 id="ex-h">Or start from a question</h2>
+        <ul>
+          {ASKED.map(([to, q, a]) => <li key={to + q}><Link to={to}><b>{q}</b><span>{a}</span></Link></li>)}
+        </ul>
       </section>
     </>
   );

@@ -1,0 +1,119 @@
+// "# name | years | colour | about", then "lat,lon | place | what happened".
+# The Buddha's walk | 563 to 483 BCE | #f0a21c | Forty-five years of teaching on foot across the Ganga plain. The dates are the traditional ones.
+27.47,83.28 | Lumbini | Born in a garden, in today's Nepal
+27.58,83.05 | Kapilavastu | Grew up as a prince, then left at 29
+25.03,85.42 | Rajgir | Studied here, and met king Bimbisara
+24.70,84.99 | Bodh Gaya | Woke to the truth under a pipal tree at 35
+25.38,83.02 | Sarnath | Gave his first sermon to five companions
+27.52,82.05 | Shravasti | Spent more than twenty rainy seasons here
+25.99,85.13 | Vaishali | Let women join the order
+26.74,83.89 | Kushinagar | Died between two sal trees at 80
+# The Uttarapatha | from 500 BCE | #d8452f | The northern road. The Mauryas ran it, Sher Shah rebuilt it and the British called it the Grand Trunk Road.
+34.00,71.55 | Peshawar | Gate to the Khyber Pass
+33.75,72.83 | Taxila | A city of teachers and traders
+31.58,74.32 | Lahore | Mughal capital
+31.63,74.87 | Amritsar | City of the Golden Temple
+29.97,76.85 | Kurukshetra | Field of the Mahabharata
+28.65,77.23 | Delhi | Capital many times over
+27.18,78.02 | Agra | Akbar's capital
+26.45,80.33 | Kanpur | Company garrison town
+25.44,81.85 | Prayagraj | Where the rivers meet
+25.32,83.01 | Varanasi | City of Shiva
+25.61,85.14 | Patna | Mauryan Pataliputra
+22.57,88.36 | Kolkata | The British end of the road
+22.36,91.78 | Chittagong | Its old eastern port
+# The Dakshinapatha | from 500 BCE | #8a5cf0 | The southern road, which carried ideas and cotton between the Ganga and the Deccan.
+25.32,83.01 | Varanasi | Start, on the Ganga
+24.45,80.87 | Bharhut | A stupa paid for by many donors
+23.53,77.81 | Vidisha | Ashoka's wife Devi came from here
+23.18,75.78 | Ujjain | Where Indian astronomers drew their zero meridian
+22.24,76.15 | Omkareshwar | Crossing of the Narmada
+20.55,75.70 | Ajanta | Monks and traders shared this valley
+19.48,75.38 | Paithan | Satavahana capital
+16.57,80.36 | Amaravati | Stupas beside the Krishna
+# Ships to Rome | 100 BCE to 300 CE | #1f8fd0 | Once Greek sailors learned the monsoon, pepper, cotton and ivory left these ports for Egypt.
+21.70,72.97 | Bharuch | Barygaza, where pilots met each ship
+19.41,72.80 | Sopara | Port of the Satavahanas
+15.90,73.46 | Konkan coast | Pirates, Pliny warned
+10.15,76.20 | Muziris | Pepper for gold. Probably today's Pattanam
+8.08,77.55 | Kanyakumari | Round the cape
+8.63,78.07 | Korkai | Pearls
+11.89,79.82 | Arikamedu | Roman wine jars have been dug up here
+16.18,81.14 | Masulipatnam coast | Fine cotton cloth
+22.28,87.92 | Tamralipti | Port of the Ganga
+# Faxian | 399 to 412 | #2f9d6a | A monk in his sixties who walked from China to copy the rules of his order.
+34.00,71.55 | Peshawar | Saw Kanishka's great stupa
+27.49,77.67 | Mathura | Praised a country without harsh punishments
+27.05,79.92 | Kannauj | On the Ganga
+27.52,82.05 | Shravasti | Already nearly empty
+24.70,84.99 | Bodh Gaya | Deep in forest
+25.61,85.14 | Pataliputra | Stayed three years learning Sanskrit
+22.28,87.92 | Tamralipti | Two years copying books, then home by sea
+# Xuanzang | 630 to 643 | #e0568f | He left China without permission and went home with 657 books. His notes led archaeologists to lost cities.
+34.09,74.81 | Srinagar | Studied for two years
+31.33,75.58 | Jalandhar | Into the plains
+27.05,79.92 | Kannauj | Guest of king Harsha
+25.44,81.85 | Prayag | Saw Harsha give away his treasure
+25.13,85.44 | Nalanda | Studied and taught here
+26.18,91.75 | Kamarupa | Guest of king Bhaskaravarman in Assam
+22.28,87.92 | Tamralipti | Wished to sail to Lanka
+16.57,80.36 | Amaravati | Monasteries in the Andhra country
+12.84,79.70 | Kanchipuram | Furthest south
+20.55,75.70 | Ajanta | Described its cave monasteries
+21.52,70.46 | Saurashtra | Then north by Sindh
+# Adi Shankara | around 800 | #c77a3a | He is said to have died at 32, after debating his way round India and leaving a monastery in each corner.
+10.17,76.44 | Kalady | Born in Kerala
+22.24,76.15 | Omkareshwar | Found his teacher
+25.32,83.01 | Varanasi | Wrote his commentaries
+13.42,75.25 | Sringeri | Monastery of the south
+22.24,68.97 | Dwarka | Monastery of the west
+30.56,79.56 | Joshimath | Monastery of the north
+19.81,85.83 | Puri | Monastery of the east
+34.09,74.81 | Srinagar | A temple on the hill carries his name
+30.73,79.07 | Kedarnath | Where tradition says he died
+# Vasco da Gama | 1497 to 1498 | #d8452f | The first ships from Europe round Africa.
+11.40,71.50 | Open sea | Twenty-three days from Malindi with a local pilot
+11.38,75.72 | Kappad | Anchored on 20 May 1498
+11.25,75.77 | Calicut | The Zamorin's men laughed at his gifts
+14.75,74.11 | Anjediva | Repaired his ships before sailing home
+# Shivaji's escape from Agra | 1666 | #f07f1c | Held by Aurangzeb, he slipped out in August, some say in a basket of sweets. The way home is partly legend.
+27.18,78.02 | Agra | Under guard
+27.49,77.67 | Mathura | Left his son in safe hands
+25.44,81.85 | Prayagraj | East, when the guards looked south
+25.32,83.01 | Varanasi | Among the pilgrims
+21.15,79.08 | Through Gondwana | Forest paths
+18.25,73.44 | Raigad | Home by late autumn
+# Dandi March | 12 March to 6 April 1930 | #2f9d6a | Seventy-eight people left with Gandhi and tens of thousands arrived. They walked 385 km to make salt.
+23.06,72.58 | Sabarmati Ashram | Set out at half past six in the morning
+22.75,72.68 | Kheda | Village heads resigned from government jobs
+22.56,72.95 | Anand | A day of rest
+21.70,72.97 | Bharuch | Crossed the Narmada
+21.17,72.83 | Surat | A vast crowd
+20.95,72.93 | Navsari | Last nights on the road
+20.89,72.80 | Dandi | Picked up a handful of salt
+# Subhas Bose and the INA | 1943 to 1944 | #3b6fd8 | The army that marched from Burma with the Japanese and raised a flag on Indian soil.
+11.67,92.74 | Port Blair | Bose raised the flag here on 30 December 1943
+24.50,93.77 | Moirang | Flag raised on 14 April 1944
+24.82,93.94 | Imphal | Besieged until July
+25.67,94.11 | Kohima | The tide turned here in 1944
+# The wool road to Yarkand | until 1949 | #7a8f2a | Caravans took about two months over high passes, with shawl wool, silk and tea.
+34.09,74.81 | Srinagar | Shawls finished here
+34.28,75.47 | Zoji La | The first pass
+34.56,76.13 | Kargil | Halfway house to Leh, Skardu and Srinagar
+34.16,77.58 | Leh | A bazaar where four roads met
+34.68,77.57 | Nubra | Fodder for the animals
+35.51,77.82 | Karakoram Pass | 5,540 metres, marked by bones
+# The first railways | 1853 to 1870 | #57518f | The first passenger train took 14 carriages 34 km from Bombay to Thane. By 1870 you could cross the country.
+18.94,72.84 | Bombay | 3.35 in the afternoon on 16 April 1853, with a 21-gun salute
+19.19,72.98 | Thane | Fifty-seven minutes later
+19.70,73.55 | Thal Ghat | Climbed the Western Ghats in 1865
+21.05,75.79 | Bhusawal | Railway town
+23.17,79.95 | Jabalpur | Where the lines from east and west met in March 1870
+25.44,81.85 | Allahabad | Bridge over the Yamuna, 1865
+25.58,85.10 | Patna | East Indian Railway
+22.58,88.34 | Howrah | First train to Hooghly, 15 August 1854
+# The four dhams | today | #b04fc4 | Four temples at four corners of India. Pilgrims visit them in a circle.
+30.74,79.49 | Badrinath | North
+19.81,85.83 | Puri | East
+9.29,79.32 | Rameswaram | South
+22.24,68.97 | Dwarka | West

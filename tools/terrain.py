@@ -1,7 +1,7 @@
 """Builds one small height map per state from the open Terrain Tiles dataset.
 
 Writes public/terrain/<CODE>.png (8-bit, square-root scaled) and src/data/terrain.json
-with the highest point in metres. Run: python tools/terrain.py
+with the highest point in metres. Run: python tools/terrain.py [CODE...]
 """
 import io, json, math, os, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -11,7 +11,6 @@ from PIL import Image
 K, LON0, LAT0 = 20.9387, 68.18401, 37.084109  # the map outline is plain Mercator
 merc = lambda lat: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)))
 unmerc = lambda y: math.degrees(2 * math.atan(math.exp(math.radians(y))) - math.pi / 2)
-SIZE = 200
 URL = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{}/{}/{}.png'
 
 def tile(a):
@@ -23,9 +22,17 @@ def tile(a):
     raise err
 
 maps = json.load(open('src/data/map.json', encoding='utf8'))
+boxes = [m['b'] for m in maps.values()]
+x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
+# The whole country too, for the Land page.
+maps['IN'] = {'b': [x0, y0, max(b[0] + b[2] for b in boxes) - x0, max(b[1] + b[3] for b in boxes) - y0]}
 os.makedirs('public/terrain', exist_ok=True)
-out = {}
+only = sys.argv[1:]
+out = json.load(open('src/data/terrain.json')) if only else {}
 for code, m in maps.items():
+    if only and code not in only:
+        continue
+    SIZE = 420 if code == 'IN' else 200
     x, y, w, h = m['b']
     pad = max(w, h) * 0.02
     x, y, w, h = x - pad, y - pad, w + 2 * pad, h + 2 * pad

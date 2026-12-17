@@ -1,0 +1,83 @@
+// "month | name | states (IN means all over India) | 2027 date if it is a central holiday | text". Months are when it usually falls.
+1 | Makar Sankranti | GJ,MH,RJ,UP,BR,KA | | The sun turns north. Kites fill the sky over Ahmedabad and Jaipur, and people share sesame sweets.
+1 | Pongal | TN,PY | | Four days of thanks for the harvest. New rice is boiled until it spills over the pot.
+1 | Lohri | PB,HR,HP,JK | | Bonfires on a cold January night, with popcorn and songs about Dulla Bhatti.
+1 | Magh Bihu | AS | | Feasts through the night in huts of bamboo and leaves, which are burned at dawn.
+1 | Republic Day | IN,DL | 26 January | The Constitution came into force on this day in 1950. The parade goes down Kartavya Path.
+1 | Bikaner Camel Festival | RJ | | Camels are clipped in patterns, raced and danced.
+2 | Vasant Panchami | WB,BR,OR,UP | | Saraswati's day. Students put their books before her and people wear yellow.
+2 | Maha Shivaratri | IN,UP,UT,KA,MP | | A night of fasting and waking for Shiva. Varanasi and Ujjain are full.
+2 | Losar | SK,AR,HP,LA | | New year in the Himalaya, with butter lamps and masked dances. Ladakh keeps it in December.
+2 | Surajkund Mela | HR | | Two weeks of weavers, potters and dancers from every state.
+2 | Khajuraho Dance Festival | MP | | Classical dancers perform with the old temples behind them.
+2 | Goa Carnival | GA | | Four days of floats and music before Lent, led by King Momo.
+3 | Holi | IN,UP,RJ,MP,BR | 23 March | Colour, water and a bonfire the night before. In Barsana the women beat the men with sticks.
+3 | Hola Mohalla | PB | | Sikh warriors show riding and swordplay at Anandpur Sahib the day after Holi.
+3 | Yaosang | MN | | Five days of Holi in Manipur, with thabal chongba dancing by moonlight.
+3 | Shigmo | GA | | Goa's spring festival of drums and village floats.
+3 | Ugadi and Gudi Padwa | AP,TG,KA,MH | | New year in the Deccan. People eat neem and jaggery together, for the bitter and the sweet.
+3 | Good Friday and Easter | IN,KL,GA,NL,MZ,ML | 26 March | Processions in Kerala and Goa, and packed churches across the north-east hills.
+3 | Id-ul-Fitr | IN,JK,UP,KL,TG,WB | 10 March | The fast of Ramzan ends with prayers, new clothes and sevaiyan. The date moves about 11 days earlier each year.
+3 | Gangaur | RJ | | Women carry clay figures of Gauri through Jaipur and Udaipur.
+3 | Chapchar Kut | MZ | | Bamboo dances once the forest has been cut for the fields.
+3 | Sarhul | JH,CT,OR | | Sal trees flower, and Oraon and Munda villages greet the new year.
+4 | Baisakhi | PB,HR,DL | | The wheat is in. It is also the day in 1699 when Guru Gobind Singh founded the Khalsa.
+4 | Rongali Bihu | AS | | Assamese new year, with a week of dancing to the dhol and the buffalo-horn pepa.
+4 | Vishu | KL | | The first thing you see should be gold, flowers and fruit, laid out the night before.
+4 | Puthandu and Poila Baisakh | TN,WB,TR | | New year in Tamil Nadu and in Bengal, where shops open new account books.
+4 | Ram Navami | IN,UP,BR,TG | 15 April | Rama's birthday. Ayodhya and Bhadrachalam draw the largest crowds.
+4 | Mahavir Jayanti | GJ,RJ,MH,BR | 19 April | Birth of Mahavira, the 24th Jain tirthankara.
+4 | Thrissur Pooram | KL | | Thirty elephants, massed drummers and fireworks before dawn. It falls in April or May.
+4 | Srinagar Tulip Festival | JK | | More than a million tulips open below the Zabarwan hills.
+4 | Aoling | NL | | Konyak villages in Mon welcome spring and the sowing.
+5 | Buddha Purnima | BR,UP,SK,AR,LA,MH | 20 May | Birth, awakening and death of the Buddha. Bodh Gaya is lit with lamps.
+5 | Id-ul-Zuha | IN,JK,KL,UP,WB | 17 May | The feast of sacrifice. Meat is shared in three parts.
+5 | Chithirai festival | TN | | Madurai marries Meenakshi to Shiva, and Vishnu rides into the river Vaigai. It falls in April or May.
+6 | Rath Yatra | OR,WB,GJ | | Jagannath, Balabhadra and Subhadra ride through Puri on wooden chariots that are rebuilt every year.
+6 | Hemis Tsechu | LA | | Masked monks dance for Padmasambhava's birthday.
+6 | Ambubachi Mela | AS | | Kamakhya temple in Guwahati shuts for three days and then opens to pilgrims.
+6 | Raja Parba | OR | | The earth rests for three days. Girls swing and nobody ploughs.
+6 | Muharram | IN,UP,TG,JK | 16 June | Processions of mourning for Husain, with tazias in Lucknow and Hyderabad.
+7 | Bonalu | TG | | Women carry pots of rice on their heads to Mahakali in Hyderabad.
+7 | Behdienkhlam | ML | | The Pnar people drive away sickness by beating the roofs with poles.
+7 | Amarnath Yatra | JK | | Pilgrims walk to an ice lingam in a cave at 3,888 metres.
+7 | Kanwar Yatra | UT,UP,DL,HR | | Millions carry Ganga water home for Shiva, most of them on foot.
+7 | Hareli and Teej | CT,RJ,HR | | The rains come. Farm tools are washed and swings hung from trees.
+8 | Independence Day | IN,DL | 15 August | The prime minister raises the flag at the Red Fort.
+8 | Raksha Bandhan | IN,UP,RJ,MP | | Sisters tie a thread on their brothers' wrists.
+8 | Nag Panchami | MH,KA,UP | | Milk and flowers for snakes.
+8 | Milad-un-Nabi | IN,JK,UP,TG | 15 August | Birth of the Prophet Muhammad, with lights and processions.
+8 | Janmashtami | IN,UP,MH,GJ,MN | 25 August | Krishna's birth at midnight. Mumbai's teams climb on one another to break a pot of curd.
+8 | Onam | KL | | Ten days for king Mahabali's return, with flower carpets, snake boats and a meal served on a banana leaf.
+8 | Parsi New Year | MH,GJ | | Navroz by the Shahenshahi calendar, kept in Mumbai, Surat and Udvada.
+8 | Nehru Trophy boat race | KL | | Snake boats with a hundred rowers race at Alappuzha.
+9 | Ganesh Chaturthi | MH,KA,TG,AP,GA | | Ten days with a clay Ganesha at home or in the street, then a procession to the water.
+9 | Velankanni feast | TN | | Pilgrims of every faith walk to a basilica by the sea.
+9 | Nuakhai | OR,CT | | The first rice goes to the goddess, and then to the family.
+9 | Ladakh Festival | LA | | Polo, archery and cham dances in Leh.
+10 | Navaratri and Garba | GJ,MH,TN | | Nine nights of circles and sticks in Gujarat. In the south, steps filled with dolls.
+10 | Durga Puja | WB,AS,TR,OR,JH | | Kolkata builds thousands of pavilions and walks all night between them.
+10 | Dussehra | IN,UP,HP,DL | 9 October | Ravana burns in Delhi. In Kullu more than 200 village gods come to meet Raghunath.
+10 | Mysuru Dasara | KA | | The palace is lit by almost 100,000 bulbs and an elephant carries a golden howdah.
+10 | Bastar Dussehra | CT | | Seventy-five days long, with a chariot pulled by forest villages.
+10 | Bathukamma | TG | | Women stack wild flowers into towers, dance round them and float them away.
+10 | Gandhi Jayanti | IN,GJ,DL | 2 October | Prayers at Raj Ghat in Delhi and in Porbandar, where Gandhi was born.
+10 | Diwali | IN,UP,RJ,MH,TN,DL | 29 October | Lamps, sweets, account books and fireworks. Ayodhya lights millions of lamps.
+11 | Wangala | ML | | The Garo harvest dance of a hundred drums.
+11 | Chhath | BR,JH,UP | | Four days of fasting. People stand in the river to greet the setting sun and then the rising one.
+11 | Guru Nanak Jayanti | PB,DL,HR | 14 November | Birth of the first Sikh guru, with hymns before dawn.
+11 | Pushkar Fair | RJ | | Camels, horses and a holy lake.
+11 | Sonepur Mela | BR | | A great cattle fair where the Gandak meets the Ganga.
+11 | Dev Deepawali | UP | | The steps of Varanasi's ghats fill with lamps on the full moon after Diwali.
+11 | Nongkrem Dance | ML | | Khasi dancers in gold and silk give thanks at Smit.
+11 | Sangai Festival | MN | | Manipur shows its dance, polo and food, under the name of its deer.
+12 | Hornbill Festival | NL | | Nagaland's tribes meet at Kisama in the first ten days of December.
+12 | Christmas | IN,GA,KL,NL,MZ,ML | 25 December | Star lanterns in Goa and Kerala. In Mizoram the whole village eats together.
+12 | Rann Utsav | GJ | | A winter of tents and craft beside the white salt desert of Kutch.
+12 | Konark Dance Festival | OR | | Classical dance in front of the sun temple.
+12 | Margazhi music season | TN | | Chennai holds hundreds of concerts in a month.
+12 | Losoong | SK | | The Sikkimese new year after the harvest, with black hat dances.
+12 | Island Tourism Festival | AN | | Music and boats at Port Blair. It often falls in January.
+12 | Minicoy boat days | LD | | Long jahadhoni boats race in the lagoon.
+12 | Daman and Diu Liberation Day | DD,DN | | Marks the end of Portuguese rule on 19 December 1961.
+12 | Chandigarh Carnival | CH | | Floats, music and rides on the Leisure Valley grounds, usually in late November or December.

@@ -1,0 +1,925 @@
+// Who held which part of the subcontinent, year by year. Regions are listed in tools/atlas/regions.txt.
+// "@year Title | What changed", then "Power: regions". Capitals such as UP mean the whole of that state.
+// Later lines overrule earlier ones. Anything not listed was held by smaller local powers.
+// Regions follow today's district borders, so the edges are approximate.
+
+@-2600 Cities on the Indus | Brick cities with drains, standard weights and a script nobody can read yet. Dholavira, Lothal, Rakhigarhi and Kalibangan lie inside today's India.
+Indus civilisation: sindh wpunjab baloch kutch saur kuru jind phulk pbmain bikan CH
+Ahar-Banas farmers: mewar ajmer
+Ganeshwar copper people: dhund
+Kashmir Neolithic: kashmir
+Southern Neolithic herders: hydkar ballari rayala tg mysore
+Ganga and eastern farmers: BR purv jh radh orcoast vindhya
+@-1500 After the cities | The Indus cities have emptied. Farming villages spread into Malwa and the Deccan, and hymns of the Rigveda are composed in the north-west.
+Early Vedic clans: wpunjab khyber pbmain phulk kuru
+Late Harappan villages: saur kutch gujar doab jind dl
+Ochre pottery people: braj rohil dhund mewat
+Malwa and Jorwe farmers: malwa nimar khand desh marath
+Southern Neolithic herders: hydkar ballari rayala tg mysore kongu
+Ganga and eastern farmers: BR purv jh radh gauda orcoast vindhya
+Kashmir Neolithic: kashmir
+@-1000 Iron and the Vedic plains | Iron tools help clear the Ganga forests. Kuru and Panchala lead the Vedic world. In the south, people raise great stones over their dead.
+Kuru and Panchala: kuru doab dl rohil braj jind
+Vedic clans: pbmain phulk wpunjab khyber awadh mewat dhund
+Megalith builders: KL TN KA AP TG vidarb desh marath
+Ganga and eastern farmers: BR purv jh radh gauda orcoast vindhya
+Kashmir Neolithic: kashmir
+@-500 Sixteen great states | Cities return, coins are struck, and the Buddha and Mahavira teach. Magadha is one of sixteen mahajanapadas.
+Achaemenid Persia: sindh baloch khyber
+Gandhara: wpunjab
+Kuru: kuru dl doab
+Panchala: rohil
+Surasena: braj
+Matsya: mewat dhund
+Kosala: awadh
+Kashi and Vatsa: purv
+Malla and Shakya clans: nepal
+Chedi: bund
+Vajji league: mithila
+Magadha: magadh
+Anga: anga
+Avanti: malwa nimar bhopal
+Ashmaka: marath tg
+Megalith builders: KL TN KA AP vidarb desh
+@-325 Nandas and Alexander | Alexander crosses the Indus and turns back at the Beas. The Nanda kings hold the Ganga plain with a vast army.
+Alexander's empire: khyber wpunjab sindh baloch
+Nanda Empire: UP BR jh kuru dl malwa bhopal nimar vindhya radh gauda orcoast
+Republican clans: pbmain phulk dhund mewat
+Megalith builders: KL TN KA AP tg desh
+@-250 Mauryan Empire | Ashoka rules from the Hindu Kush to Karnataka and carves his edicts on rock. The far south stays free.
+Mauryan Empire: UP BR JH WB OR MP RJ GJ PB HR HP DL CH UT MH CT TG AP KA JK GA DN DD sindh wpunjab khyber baloch ebengal nepal
+Cholas: chola tondai
+Pandyas: pandya nanjil
+Cheras: KL kongu
+Anuradhapura: lanka
+@-150 After the Mauryas | Shungas hold the Ganga plain, Greek kings rule Punjab, and Kharavela of Kalinga leaves his story in a cave.
+Shunga Empire: UP BR bhopal malwa vindhya gird kum
+Indo-Greek kingdoms: khyber wpunjab pbmain phulk CH sindh
+Satavahanas: marath desh khand vidarb tg konkan
+Kalinga: OR apnorth
+Cholas: chola tondai
+Pandyas: pandya nanjil
+Cheras: KL kongu
+Anuradhapura: lanka
+@150 Kushans and Satavahanas | Kushan gold coins travel the Silk Road. Western Satraps and Satavahanas fight over the ports that trade with Rome.
+Kushan Empire: khyber wpunjab JK PB kuru jind dl CH doab braj rohil awadh purv bund
+Western Satraps: GJ sindh malwa nimar mewar ajmer marwar dhund hadoti gird
+Satavahanas: marath desh khand vidarb tg konkan vengi rayala nellore bomkar hydkar ballari
+Yaudheyas: bikan
+Cholas: chola tondai
+Pandyas: pandya nanjil
+Cheras: KL kongu
+Anuradhapura: lanka
+@400 Gupta Empire | Chandragupta II rules the north. Faxian visits, Kalidasa writes, and the iron pillar is raised.
+Gupta Empire: UP BR JH radh gauda ebengal garh kum MP mewat dhund ajmer hadoti GJ orcoast dl kuru jind
+Vakatakas: MH orwest
+Kidarites: khyber wpunjab
+Kamarupa: AS nbengal cooch ml
+Kadambas: bomkar tulu
+Western Gangas: mysore coorg
+Pallavas: tondai nellore
+Pandyas: pandya nanjil
+Cheras: KL
+Vishnukundins: vengi tg
+Anuradhapura: lanka
+Licchavis: nepal
+@515 Hunas in the north | Mihirakula's Hunas hold Punjab and Gwalior. The Gupta Empire breaks up, and its governors turn into kings.
+Alchon Hunas: khyber wpunjab JK PB CH kuru jind dl doab gird bikan marwar
+Later Guptas: magadh mithila anga purv awadh radh gauda
+Aulikaras: malwa mewar
+Maitrakas: saur
+Kamarupa: AS nbengal cooch ml
+Kadambas: bomkar tulu ballari
+Western Gangas: mysore coorg kongu
+Pallavas: tondai nellore chola
+Vishnukundins: vengi tg
+Anuradhapura: lanka
+Licchavis: nepal
+@640 Harsha and Pulakeshin | Harsha of Kannauj rules the north, the Chalukyas of Badami stop him at the Narmada, and Xuanzang walks between them.
+Harsha's empire: UP BR kuru jind dl doab radh gauda purulia jh vindhya bhopal garh kum orcoast mewat
+Chalukyas of Badami: MH bomkar hydkar ballari tulu GA tg malwa nimar gujar
+Eastern Chalukyas: vengi apnorth
+Pallavas: tondai chola nellore rayala
+Pandyas: pandya nanjil
+Cheras: KL kongu
+Western Gangas: mysore coorg
+Maitrakas: saur kutch
+Gurjaras: marwar jaisal
+Karkotas of Kashmir: kashmir jammu wpunjab khyber
+Chacha of Sindh: sindh
+Kamarupa: AS nbengal cooch ml ebengal
+Anuradhapura: lanka
+Licchavis: nepal
+@850 Three-way struggle | Pratiharas, Palas and Rashtrakutas fight for Kannauj for nearly two centuries. The Cholas take Thanjavur.
+Gurjara-Pratiharas: UP kuru jind dl RJ saur kutch gird bhopal malwa phulk CH
+Palas: BR JH WB ebengal
+Rashtrakutas: MH bomkar hydkar ballari gujar tg GA nimar mahako DN
+Kalachuris of Tripuri: kosala
+Eastern Chalukyas: vengi apnorth
+Western Gangas: mysore coorg
+Pallavas: tondai nellore
+Cholas: chola
+Pandyas: pandya kongu nanjil
+Cheras: KL
+Bhauma-Karas: orcoast ornorth orsouth
+Utpalas of Kashmir: kashmir jammu
+Hindu Shahis: khyber wpunjab
+Arab Sindh: sindh
+Mlechchha kings of Assam: AS nbengal cooch
+Anuradhapura: lanka
+@1030 Chola high tide | Rajendra Chola's fleet has crossed to Southeast Asia and his army has reached the Ganga. Mahmud of Ghazni holds Punjab.
+Chola Empire: TN AP mysore coorg lanka KL orsouth LD py
+Western Chalukyas: desh marath konkan bomkar hydkar ballari tg tulu GA
+Yadavas of Seuna: khand
+Paramaras of Malwa: malwa nimar bhopal hadoti
+Chandelas: bund vindhya
+Kalachuris of Tripuri: mahako kosala surguja vidarb
+Chaulukyas of Gujarat: GJ
+Chauhans: ajmer dhund
+Guhilas of Mewar: mewar
+Tomaras: dl kuru jind
+Kachchhapaghatas: gird
+Palas: BR gauda
+Chandras of Bengal: ebengal tr
+Somavamshis: orcoast orwest ornorth
+Loharas of Kashmir: kashmir
+Ghaznavids: wpunjab khyber sindh baloch pbmain
+Pala kings of Kamarupa: AS
+@1180 On the eve of the Sultanate | Prithviraj Chauhan holds Delhi and Ajmer. Muhammad of Ghor has taken Punjab.
+Chauhans: ajmer dhund bikan dl kuru jind phulk
+Gahadavalas: doab braj rohil awadh purv magadh
+Senas of Bengal: WB ebengal mithila anga
+Chandelas: bund vindhya
+Chaulukyas of Gujarat: GJ marwar malwa
+Guhilas of Mewar: mewar
+Kalachuris of Tripuri: mahako
+Ratnapura Kalachuris: kosala
+Yadavas of Devagiri: khand desh marath vidarb konkan
+Later Kalachuris and Chalukyas: bomkar hydkar
+Kakatiyas: tg
+Hoysalas: mysore coorg tulu ballari
+Eastern Gangas: OR apnorth
+Chola Empire: TN nellore rayala vengi
+Venad and Chera lords: KL
+Loharas of Kashmir: kashmir
+Ghurids: wpunjab khyber sindh pbmain
+Polonnaruwa: lanka
+@1235 Delhi Sultanate | Iltutmish rules from Delhi and the Qutub Minar is finished. The Ahoms have just settled in upper Assam.
+Delhi Sultanate: dl kuru jind PB CH UP magadh anga WB wpunjab sindh khyber ajmer gird mewat
+Karnats of Mithila: mithila
+Senas of Bengal: ebengal
+Guhilas of Mewar: mewar
+Chauhans: hadoti marwar dhund
+Vaghelas: GJ
+Paramaras of Malwa: malwa bhopal nimar
+Chandelas: bund vindhya
+Yadavas of Devagiri: MH DN
+Kakatiyas: tg vengi rayala nellore
+Hoysalas: KA kongu
+Pandyas: pandya nanjil
+Chola Empire: chola tondai
+Eastern Gangas: OR apnorth
+Venad and Chera lords: KL
+Kashmir kings: kashmir
+Ahom kingdom: asup
+Kamata: aslow nbengal cooch
+@1335 The Sultanate at its widest | Muhammad bin Tughlaq moves the capital to Daulatabad and back. His empire is already coming apart.
+Delhi Sultanate: dl HR PB CH UP BR WB wpunjab sindh khyber RJ GJ MP MH TG AP bomkar hydkar ballari ebengal JH garh
+Guhilas of Mewar: mewar
+Hoysalas: mysore tulu coorg
+Madurai Sultanate: pandya chola tondai
+Eastern Gangas: OR
+Venad and Chera lords: KL nanjil
+Kashmir kings: kashmir
+Ahom kingdom: asup
+Kamata: aslow nbengal cooch
+Jaisalmer Bhatis: jaisal
+@1400 After Timur | Timur has sacked Delhi and provinces have become kingdoms. Vijayanagara and the Bahmanis share the Deccan.
+Delhi Sultanate: dl HR doab phulk rohil pbmain wpunjab
+Jaunpur Sultanate: awadh purv braj magadh mithila bund
+Bengal Sultanate: WB ebengal anga
+Gujarat Sultanate: GJ
+Malwa Sultanate: malwa bhopal nimar hadoti
+Khandesh Sultanate: khand
+Bahmani Sultanate: desh marath vidarb hydkar konkan bomkar tg
+Vijayanagara Empire: ballari mysore coorg tulu rayala nellore TN GA py
+Reddi kings: vengi
+Eastern Gangas: OR apnorth
+Garha-Mandla Gonds: mahako
+Tomaras of Gwalior: gird
+Mewar: mewar ajmer
+Marwar: marwar
+Jaisalmer Bhatis: jaisal
+Kashmir Sultanate: kashmir jammu
+Samma Sindh: sindh kutch
+Ahom kingdom: asup
+Kamata: aslow nbengal cooch
+Venad and Chera lords: venad kochi
+Zamorin of Calicut: malabar
+@1525 Before Babur | The Lodis hold Delhi, Krishnadevaraya's Vijayanagara is at its height, and the Portuguese have Goa.
+Lodi Sultanate of Delhi: dl HR PB CH wpunjab UP magadh gird
+Bengal Sultanate: WB ebengal anga mithila
+Mewar: mewar ajmer hadoti dhund mewat
+Marwar: marwar
+Bikaner: bikan
+Jaisalmer Bhatis: jaisal
+Gujarat Sultanate: GJ khand
+Malwa Sultanate: malwa bhopal nimar
+Berar Sultanate: vidarb
+Ahmadnagar Sultanate: marath konkan
+Bijapur Sultanate: desh bomkar
+Bidar Sultanate: hydkar
+Golconda Sultanate: tg
+Vijayanagara Empire: ballari mysore coorg tulu AP TN py
+Gajapatis of Odisha: OR apnorth
+Garha-Mandla Gonds: mahako
+Haihayas of Ratanpur: kosala
+Bastar: bastar
+Kashmir Sultanate: kashmir
+Arghun Sindh: sindh
+Koch kingdom: aslow cooch nbengal
+Ahom kingdom: asup
+Dimasa Kachari kingdom: barak ashill
+Manipur: mn
+Tripura: tr
+Zamorin of Calicut: malabar
+Kochi: kochi
+Venad and Chera lords: venad
+Portuguese India: ga
+Kotte: lanka
+Malla kings of Nepal: nepal
+@1605 Akbar's empire | Akbar dies after fifty years on the throne. Mughal provinces run from Kabul to Bengal.
+Mughal Empire: dl HR PB CH UP BR WB ebengal RJ GJ MP wpunjab khyber sindh baloch kashmir jammu khand vidarb orcoast ornorth jh
+Mewar: mewar
+Garhwal: garh
+Kumaon: kum
+Ahmadnagar Sultanate: marath konkan
+Bijapur Sultanate: desh bomkar
+Bidar Sultanate: hydkar
+Golconda Sultanate: tg vengi apnorth
+Vijayanagara Empire: rayala nellore tondai
+Mysore: mysore
+Keladi Nayakas: tulu
+Madurai Nayaks: pandya kongu
+Thanjavur Nayaks: chola
+Venad and Chera lords: venad nanjil
+Kochi: kochi
+Zamorin of Calicut: malabar
+Haihayas of Ratanpur: kosala
+Bastar: bastar
+Cooch Behar: cooch aslow
+Ahom kingdom: asup
+Dimasa Kachari kingdom: barak ashill
+Manipur: mn
+Tripura: tr
+Ladakh kingdom: ladakh
+Portuguese India: ga dd
+Kandy and the Portuguese: lanka
+Malla kings of Nepal: nepal
+@1680 Shivaji's kingdom | Shivaji dies having built a Maratha state from the hill forts. Aurangzeb is about to march south for good.
+Mughal Empire: dl HR PB CH UP BR WB ebengal RJ GJ MP wpunjab khyber sindh baloch kashmir jammu khand vidarb orcoast ornorth jh marath
+Maratha kingdom: desh konkan chola
+Mewar: mewar
+Marwar: marwar
+Garhwal: garh
+Kumaon: kum
+Bijapur Sultanate: bomkar hydkar
+Golconda Sultanate: tg vengi apnorth rayala nellore tondai
+Mysore: mysore kongu
+Keladi Nayakas: tulu
+Madurai Nayaks: pandya
+Venad and Chera lords: venad nanjil
+Kochi: kochi
+Zamorin of Calicut: malabar
+Garha-Mandla Gonds: mahako
+Haihayas of Ratanpur: kosala
+Bastar: bastar
+Cooch Behar: cooch
+Ahom kingdom: asup aslow
+Dimasa Kachari kingdom: barak ashill
+Manipur: mn
+Tripura: tr
+Ladakh kingdom: ladakh
+Chogyals of Sikkim: sk
+Portuguese India: ga dd
+French India: py
+Kandy and the Dutch: lanka
+Malla kings of Nepal: nepal
+@1707 Mughal Empire at its widest | Aurangzeb dies after 26 years of war in the Deccan. No emperor after him will hold it together.
+Mughal Empire: dl HR PB CH UP BR WB ebengal RJ GJ MP MH TG AP bomkar hydkar ballari tondai chola wpunjab khyber sindh baloch kashmir jammu orcoast ornorth JH
+Maratha kingdom: desh konkan
+Mewar: mewar
+Garhwal: garh
+Kumaon: kum
+Mysore: mysore kongu
+Keladi Nayakas: tulu
+Coorg: coorg
+Madurai Nayaks: pandya
+Venad and Chera lords: venad nanjil
+Kochi: kochi
+Zamorin of Calicut: malabar
+Garha-Mandla Gonds: mahako
+Haihayas of Ratanpur: kosala
+Bastar: bastar
+Cooch Behar: cooch
+Ahom kingdom: asup aslow
+Dimasa Kachari kingdom: barak ashill
+Manipur: mn
+Tripura: tr
+Ladakh kingdom: ladakh
+Chogyals of Sikkim: sk
+Portuguese India: ga dd
+French India: py
+Kandy and the Dutch: lanka
+Malla kings of Nepal: nepal
+@1760 Marathas and Companies | Maratha armies have reached Punjab. The East India Company won at Plassey three years ago and now props up the Nawab of Bengal.
+Maratha Confederacy: MH MP gujar saur bund ajmer orcoast ornorth orwest kosala DN braj
+Nawabs of Bengal under Company sway: WB ebengal BR JH
+Nawabs of Awadh: awadh purv
+Rohillas: rohil
+Mughal emperor: dl doab
+Durrani Afghans: wpunjab khyber sindh baloch kashmir jammu
+Sikh misls: pbmain phulk kuru jind CH
+Jats of Bharatpur: mewat
+Jaipur: dhund
+Marwar: marwar
+Mewar: mewar
+Bikaner: bikan
+Jaisalmer Bhatis: jaisal
+Kota and Bundi: hadoti
+Kutch: kutch
+Nizam of Hyderabad: tg marath hydkar vengi rayala apnorth
+Nawabs of the Carnatic: tondai chola nellore pandya
+Mysore: mysore kongu ballari
+Keladi Nayakas: tulu
+Coorg: coorg
+Travancore: venad nanjil
+Kochi: kochi
+Zamorin of Calicut: malabar
+Bastar: bastar
+Garhwal: garh
+Kumaon: kum
+Cooch Behar: cooch
+Ahom kingdom: asup aslow
+Dimasa Kachari kingdom: barak ashill
+Manipur: mn
+Tripura: tr
+Ladakh kingdom: ladakh
+Chogyals of Sikkim: sk
+Portuguese India: ga dd
+French India: py
+Kandy and the Dutch: lanka
+Malla kings of Nepal: nepal
+@1805 The Company takes over | Tipu Sultan has fallen and British troops have entered Delhi. The Marathas still hold the middle of the country.
+East India Company: WB ebengal BR JH purv doab braj rohil dl bund orcoast apnorth vengi nellore rayala TN malabar tulu ballari kuru konkan lanka gujar AN
+Awadh: awadh
+Maratha Confederacy: desh khand vidarb malwa gird bhopal nimar mahako kosala bomkar ajmer orwest
+Baroda Gaekwads: saur
+Nizam of Hyderabad: tg marath hydkar
+Mysore: mysore
+Coorg: coorg
+Travancore: venad nanjil
+Kochi: kochi
+Sikh Empire: pbmain wpunjab
+Cis-Sutlej Sikh states: phulk jind CH
+Durrani Afghans: khyber kashmir baloch
+Talpur Sindh: sindh
+Rajput states: marwar mewar bikan jaisal hadoti dhund
+Jats of Bharatpur: mewat
+Bundelkhand states: vindhya
+Kutch: kutch
+Bastar: bastar
+Gorkha Nepal: nepal UT hphill bilas kangra
+Ahom kingdom: asup aslow
+Dimasa Kachari kingdom: barak ashill
+Cooch Behar: cooch
+Manipur: mn
+Tripura: tr
+Ladakh kingdom: ladakh
+Chogyals of Sikkim: sk
+Portuguese India: ga dd DN
+French India: py
+@1839 Ranjit Singh's Punjab | The Sikh Empire reaches the Khyber Pass. Everywhere else the Company rules, or tells the princes what to do.
+East India Company: WB ebengal BR JH purv doab braj rohil dl bund orcoast orsouth AP TN malabar tulu ballari kuru konkan lanka gujar AN AS khand desh bomkar coorg garh kum ajmer mahako ml hphill ch
+Awadh: awadh
+Nagpur Bhonsles: vidarb kosala
+Gwalior Scindias: gird malwa
+Bhopal: bhopal nimar
+Baroda and Kathiawar: saur
+Nizam of Hyderabad: tg marath hydkar
+Mysore: mysore
+Travancore: venad nanjil
+Kochi: kochi
+Sikh Empire: pbmain wpunjab khyber JK kangra ladakh
+Cis-Sutlej Sikh states: phulk jind
+Talpur Sindh: sindh
+Rajput states: marwar mewar bikan jaisal hadoti dhund
+Jats of Bharatpur: mewat
+Bundelkhand states: vindhya
+Kutch: kutch
+Bastar: bastar
+Hill states: bilas
+Odisha states: orwest ornorth
+Cooch Behar: cooch
+Manipur: mn
+Tripura: tr
+Chogyals of Sikkim: sk
+Gorkha Nepal: nepal
+Portuguese India: GA DD DN
+French India: py
+@1876 The British Raj | Victoria is proclaimed Empress of India. Provinces are ruled directly, and hundreds of princes keep their thrones.
+Bengal Presidency: WB ebengal BR JH orcoast ornorth orwest
+North-Western Provinces and Oudh: UP UT
+Punjab Province: PB kuru dl ch wpunjab khyber HP jind
+Central Provinces: vidarb mahako kosala bastar surguja nimar
+Bombay Presidency: gujar khand desh konkan bomkar sindh
+Madras Presidency: AP TN malabar tulu ballari orsouth LD
+Assam Province: AS ml NL
+Ajmer-Merwara: ajmer
+Coorg Province: coorg
+Andaman and Nicobar Islands: AN
+Hyderabad State: tg marath hydkar
+Mysore State: mysore
+Travancore: venad nanjil
+Cochin State: kochi
+Jammu and Kashmir State: JK LA
+Rajputana Agency: marwar mewar bikan jaisal hadoti dhund mewat
+Central India Agency: malwa gird bhopal vindhya
+Kathiawar and Kutch states: saur kutch
+Phulkian states: phulk jind
+Cooch Behar: cooch
+Manipur: mn
+Tripura: tr
+Sikkim: sk
+British Ceylon: lanka
+Nepal: nepal
+Bhutan: bhutan
+Portuguese India: GA DD DN
+French India: py
+@1907 Bengal divided | Curzon has split Bengal in two, and the boycott of British goods that followed has reached every city.
+Bengal Presidency: radh purulia BR JH orcoast ornorth orwest nbengal
+Eastern Bengal and Assam: ebengal AS ml NL gauda mz
+United Provinces: UP UT
+Punjab Province: PB kuru dl ch wpunjab HP jind
+North-West Frontier Province: khyber
+Baluchistan: baloch
+Central Provinces and Berar: vidarb mahako kosala bastar surguja nimar
+Bombay Presidency: gujar khand desh konkan bomkar sindh
+Madras Presidency: AP TN malabar tulu ballari orsouth LD
+Ajmer-Merwara: ajmer
+Coorg Province: coorg
+Andaman and Nicobar Islands: AN
+Hyderabad State: tg marath hydkar
+Mysore State: mysore
+Travancore: venad nanjil
+Cochin State: kochi
+Jammu and Kashmir State: JK LA
+Rajputana Agency: marwar mewar bikan jaisal hadoti dhund mewat
+Central India Agency: malwa gird bhopal vindhya
+Kathiawar and Kutch states: saur kutch
+Phulkian states: phulk jind
+Cooch Behar: cooch
+Manipur: mn
+Tripura: tr
+Sikkim: sk
+British Ceylon: lanka
+Nepal: nepal
+Bhutan: bhutan
+Portuguese India: GA DD DN
+French India: py
+@1941 The last decade of the Raj | Bihar, Orissa and Sindh are provinces of their own. Elected ministries have resigned over the war, and freedom is six years off.
+Bengal Province: WB ebengal
+Bihar Province: BR JH purulia
+Orissa Province: orcoast orsouth
+Eastern States Agency: ornorth orwest bastar surguja
+Assam Province: AS ml NL mz ar
+United Provinces: UP UT
+Delhi Province: dl
+Punjab Province: PB kuru ch wpunjab kangra
+Punjab Hill States: hphill bilas
+North-West Frontier Province: khyber
+Baluchistan: baloch
+Sindh Province: sindh
+Central Provinces and Berar: vidarb mahako kosala nimar
+Bombay Province: gujar khand desh konkan bomkar
+Madras Province: AP TN malabar tulu ballari LD
+Ajmer-Merwara: ajmer
+Coorg Province: coorg
+Andaman and Nicobar Islands: AN
+Hyderabad State: tg marath hydkar
+Mysore State: mysore
+Travancore: venad nanjil
+Cochin State: kochi
+Jammu and Kashmir State: JK LA
+Rajputana Agency: marwar mewar bikan jaisal hadoti dhund mewat
+Gwalior and Central India Agency: malwa gird bhopal vindhya
+Western India States Agency: saur kutch
+Phulkian states: phulk jind
+Cooch Behar: cooch
+Manipur: mn
+Tripura: tr
+Sikkim: sk
+British Ceylon: lanka
+Nepal: nepal
+Bhutan: bhutan
+Portuguese India: GA DD DN
+French India: py
+@1951 The new republic | Over 550 princely states have joined. The first general election is held with states of four different kinds.
+Uttar Pradesh: UP UT
+Bihar: BR JH purulia
+West Bengal: WB
+Orissa: OR
+Assam: AS ml NL mz ar
+Manipur: mn
+Tripura: tr
+Bombay: gujar khand desh konkan bomkar
+Saurashtra: saur
+Kutch: kutch
+Madhya Pradesh: vidarb mahako nimar CT
+Madhya Bharat: malwa gird
+Bhopal: bhopal
+Vindhya Pradesh: vindhya
+Rajasthan: RJ
+Ajmer: ajmer
+Delhi: dl
+Punjab: pbmain kuru ch kangra
+PEPSU: phulk jind
+Himachal Pradesh: hphill
+Bilaspur: bilas
+Jammu and Kashmir: JK LA
+Hyderabad: tg marath hydkar
+Madras: AP TN malabar tulu ballari LD
+Mysore: mysore
+Coorg: coorg
+Travancore-Cochin: venad kochi nanjil
+Andaman and Nicobar Islands: AN
+Sikkim (protectorate): sk
+Portuguese India: GA DD DN
+French India: py
+Pakistan: sindh wpunjab khyber baloch ebengal
+Nepal: nepal
+Bhutan: bhutan
+Ceylon: lanka
+@1953 Andhra, the first language state | Potti Sreeramulu dies after a 56-day fast for a Telugu state. Parliament gives way.
+Uttar Pradesh: UP UT
+Bihar: BR JH purulia
+West Bengal: WB
+Orissa: OR
+Assam: AS ml NL mz ar
+Manipur: mn
+Tripura: tr
+Bombay: gujar khand desh konkan bomkar
+Saurashtra: saur
+Kutch: kutch
+Madhya Pradesh: vidarb mahako nimar CT
+Madhya Bharat: malwa gird
+Bhopal: bhopal
+Vindhya Pradesh: vindhya
+Rajasthan: RJ
+Ajmer: ajmer
+Delhi: dl
+Punjab: pbmain kuru ch kangra
+PEPSU: phulk jind
+Himachal Pradesh: hphill
+Bilaspur: bilas
+Jammu and Kashmir: JK LA
+Hyderabad: tg marath hydkar
+Andhra: AP
+Madras: TN malabar tulu LD
+Mysore: mysore ballari
+Coorg: coorg
+Travancore-Cochin: venad kochi nanjil
+Andaman and Nicobar Islands: AN
+Sikkim (protectorate): sk
+Portuguese India: GA DD DN
+French India: py
+Pakistan: sindh wpunjab khyber baloch ebengal
+Nepal: nepal
+Bhutan: bhutan
+Ceylon: lanka
+@1956 States drawn by language | The States Reorganisation Act redraws the map on 1 November. Kerala, Mysore and Andhra Pradesh take shape.
+Uttar Pradesh: UP UT
+Bihar: BR JH
+West Bengal: WB
+Orissa: OR
+Assam: AS ml NL mz
+North-East Frontier Agency: ar
+Manipur: mn
+Tripura: tr
+Bombay: MH GJ
+Madhya Pradesh: MP CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB HR ch kangra
+Himachal Pradesh: hphill bilas
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Madras: TN
+Mysore: KA
+Kerala: KL
+Laccadive Islands: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Sikkim (protectorate): sk
+Portuguese India: GA DD DN
+Pakistan: sindh wpunjab khyber baloch ebengal
+Nepal: nepal
+Bhutan: bhutan
+Ceylon: lanka
+@1960 Maharashtra and Gujarat | After years of protest in which over a hundred people died, Bombay State is split on 1 May.
+Uttar Pradesh: UP UT
+Bihar: BR JH
+West Bengal: WB
+Orissa: OR
+Assam: AS ml NL mz
+North-East Frontier Agency: ar
+Manipur: mn
+Tripura: tr
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB HR ch kangra
+Himachal Pradesh: hphill bilas
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Madras: TN
+Mysore: KA
+Kerala: KL
+Laccadive Islands: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Sikkim (protectorate): sk
+Portuguese India: GA DD
+Free Dadra and Nagar Haveli: DN
+Pakistan: sindh wpunjab khyber baloch ebengal
+Nepal: nepal
+Bhutan: bhutan
+Ceylon: lanka
+@1963 Goa freed, Nagaland made | Indian troops ended Portuguese rule in December 1961. Nagaland becomes the sixteenth state on 1 December 1963.
+Uttar Pradesh: UP UT
+Bihar: BR JH
+West Bengal: WB
+Orissa: OR
+Assam: AS ml mz
+Nagaland: NL
+North-East Frontier Agency: ar
+Manipur: mn
+Tripura: tr
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB HR ch kangra
+Himachal Pradesh: hphill bilas
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Madras: TN
+Mysore: KA
+Kerala: KL
+Laccadive Islands: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Goa, Daman and Diu: GA DD
+Dadra and Nagar Haveli: DN
+Sikkim (protectorate): sk
+Pakistan: sindh wpunjab khyber baloch ebengal
+Nepal: nepal
+Bhutan: bhutan
+Ceylon: lanka
+@1966 Punjab and Haryana | Punjab becomes a Punjabi-speaking state, Haryana is created, and they share Chandigarh. The hill districts go to Himachal.
+Uttar Pradesh: UP UT
+Bihar: BR JH
+West Bengal: WB
+Orissa: OR
+Assam: AS ml mz
+Nagaland: NL
+North-East Frontier Agency: ar
+Manipur: mn
+Tripura: tr
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB
+Haryana: HR
+Chandigarh: CH
+Himachal Pradesh: HP
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Madras: TN
+Mysore: KA
+Kerala: KL
+Laccadive Islands: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Goa, Daman and Diu: GA DD
+Dadra and Nagar Haveli: DN
+Sikkim (protectorate): sk
+Pakistan: sindh wpunjab khyber baloch ebengal
+Nepal: nepal
+Bhutan: bhutan
+Ceylon: lanka
+@1975 The north-east and Sikkim | Manipur, Meghalaya and Tripura became states in 1972. Sikkim's monarchy ends and it joins as the 22nd state.
+Uttar Pradesh: UP UT
+Bihar: BR JH
+West Bengal: WB
+Orissa: OR
+Assam: AS
+Meghalaya: ML
+Mizoram: MZ
+Nagaland: NL
+Arunachal Pradesh: ar
+Manipur: mn
+Tripura: tr
+Sikkim: SK
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB
+Haryana: HR
+Chandigarh: CH
+Himachal Pradesh: HP
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Tamil Nadu: TN
+Karnataka: KA
+Kerala: KL
+Lakshadweep: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Goa, Daman and Diu: GA DD
+Dadra and Nagar Haveli: DN
+Pakistan: sindh wpunjab khyber baloch
+Bangladesh: ebengal
+Nepal: nepal
+Bhutan: bhutan
+Sri Lanka: lanka
+@1987 Goa, Mizoram and Arunachal | Three union territories become states within a few months, and Daman and Diu part from Goa.
+Uttar Pradesh: UP UT
+Bihar: BR JH
+West Bengal: WB
+Orissa: OR
+Assam: AS
+Meghalaya: ML
+Mizoram: MZ
+Nagaland: NL
+Arunachal Pradesh: ar
+Manipur: mn
+Tripura: tr
+Sikkim: SK
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB
+Haryana: HR
+Chandigarh: CH
+Himachal Pradesh: HP
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Tamil Nadu: TN
+Karnataka: KA
+Kerala: KL
+Lakshadweep: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Goa: GA
+Daman and Diu: DD
+Dadra and Nagar Haveli: DN
+Pakistan: sindh wpunjab khyber baloch
+Bangladesh: ebengal
+Nepal: nepal
+Bhutan: bhutan
+Sri Lanka: lanka
+@2000 Three new states | Chhattisgarh, Uttarakhand and Jharkhand are carved out in a single November fortnight.
+Uttar Pradesh: UP
+Uttaranchal: UT
+Bihar: BR
+Jharkhand: JH
+West Bengal: WB
+Orissa: OR
+Assam: AS
+Meghalaya: ML
+Mizoram: MZ
+Nagaland: NL
+Arunachal Pradesh: ar
+Manipur: mn
+Tripura: tr
+Sikkim: SK
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP
+Chhattisgarh: CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB
+Haryana: HR
+Chandigarh: CH
+Himachal Pradesh: HP
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP TG
+Tamil Nadu: TN
+Karnataka: KA
+Kerala: KL
+Lakshadweep: LD
+Andaman and Nicobar Islands: AN
+Pondicherry: py
+Goa: GA
+Daman and Diu: DD
+Dadra and Nagar Haveli: DN
+Pakistan: sindh wpunjab khyber baloch
+Bangladesh: ebengal
+Nepal: nepal
+Bhutan: bhutan
+Sri Lanka: lanka
+@2014 Telangana | After six decades of on-and-off protest, Telangana becomes the 29th state on 2 June.
+Uttar Pradesh: UP
+Uttarakhand: UT
+Bihar: BR
+Jharkhand: JH
+West Bengal: WB
+Odisha: OR
+Assam: AS
+Meghalaya: ML
+Mizoram: MZ
+Nagaland: NL
+Arunachal Pradesh: ar
+Manipur: mn
+Tripura: tr
+Sikkim: SK
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP
+Chhattisgarh: CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB
+Haryana: HR
+Chandigarh: CH
+Himachal Pradesh: HP
+Jammu and Kashmir: JK LA
+Andhra Pradesh: AP
+Telangana: TG
+Tamil Nadu: TN
+Karnataka: KA
+Kerala: KL
+Lakshadweep: LD
+Andaman and Nicobar Islands: AN
+Puducherry: py
+Goa: GA
+Daman and Diu: DD
+Dadra and Nagar Haveli: DN
+Pakistan: sindh wpunjab khyber baloch
+Bangladesh: ebengal
+Nepal: nepal
+Bhutan: bhutan
+Sri Lanka: lanka
+@2020 Today's map | Jammu and Kashmir was divided into two union territories in October 2019. Daman, Diu, Dadra and Nagar Haveli merged in January 2020, leaving 28 states and 8 union territories.
+Uttar Pradesh: UP
+Uttarakhand: UT
+Bihar: BR
+Jharkhand: JH
+West Bengal: WB
+Odisha: OR
+Assam: AS
+Meghalaya: ML
+Mizoram: MZ
+Nagaland: NL
+Arunachal Pradesh: ar
+Manipur: mn
+Tripura: tr
+Sikkim: SK
+Maharashtra: MH
+Gujarat: GJ
+Madhya Pradesh: MP
+Chhattisgarh: CT
+Rajasthan: RJ
+Delhi: dl
+Punjab: PB
+Haryana: HR
+Chandigarh: CH
+Himachal Pradesh: HP
+Jammu and Kashmir: JK
+Ladakh: LA
+Andhra Pradesh: AP
+Telangana: TG
+Tamil Nadu: TN
+Karnataka: KA
+Kerala: KL
+Lakshadweep: LD
+Andaman and Nicobar Islands: AN
+Puducherry: py
+Goa: GA
+Dadra and Nagar Haveli and Daman and Diu: DN DD
+Pakistan: sindh wpunjab khyber baloch
+Bangladesh: ebengal
+Nepal: nepal
+Bhutan: bhutan
+Sri Lanka: lanka

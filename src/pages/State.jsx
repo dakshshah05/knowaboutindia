@@ -10,6 +10,7 @@ import { ModelTabs } from '../components/Model.jsx';
 import Ribbon from '../components/Ribbon.jsx';
 import Numbers from '../components/Numbers.jsx';
 import { FoodRail, Places } from '../components/Places.jsx';
+import Detail from '../components/Detail.jsx';
 import WeatherNow from '../components/WeatherNow.jsx';
 import { CODES, CONTENT, HISTORY, MAP, asset } from '../data/index.js';
 import { useArchive } from '../lib/archive.js';
@@ -144,6 +145,7 @@ const Details = memo(function Details({ code, year, choose, fly, archive }) {
         </div>
       </section>
       <FoodRail items={info.food} />
+      <Detail code={code} />
       <nav className="onward" aria-label="More states">
         <Link to={`/state/${prev}`}>{CONTENT[prev].name}</Link>
         <Link to="/">Back to the map</Link>

@@ -1069,12 +1069,6 @@
     "d": "The Vaishno Devi Mandir is a sacred Hindu temple in the Trikuta Mountains of Jammu and Kashmir, India. It is dedicated to the goddess Vaishno Devi, who is believed to be a manifestation of the Hindu goddess Durga."
    },
    {
-    "n": "Leh–Manali Highway",
-    "img": "images/JK/place-leh.webp",
-    "d": "The Leh–Manali Highway is a 428 km (266 mi) long highway in northernmost India connecting Leh, the capital of the Union Territory of Ladakh, to Manali in the state of Himachal Pradesh. It crosses four passes: Rohtang La, Baralacha La, Lungalacha Ka, Tanglang La.",
-    "y": 1989
-   },
-   {
     "n": "Surinsar Lake",
     "img": "images/JK/place-lake.webp",
     "d": "Surinsar Lake is situated 42 km (26 mi) from Jammu city by road, surrounded by hills and dense forests, and has some mythological importance. Surinsar and Mansar Lakes are considered as twin lakes, as Mansar is located 9 km (5.6 mi) away from it.",
@@ -2200,6 +2194,57 @@
   "tradition": {
    "img": "images/WB/tradition-tradition.webp",
    "d": "West Bengal has a long-standing tradition of folk drama known as Jatra. This form of theatre is a musical drama which depicts some story in a melodious manner even while acting it out on stage. It used to be one of the ways to spread the story of Lord Krishna to people."
+  }
+ },
+ "LA": {
+  "name": "Ladakh",
+  "capital": "Leh",
+  "languages": [
+   "Ladakhi",
+   "Purgi",
+   "Hindi"
+  ],
+  "about": "Ladakh is a high, cold desert between the Karakoram and the Great Himalaya, most of it above 3,000 metres. The Indus and its tributaries carry snowmelt to the villages, which grow barley, peas and apricots in a short summer. Leh in the east is mostly Buddhist and Kargil in the west is mostly Shia Muslim. Ladakh was part of Jammu and Kashmir until 31 October 2019, when it became a union territory run from Delhi through a lieutenant governor. India claims all of the area drawn here. Pakistan holds Gilgit-Baltistan and China holds Aksai Chin.",
+  "places": [
+   {
+    "n": "Leh–Manali Highway",
+    "img": "images/LA/place-leh.webp",
+    "d": "The Leh–Manali Highway is a 428 km (266 mi) long highway in northernmost India connecting Leh, the capital of the Union Territory of Ladakh, to Manali in the state of Himachal Pradesh. It crosses four passes: Rohtang La, Baralacha La, Lungalacha Ka, Tanglang La.",
+    "y": 1989
+   },
+   {
+    "n": "Thiksey Monastery",
+    "img": "images/LA/place-thiksey.webp",
+    "d": "Twelve storeys of white and ochre buildings climb a hill above the Indus, 19 km from Leh. It was founded in the 15th century and holds a statue of Maitreya that stands two floors high.",
+    "y": 1430
+   },
+   {
+    "n": "Pangong Tso",
+    "img": "images/LA/place-pangong.webp",
+    "d": "A salt lake about 134 km long at 4,225 metres. It freezes in winter, salt and all. The line of control with China crosses it.",
+    "y": null
+   }
+  ],
+  "food": [
+   {
+    "n": "Thukpa",
+    "img": "images/LA/food-thukpa.webp",
+    "d": "Noodle soup with vegetables or mutton, eaten against the cold."
+   },
+   {
+    "n": "Gur gur cha",
+    "img": "images/LA/food-butter-tea.webp",
+    "d": "Tea churned with butter and salt. The name copies the sound of the churn."
+   },
+   {
+    "n": "Apricots",
+    "img": "images/LA/food-apricots.webp",
+    "d": "Grown around Kargil and the Sham valley, and dried on the roofs. The Raktsey Karpo variety has its own GI tag."
+   }
+  ],
+  "tradition": {
+   "img": "images/LA/tradition-cham.webp",
+   "d": "Monks dance the cham in masks and silk at monastery festivals such as Hemis Tsechu and here at Lamayuru, acting out the victory of good over evil."
   }
  }
 }

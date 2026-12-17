@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { NavLink, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { MotionConfig } from 'motion/react';
 import Loader from './components/Loader.jsx';
@@ -15,15 +15,31 @@ const Around = lazy(() => import('./pages/Around.jsx'));
 const Weather = lazy(() => import('./pages/Weather.jsx'));
 const Currency = lazy(() => import('./pages/Currency.jsx'));
 const Quiz = lazy(() => import('./pages/Quiz.jsx'));
+const Borders = lazy(() => import('./pages/Borders.jsx'));
+const Politics = lazy(() => import('./pages/Politics.jsx'));
+const Land = lazy(() => import('./pages/Land.jsx'));
+const Culture = lazy(() => import('./pages/Culture.jsx'));
+const Journeys = lazy(() => import('./pages/Journeys.jsx'));
+const Places = lazy(() => import('./pages/Places.jsx'));
+const Compare = lazy(() => import('./pages/Compare.jsx'));
 const Review = lazy(() => import('./pages/Review.jsx'));
 
 const LINKS = [
   ['/', 'Map'],
-  ['/quiz', 'Map quiz'],
-  ['/3d', 'India in 360°'],
-  ['/weather', 'Weather'],
-  ['/currency', 'Currency'],
-  ['/review', 'Review'],
+  ['/borders', 'Borders'],
+  ['/politics', 'Politics'],
+  ['/land', 'Land'],
+  ['/culture', 'Culture'],
+  ['/3d', '360°'],
+];
+const MORE = [
+  ['/journeys', 'Journeys and railways', 'The Buddha’s walk, Dandi, the first trains'],
+  ['/places', 'Places', 'Forts, temples, stations and villages'],
+  ['/compare', 'Compare', 'Two states side by side'],
+  ['/quiz', 'Quiz', 'By map, photograph and music'],
+  ['/weather', 'Weather', 'Every capital, right now'],
+  ['/currency', 'Currency', 'Rupees and back'],
+  ['/review', 'Review', 'Tell us what you think'],
 ];
 
 export default function App() {
@@ -60,6 +76,7 @@ export default function App() {
             </NavLink>
           ))}
         </nav>
+        <More />
         {here && <SoundSwitch code={here} />}
         <button className="theme" onClick={toggle} aria-label={theme === 'day' ? 'Switch to night colours' : 'Switch to day colours'}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -73,6 +90,13 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/state/:code" element={<State />} />
             <Route path="/3d" element={<Around />} />
+            <Route path="/borders" element={<Borders />} />
+            <Route path="/politics" element={<Politics />} />
+            <Route path="/land" element={<Land />} />
+            <Route path="/culture" element={<Culture />} />
+            <Route path="/journeys" element={<Journeys />} />
+            <Route path="/places" element={<Places />} />
+            <Route path="/compare" element={<Compare />} />
             <Route path="/weather" element={<Weather />} />
             <Route path="/currency" element={<Currency />} />
             <Route path="/quiz" element={<Quiz />} />
@@ -89,6 +113,39 @@ export default function App() {
           </Routes>
         </Suspense>
       </main>
+      <footer className="foot">
+        Map shapes © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, adjusted to India’s official outline. Not a survey map.{' '}
+        <a href="https://github.com/dakshshah05/knowaboutindia#sources">All sources</a>
+      </footer>
     </MotionConfig>
+  );
+}
+
+function More() {
+  const [open, setOpen] = useState(false);
+  const box = useRef(null);
+  const { pathname } = useLocation();
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) return undefined;
+    const shut = (e) => (e.type === 'keydown' ? e.key === 'Escape' : !box.current.contains(e.target)) && setOpen(false);
+    document.addEventListener('pointerdown', shut);
+    document.addEventListener('keydown', shut);
+    return () => {
+      document.removeEventListener('pointerdown', shut);
+      document.removeEventListener('keydown', shut);
+    };
+  }, [open]);
+  return (
+    <div className="more" ref={box}>
+      <button aria-expanded={open} className={MORE.some(([to]) => to === pathname) ? 'here' : ''} onClick={() => setOpen(!open)}>
+        More <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7" /></svg>
+      </button>
+      {open && (
+        <nav className="more-list" aria-label="More pages">
+          {MORE.map(([to, label, about]) => <NavLink key={to} to={to} end>{label}<small>{about}</small></NavLink>)}
+        </nav>
+      )}
+    </div>
   );
 }

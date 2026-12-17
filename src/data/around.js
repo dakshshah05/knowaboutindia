@@ -79,8 +79,6 @@ qVamF-Rkek4 Paragliding, Manali | MukuBom
 JK
 pUdjtNGDquc Floating market, Dal Lake | Trippy Blob
 CWDNF_Enk5M Lakeside walk, Srinagar | HenkWalks
-sLwxI9TzYt8 Pangong Lake, Ladakh | Ladakh Sarai
-YvI3Liqg2zw Thiksey Monastery, Ladakh | Jack Hardy
 n8j_hkBU2_U Sonamarg | Akshaay Aman Vidhate
 TG
 qctv8iV7PeE Charminar, Hyderabad | Triune Pixels
@@ -147,6 +145,9 @@ DD
 MuLv0Ezru2s Cathedral of Bom Jesus, Daman | Zogyy
 DN
 hL450ZovNHc Silvassa, Daman and Diu | UT Department of IT
+LA
+sLwxI9TzYt8 Pangong Lake, Ladakh | Ladakh Sarai
+YvI3Liqg2zw Thiksey Monastery, Ladakh | Jack Hardy
 LD
 0_dIutJdBwQ Bangaram island | dhanish karun
 pOvmy7d3hHI Agatti island | dhanish karun

@@ -1,6 +1,6 @@
 // Reads Wikipedia's plain-text extract and splits it into chapters.
 const SPECIAL = {
-  AN: 'History of the Andaman Islands', CH: 'Chandigarh', DD: 'Daman and Diu', DN: 'Dadra and Nagar Haveli', JK: 'History of Kashmir', LD: 'Lakshadweep',
+  AN: 'History of the Andaman Islands', CH: 'Chandigarh', DD: 'Daman and Diu', DN: 'Dadra and Nagar Haveli', JK: 'History of Kashmir', LA: 'Ladakh', LD: 'Lakshadweep',
 };
 export const articleFor = (code, name) => SPECIAL[code] ?? `History of ${name}`;
 export const articleUrl = (title) =>

@@ -24,7 +24,7 @@ export const PLACE = {
   AN: [11.67, 92.74], AP: [16.51, 80.52], AR: [27.08, 93.61], AS: [26.14, 91.79], BR: [25.59, 85.14],
   CH: [30.73, 76.78], CT: [21.25, 81.63], DD: [20.41, 72.83], DL: [28.61, 77.21], DN: [20.27, 73.02],
   GA: [15.49, 73.83], GJ: [23.22, 72.65], HP: [31.1, 77.17], HR: [30.73, 76.78], JH: [23.34, 85.31],
-  JK: [34.08, 74.8], KA: [12.97, 77.59], KL: [8.52, 76.94], LD: [10.57, 72.64], MH: [19.08, 72.88],
+  JK: [34.08, 74.8], KA: [12.97, 77.59], KL: [8.52, 76.94], LA: [34.16, 77.58], LD: [10.57, 72.64], MH: [19.08, 72.88],
   ML: [25.58, 91.89], MN: [24.82, 93.94], MP: [23.26, 77.41], MZ: [23.73, 92.72], NL: [25.67, 94.11],
   OR: [20.3, 85.82], PB: [30.73, 76.78], PY: [11.94, 79.83], RJ: [26.91, 75.79], SK: [27.33, 88.61],
   TG: [17.39, 78.49], TN: [13.08, 80.27], TR: [23.83, 91.29], UP: [26.85, 80.95], UT: [30.32, 78.03],
@@ -33,7 +33,7 @@ export const PLACE = {
 
 const ALIASES = {
   OR: 'orissa', KL: 'keralam', PY: 'pondicherry', TN: 'madras', UP: 'up united provinces', MP: 'mp',
-  AP: 'ap', WB: 'wb bengal', JK: 'j&k kashmir ladakh', UT: 'uttaranchal uk', KA: 'mysore', DL: 'new delhi',
+  AP: 'ap', WB: 'wb bengal', JK: 'j&k kashmir srinagar', LA: 'leh kargil', UT: 'uttaranchal uk', KA: 'mysore', DL: 'new delhi',
   HP: 'hp', MH: 'bombay', CT: 'chattisgarh',
 };
 

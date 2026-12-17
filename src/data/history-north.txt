@@ -16,7 +16,7 @@
 @1819 Sikh Empire | Ranjit Singh's army took Kashmir. Gulab Singh, a Dogra noble, was made raja of Jammu in 1822. [+PB]
 @1846 Dogra princely state | Gulab Singh bought Kashmir from the British under the Treaty of Amritsar. His family ruled Jammu, Kashmir and Ladakh for a century.
 @1947 State of India | The Maharaja acceded to India in October 1947. The state had its own constitution and special status under Article 370.
-@2019 Union territory | Article 370 was revoked and the state was split into two union territories: Jammu and Kashmir, and Ladakh. This map still shows them together.
+@2019 Union territory | Article 370 was revoked and the state was split into two union territories: Jammu and Kashmir, and Ladakh.
 -2400 p Pit houses at Burzahom | Families dug homes into the ground to survive the winters on a terrace above Dal Lake.
 724 s Lalitaditya Muktapida takes the throne | The most powerful Karkota king. He built the Martand Sun Temple, whose ruins still stand near Anantnag.
 1148 a Kalhana writes the Rajatarangini | This verse chronicle of Kashmir's kings is one of the earliest works of history in India.
@@ -29,7 +29,6 @@
 1949 s Ceasefire line drawn | The UN-backed ceasefire leaves the former princely state divided.
 1965 c Second war over Kashmir | India and Pakistan fight for 17 days in September before a ceasefire.
 1972 s Simla Agreement | The ceasefire line is renamed the Line of Control.
-1984 c Siachen occupied | Indian troops take the heights of what becomes the world's highest battlefield.
 1989 c Insurgency begins | Armed militancy spreads across the valley. Most Kashmiri Pandits leave from early 1990.
 1999 c Kargil War | India retakes posts above the Srinagar–Leh road after more than two months of mountain fighting.
 2005 n Kashmir earthquake | A magnitude 7.6 quake centred near Muzaffarabad kills more than 80,000 people, over a thousand of them on the Indian side.
@@ -37,6 +36,40 @@
 2019 s Article 370 revoked | Parliament ends special status and divides the state into two union territories on 31 October.
 2025 b Chenab Rail Bridge opens | The world's highest rail arch bridge, 359 m above the river, links the valley by train to the rest of India.
 
+# LA tibetan ལ་དྭགས
+@-2000 Herders and hunters | People carved ibex, yaks and archers on dark river boulders along the Indus. Hundreds of these panels survive.
+@100 Dards and Kushans | Dard farmers settled the lower valleys. A rock inscription at Khalatse names a Kushan king, probably Vima Kadphises.
+@650 Tibetan Empire | Tibet pushed west through Ladakh to fight Tang China for the passes into Central Asia.
+@930 Kingdom of Maryul | A prince of the fallen Tibetan royal house founded a kingdom with its seat at Shey. The great early monasteries belong to this age.
+@1460 Namgyal kingdom | Lhachen Bhagan united upper and lower Ladakh. His descendants ruled from Leh and built its nine-storey palace.
+@1684 A smaller kingdom | War with Tibet ended in the Treaty of Tingmosgang. Ladakh lost Guge and Rudok, and leaned on Mughal Kashmir for protection.
+@1834 Dogra rule | Zorawar Singh conquered Ladakh for Gulab Singh of Jammu. From 1846 it was part of the princely state of Jammu and Kashmir. [+JK]
+@1947 Part of Jammu and Kashmir | Ladakh came to India with the princely state. The old road to Yarkand closed, and the army built a new one from Srinagar. [+JK]
+@2019 Union territory | Ladakh was separated from Jammu and Kashmir on 31 October 2019. It has two elected hill councils and no assembly.
+1000 a Rinchen Zangpo's temples | The great translator is said to have founded 108 temples across the western Himalaya. The painted halls at Alchi follow in the next two centuries.
+1065 a Likir founded | One of the oldest monasteries in Ladakh, above the Indus west of Leh.
+1430 a Thiksey founded | A disciple of Tsongkhapa's school builds on the hill where Thiksey stands today.
+1616 s Sengge Namgyal, the lion king | He extended Ladakh to Guge in western Tibet and built Leh Palace.
+1672 a Hemis rebuilt | Sengge Namgyal's family refounded Hemis, which became the richest monastery in Ladakh.
+1679 c War with Tibet | The Fifth Dalai Lama's government invaded. Mughal troops from Kashmir helped drive its army back.
+1684 b The wool trade is fixed by treaty | Pashm from the Changthang could be sold only through Ladakh to Kashmir, where it became shawls.
+1834 c Zorawar Singh crosses the Suru | Dogra troops from Kishtwar reached Leh and made its king pay tribute.
+1841 c Zorawar Singh dies in Tibet | He marched to lake Mansarovar with a few thousand men and was killed in a winter battle at To-yo.
+1842 s Treaty of Chushul | Dogras and Tibetans agreed to keep to the old frontiers.
+1885 a Moravian mission opens in Leh | Its missionaries ran a school and a hospital, and printed a Ladakhi newspaper from 1904.
+1948 b The first aircraft lands at Leh | Mehar Singh flew a Dakota over the Himalaya with no charts to an airstrip that Sonam Norbu had built in weeks.
+1948 c Tanks on Zoji La | Indian light tanks broke through the pass in November snow and reopened the way to Leh.
+1962 c War with China | China took Aksai Chin. At Rezang La, 114 soldiers of C Company, 13 Kumaon, died holding a ridge.
+1974 b Ladakh opens to travellers | After decades as a closed border zone, foreign tourists were let in.
+1979 s Leh and Kargil become two districts | Ladakh's single district was divided.
+1981 n Hemis National Park | The largest national park in India, and the best place to look for a snow leopard.
+1984 c Siachen occupied | Indian troops take the heights of what becomes the world's highest battlefield.
+1995 s The first hill council | Leh elected an autonomous council after years of campaigning. Kargil followed in 2003.
+1999 c Kargil War | India retakes posts above the Srinagar–Leh road after more than two months of mountain fighting.
+2001 b An observatory at Hanle | The Indian Astronomical Observatory opened at 4,500 metres, among the highest in the world.
+2010 n Flash floods | A cloudburst over Leh on the night of 5 August killed more than 200 people.
+2020 c Clash in the Galwan valley | Twenty Indian soldiers were killed in hand-to-hand fighting with Chinese troops on 15 June. China later named four dead.
+2025 c Protest in Leh | Police fired on a crowd demanding statehood and Sixth Schedule protection on 24 September. Four people died.
 # HP devanagari हिमाचल प्रदेश
 @-600 Hill janapadas | Small mountain republics such as Trigarta and Kuluta controlled the valleys and minted their own coins.
 @650 Rajput hill states | Chamba, Kangra, Kullu and dozens more kingdoms grew up, each in its own valley.

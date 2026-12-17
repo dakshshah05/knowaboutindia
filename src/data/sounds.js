@@ -24,6 +24,7 @@ export const SOUNDS = {
   JK: { title: 'Chhakri', note: 'Kashmir’s folk song, with rabab, sarangi and a clay pot for a drum.', file: ncaa('CCRT-493-SP'), by: NCAA, from: 40 },
   KA: { title: 'Karadi majalu', note: 'Folk music built on the karadi drum, played at Karnataka’s festivals and processions.', file: ncaa('CCRT-369-SP'), by: NCAA, from: 155 },
   KL: { title: 'Panchavadyam', note: 'Five instruments of the Kerala temple: timila, maddalam, idakka, cymbals and the curved horn.', file: ncaa('ICCR-988-AC', '_SIDE_A'), by: NCAA, from: 15 },
+  LA: { title: 'Prayers at Spituk monastery', note: 'A ceremony in the monastery above Leh’s airfield, recorded by J. F. Cavro. Horns, drums and chant.', file: 'aporee_55781_63752/Spitukh.mp3', by: 'J. F. Cavro, radio aporee', licence: PD, from: 20 },
   LD: { title: 'A Mappila song', note: 'Arabic and Malayalam mixed, as they are in the islands and on the Malabar coast. A 28-second clip.', file: 'mappilasong1/mappila1.mp3', by: 'Internet Archive', licence: PD, from: 0 },
   MH: { title: 'Powada', note: 'Ballads of battle, sung since the time of Shivaji.', file: ncaa('CCRT-489-SP'), by: NCAA, from: 60 },
   ML: { title: 'Dance music of the hills', note: 'From a field tape of January 1978 that covers Meghalaya and Arunachal Pradesh.', file: ncaa('CCRT-215-SP'), by: NCAA, from: 5 },

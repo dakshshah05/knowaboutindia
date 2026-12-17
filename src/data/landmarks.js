@@ -20,6 +20,7 @@ const L = {
   JK: ['Shah Hamdan Khanqah', 'Srinagar', 'khanqah', 'weaver,merchant,boat'],
   KA: ['Stone Chariot', 'Hampi', 'hampi', 'king,dancer,elephant'],
   KL: ['Kettuvallam houseboat', 'Alappuzha', 'houseboat', 'woman,farmer,boat'],
+  LA: ['Leh Palace and monastery', 'Leh', 'gompa', 'king,monk,yak'],
   LD: ['Minicoy Lighthouse', 'Minicoy', 'lighthouse', 'islander,islander,boat'],
   MH: ['Gateway of India', 'Mumbai', 'gateway', 'officer,student,woman'],
   ML: ['Living root bridge', 'Nongriat', 'rootbridge', 'woman,tribal,student'],

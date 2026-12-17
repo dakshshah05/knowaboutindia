@@ -104,7 +104,7 @@ svg[viewBox='0 0 24 24'] { width: 22px; height: 22px; fill: none; stroke: curren
 .round:active { transform: scale(0.94); }
 
 /* Segmented switch */
-.seg { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 4px; border-radius: 22px; background: color-mix(in srgb, var(--ink) 12%, transparent); }
+.seg { justify-self: start; display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 4px; border-radius: 22px; background: color-mix(in srgb, var(--ink) 12%, transparent); }
 .seg button { position: relative; padding: 0.4rem 0.85rem; min-height: 36px; border-radius: 18px; font-weight: 600; transition: color 0.2s; }
 .seg button > span:last-child { position: relative; }
 .seg-on { position: absolute; inset: 0; border-radius: 18px; background: var(--ink); }

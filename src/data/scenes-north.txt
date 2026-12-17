@@ -10,9 +10,19 @@
 1586 | Shalimar Bagh | 34.15,74.87 | garden | mughal,queen,soldier
 1752 | Hari Parbat | 34.10,74.82 | fort | sultan,horse,soldier
 1819 | Jammu | 32.73,74.87 | fort | sikh,sikh,horse
-1846 | Leh Palace | 34.17,77.59 | gompa | king,monk,yak
+1846 | Mubarak Mandi, Jammu | 32.73,74.87 | palace | king,officer,soldier
 1947 | Uri | 34.08,74.05 | camp | jawan,jawan,officer
 2019 | Chenab bridge | 33.15,74.88 | bridge | worker,woman,student
+# LA
+-2000 | Domkhar | 34.39,76.77 | pit | tribal,tribal,yak
+100 | Khalatse | 34.32,76.88 | pillar | tribal,king,horse
+650 | Shey | 34.07,77.63 | fort | soldier,monk,horse
+930 | Alchi | 34.22,77.17 | gompa | monk,painter,monk
+1460 | Leh Palace | 34.17,77.59 | gompa | king,monk,yak
+1684 | Tingmosgang | 34.33,76.98 | gompa | merchant,monk,yak
+1834 | Kargil | 34.56,76.13 | fort | soldier,soldier,horse
+1947 | Zoji La road, Dras | 34.43,75.77 | camp | jawan,jawan,officer
+2019 | Hanle | 32.78,78.96 | memorial | scholar,student,woman
 # HP
 -600 | Kangra | 32.10,76.27 | village | tribal,soldier,farmer
 650 | Chamba | 32.55,76.13 | nagara | king,priest,woman

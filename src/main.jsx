@@ -15,6 +15,7 @@ import './styles/home.css';
 import './styles/state.css';
 import './styles/journey.css';
 import './styles/pages.css';
+import './styles/atlas.css';
 import App from './App.jsx';
 
 createRoot(document.getElementById('root')).render(

@@ -22,7 +22,7 @@ export default function Weather() {
     <section className="page">
       <h1>Weather in every capital, right now</h1>
       {error && <p>The weather service didn’t answer. <button className="link" onClick={retry}>Try again</button></p>}
-      {!data && !error && <p>Checking 36 skies…</p>}
+      {!data && !error && <p>Checking {CODES.length} skies…</p>}
       {now && (
         <div className="wx">
           <div className="wx-map">

@@ -38,7 +38,7 @@ test('typed years are understood', () => {
 });
 
 test('every state on the map has history, figures and content', () => {
-  assert.equal(codes.length, 36);
+  assert.equal(codes.length, 37);
   for (const c of codes) {
     const h = history[c];
     assert.ok(h.eras.length >= 5 && h.events.length >= 6, c);

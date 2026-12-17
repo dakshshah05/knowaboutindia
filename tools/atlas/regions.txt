@@ -1,0 +1,97 @@
+// Historic regions, each a group of today's districts. "*" takes whatever is left of that state.
+UP doab | Saharanpur, Muzaffarnagar, Shamli, Meerut, Baghpat, Ghaziabad, Gautam Buddha Nagar, Bulandshahr, Hapur
+UP braj | Mathura, Agra, Aligarh, Hathras, Etah, Kasganj, Mainpuri, Firozabad, Etawah, Farrukhabad, Kannauj, Auraiya, Kanpur Nagar, Kanpur Dehat
+UP rohil | Bijnor, Moradabad, Amroha, Sambhal, Rampur, Bareilly, Badaun, Pilibhit, Shahjahanpur
+UP bund | Jhansi, Jalaun, Lalitpur, Hamirpur, Mahoba, Banda, Chitrakoot
+UP purv | Varanasi, Chandauli, Ghazipur, Jaunpur, Mirzapur, Sonbhadra, Sant Ravidas Nagar, Ballia, Mau, Azamgarh, Gorakhpur, Deoria, Kushinagar, Mahrajganj, Basti, Sant Kabir Nagar, Siddharthnagar, Prayagraj, Kaushambi
+UP awadh | *
+UT garh | Uttarkashi, Chamoli, Rudraprayag, Tehri Garhwal, Pauri Garhwal, Dehradun, Haridwar
+UT kum | *
+BR mithila | West Champaran, East Champaran, Sitamarhi, Sheohar, Madhubani, Darbhanga, Muzaffarpur, Vaishali, Samastipur, Saran, Siwan, Gopalganj
+BR anga | Bhagalpur, Banka, Munger, Khagaria, Begusarai, Saharsa, Supaul, Madhepura, Purnia, Katihar, Araria, Kishanganj, Jamui, Lakhisarai
+BR magadh | *
+JH jh | *
+WB cooch | Cooch Behar
+WB nbengal | Darjeeling, Kalimpong, Jalpaiguri, Alipurduar
+WB gauda | Uttar Dinajpur, Dakshin Dinajpur, Maldah, Murshidabad
+WB purulia | Purulia
+WB radh | *
+SK sk | *
+AS aslow | Dhubri, South Salmara-Mankachar, Goalpara, Kokrajhar, Chirang, Bongaigaon, Barpeta, Baksa, Nalbari, Bajali, Kamrup, Kamrup Metropolitan, Tamulpur, Udalguri, Darrang
+AS barak | Cachar, Karimganj, Hailakandi
+AS ashill | Karbi Anglong, West Karbi Anglong, Dima Hasao
+AS asup | *
+ML ml | *
+NL nl | *
+MN mn | *
+MZ mz | *
+TR tr | *
+AR ar | *
+OR orwest | Sambalpur, Bargarh, Jharsuguda, Sundargarh, Debagarh, Balangir, Subarnapur, Nuapada, Kalahandi, Boudh
+OR orsouth | Ganjam, Gajapati, Rayagada, Koraput, Nabarangapur, Malkangiri, Kandhamal
+OR ornorth | Mayurbhanj, Kendujhar, Angul, Dhenkanal, Nayagarh
+OR orcoast | *
+CT bastar | Bastar, Dantewada, Bijapur, Sukma, Kondagaon, Narayanpur, Uttar Bastar Kanker
+CT surguja | Surguja, Surajpur, Balrampur, Koriya, Jashpur, Manendragarh-Chirimiri-Bharatpur
+CT kosala | *
+MP gird | Gwalior, Bhind, Morena, Sheopur, Shivpuri, Guna, Ashoknagar
+MP bhopal | Bhopal, Sehore, Raisen
+MP vindhya | Rewa, Mauganj, Satna, Maihar, Sidhi, Singrauli, Shahdol, Umaria, Anuppur, Panna, Chhatarpur, Tikamgarh, Niwari, Datia
+MP nimar | Khandwa, Burhanpur
+MP mahako | Jabalpur, Katni, Narsinghpur, Mandla, Dindori, Balaghat, Seoni, Chhindwara, Pandhurna, Sagar, Damoh, Narmadapuram, Harda, Betul
+MP malwa | *
+MH vidarb | Nagpur, Wardha, Bhandara, Gondiya, Chandrapur, Gadchiroli, Amravati, Akola, Washim, Buldhana, Yavatmal
+MH marath | Chhatrapati Sambhajinagar, Jalna, Parbhani, Hingoli, Nanded, Beed, Latur, Dharashiv
+MH khand | Dhule, Nandurbar, Jalgaon, Nashik
+MH konkan | Mumbai City, Mumbai Suburban, Thane, Palghar, Raigad, Ratnagiri, Sindhudurg
+MH desh | *
+GJ kutch | Kutch
+GJ saur | Rajkot, Jamnagar, Devbhumi Dwaraka, Morbi, Surendranagar, Bhavnagar, Botad, Amreli, Junagadh, Gir Somnath, Porbandar
+GJ gujar | *
+RJ ajmer | Ajmer, Beawar
+RJ bikan | Bikaner, Sri Ganganagar, Hanumangarh, Churu
+RJ jaisal | Jaisalmer
+RJ marwar | Jodhpur, Phalodi, Barmer, Balotra, Jalore, Pali, Nagaur, Didwana-Kuchaman, Sirohi
+RJ mewar | Udaipur, Salumbar, Rajsamand, Chittorgarh, Bhilwara, Dungarpur, Banswara, Pratapgarh
+RJ hadoti | Kota, Bundi, Baran, Jhalawar
+RJ mewat | Alwar, Khairthal-Tijara, Bharatpur, Deeg, Dhaulpur, Karauli
+RJ dhund | *
+PB phulk | Patiala, Fatehgarh Sahib, Sangrur, Malerkotla, Barnala, Bathinda, Mansa, Kapurthala, Faridkot
+PB pbmain | *
+HR jind | Mahendragarh, Jind, Charkhi Dadri
+HR kuru | *
+HP kangra | Kangra, Kullu, Hamirpur, Una, Lahaul and Spiti
+HP bilas | Bilaspur
+HP hphill | *
+DL dl | *
+CH ch | *
+JK jkheld | rest-Jammu and Kashmir
+JK kashmir | Srinagar, Budgam, Ganderbal, Baramulla, Bandipore, Kupwara, Pulwama, Shopian, Anantnag, Kulgam
+JK jammu | *
+LA laheld | rest-Ladakh
+LA ladakh | *
+KA bomkar | Belagavi, Bagalkote, Vijayapura, Dharwad, Gadag, Haveri, Uttara Kannada
+KA hydkar | Bidar, Kalaburagi, Yadgir, Raichur, Koppal
+KA ballari | Ballari, Vijayanagara
+KA coorg | Coorg
+KA tulu | Dakshina Kannada, Udupi
+KA mysore | *
+TG tg | *
+AP apnorth | Srikakulam, Vizianagaram, Parvathipuram Manyam, Visakhapatnam, Anakapalli, Alluri Sitharama Raju
+AP nellore | Sri Potti Sriramulu Nellore, Prakasam, Markapuram
+AP rayala | Kurnool, Nandyal, Anantapuram, Sri Sathya Sai, YSR Kadapa, Annamayya, Chittoor, Tirupati
+AP vengi | *
+TN tondai | Chennai, Thiruvallur, Kanchipuram, Chengalpattu, Vellore, Ranipet, Tirupattur, Tiruvannamalai, Viluppuram, Kallakurichi
+TN kongu | Coimbatore, Tiruppur, Erode, Nilgiris, Salem, Namakkal, Karur, Dharmapuri, Krishnagiri
+TN pandya | Madurai, Theni, Dindigul, Sivagangai, Virudhunagar, Ramanathapuram, Thoothukudi, Tirunelveli, Tenkasi
+TN nanjil | Kanniyakumari
+TN chola | *
+KL malabar | Kasaragod, Kannur, Wayanad, Kozhikode, Malappuram, Palakkad
+KL kochi | Thrissur, Ernakulam
+KL venad | *
+GA ga | *
+PY py | *
+DN dn | *
+DD dd | *
+LD ld | *
+AN an | *

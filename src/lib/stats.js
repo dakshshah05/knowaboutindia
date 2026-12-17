@@ -1,6 +1,6 @@
-// Areas in square kilometres. Jammu and Kashmir counts the area India administers,
-// including Ladakh. Andhra Pradesh included Telangana until 2014.
-const AREA = { AN: 8249, AP: 162970, AR: 83743, AS: 78438, BR: 94163, CH: 114, CT: 135192, DD: 111, DL: 1483, DN: 491, GA: 3702, GJ: 196244, HP: 55673, HR: 44212, JH: 79716, JK: 101387, KA: 191791, KL: 38852, LD: 32, MH: 307713, ML: 22429, MN: 22327, MP: 308252, MZ: 21081, NL: 16579, OR: 155707, PB: 50362, PY: 490, RJ: 342239, SK: 7096, TG: 112077, TN: 130060, TR: 10486, UP: 240928, UT: 53483, WB: 88752 };
+// Areas in square kilometres. Jammu and Kashmir, and Ladakh, count the area India
+// administers, and the census figures of Jammu and Kashmir include Ladakh before 1951. Andhra Pradesh included Telangana until 2014.
+const AREA = { AN: 8249, AP: 162970, AR: 83743, AS: 78438, BR: 94163, CH: 114, CT: 135192, DD: 111, DL: 1483, DN: 491, GA: 3702, GJ: 196244, HP: 55673, HR: 44212, JH: 79716, JK: 42241, LA: 59146, KA: 191791, KL: 38852, LD: 32, MH: 307713, ML: 22429, MN: 22327, MP: 308252, MZ: 21081, NL: 16579, OR: 155707, PB: 50362, PY: 490, RJ: 342239, SK: 7096, TG: 112077, TN: 130060, TR: 10486, UP: 240928, UT: 53483, WB: 88752 };
 const AP_SPLIT = { year: 2014, pop2011: 49577103, unitedArea: 275045 };
 
 export const areaAt = (code, y) =>

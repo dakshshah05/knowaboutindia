@@ -17,7 +17,7 @@ export function SoundPill({ code }) {
       <Bars state={state} />
       <span>
         <b>{SOUNDS[code].title}</b>
-        <small>{{ off: `Hear ${nameOf(code)}`, wait: 'Loading…', on: 'Playing. Press to pause', failed: 'Didn’t load. Press to try again' }[state]}</small>
+        <small>{{ off: `Hear ${nameOf(code)}`, wait: 'Loading…', blocked: 'Click anywhere to hear it', on: 'Playing. Press to pause', failed: 'Didn’t load. Press to try again' }[state]}</small>
       </span>
     </button>
   );
@@ -48,6 +48,7 @@ export default function Sound({ code }) {
         <p>{note}</p>
         <p className="fine" role="status">
           {state === 'wait' && 'Loading the recording… '}
+          {state === 'blocked' && 'Your browser holds sound back until you click or tap the page. '}
           {state === 'failed' && 'The recording didn’t load. Check your connection and press play again. '}
           <a href={page} target="_blank" rel="noreferrer">{by}</a>{licence && `, ${licence}`}
         </p>
